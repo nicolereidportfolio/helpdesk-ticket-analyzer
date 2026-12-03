@@ -1,0 +1,1501 @@
+ticket_id,created,resolved,priority,category,subcategory,requester,touches,escalated,reopened,kb_article
+HD-20541,2026-09-01T10:46,2026-09-02T04:52,P2,Email,Email not syncing,user163@contoso-health.example,3,true,false,KB1025
+HD-21042,2026-09-01T14:53,2026-09-02T01:39,P3,Access,Password reset,user082@contoso-health.example,1,false,false,KB1054
+HD-20487,2026-09-01T15:30,2026-09-02T05:18,P3,Access,MFA enrollment,user134@contoso-health.example,1,false,false,
+HD-20242,2026-09-01T20:36,2026-09-02T00:30,P2,Email,Email not syncing,user044@contoso-health.example,1,false,false,
+HD-21319,2026-09-02T04:11,2026-09-03T09:26,P4,Applications,Software install,user061@contoso-health.example,2,false,false,KB1083
+HD-20981,2026-09-02T04:32,2026-09-02T06:55,P2,Email,Shared mailbox access,user075@contoso-health.example,1,false,false,
+HD-20183,2026-09-02T06:34,2026-09-02T20:01,P3,Email,Shared mailbox access,user236@contoso-health.example,1,false,false,
+HD-21339,2026-09-02T08:16,2026-09-02T14:38,P3,Access,Password reset,user213@contoso-health.example,1,false,false,
+HD-20138,2026-09-02T09:50,2026-09-04T05:29,P4,Applications,Software install,user056@contoso-health.example,3,false,false,KB1088
+HD-21031,2026-09-02T13:21,2026-09-02T23:27,P3,Access,MFA enrollment,user048@contoso-health.example,6,false,false,
+HD-20789,2026-09-02T14:41,2026-09-02T19:50,P2,Access,Account lockout,user015@contoso-health.example,6,false,false,KB1010
+HD-21496,2026-09-02T15:20,2026-09-02T17:44,P2,Network,VPN won't connect,user041@contoso-health.example,1,false,false,
+HD-20293,2026-09-02T15:39,2026-09-03T02:36,P3,Access,MFA enrollment,user023@contoso-health.example,1,false,false,
+HD-20967,2026-09-02T17:47,2026-09-03T00:08,P3,Access,MFA enrollment,user001@contoso-health.example,2,false,false,
+HD-20347,2026-09-02T18:00,2026-09-03T00:28,P3,Access,Password reset,user127@contoso-health.example,1,false,false,KB1050
+HD-20709,2026-09-02T18:34,2026-09-02T22:36,P2,Network,VPN won't connect,user040@contoso-health.example,3,true,false,
+HD-21261,2026-09-02T18:45,2026-09-02T21:38,P2,Email,Email not syncing,user022@contoso-health.example,1,false,false,KB1053
+HD-20871,2026-09-02T20:13,2026-09-02T22:53,P2,Network,VPN won't connect,user042@contoso-health.example,5,false,false,
+HD-20135,2026-09-02T20:43,2026-09-03T06:19,P3,Access,Password reset,user182@contoso-health.example,1,false,false,KB1082
+HD-20359,2026-09-02T21:23,2026-09-02T23:40,P2,Hardware,Printer offline,user218@contoso-health.example,1,false,false,
+HD-21455,2026-09-02T22:12,2026-09-03T09:31,P3,Access,Password reset,user211@contoso-health.example,1,false,false,KB1009
+HD-21396,2026-09-02T23:04,2026-09-04T13:05,P3,Access,Password reset,user074@contoso-health.example,1,false,false,KB1077
+HD-20268,2026-09-02T23:23,2026-09-03T18:36,P3,Email,Shared mailbox access,user046@contoso-health.example,4,false,false,
+HD-20046,2026-09-03T01:23,2026-09-03T02:17,P2,Applications,EHR login error,user116@contoso-health.example,3,true,false,
+HD-20579,2026-09-03T02:03,2026-09-03T12:56,P3,Access,Password reset,user201@contoso-health.example,1,false,false,
+HD-20410,2026-09-03T03:11,2026-09-03T19:12,P3,Access,Password reset,user161@contoso-health.example,1,false,false,KB1002
+HD-20056,2026-09-03T06:25,2026-09-04T09:54,P3,Hardware,Printer offline,user122@contoso-health.example,1,false,false,KB1057
+HD-20550,2026-09-03T07:03,2026-09-03T13:54,P2,Network,VPN won't connect,user025@contoso-health.example,1,false,false,KB1019
+HD-21342,2026-09-03T08:10,2026-09-03T20:50,P3,Access,Password reset,user075@contoso-health.example,1,false,false,KB1089
+HD-20919,2026-09-03T13:18,2026-09-04T18:54,P4,Applications,Teams audio issues,user075@contoso-health.example,1,false,false,KB1053
+HD-20377,2026-09-03T14:54,2026-09-03T21:50,P3,Access,Password reset,user117@contoso-health.example,4,true,true,KB1043
+HD-21290,2026-09-03T16:04,2026-09-04T02:27,P3,Access,Password reset,user087@contoso-health.example,1,false,false,KB1088
+HD-21311,2026-09-03T16:22,2026-09-04T04:35,P2,Email,Email not syncing,user009@contoso-health.example,1,false,false,KB1039
+HD-20244,2026-09-03T17:46,2026-09-04T04:56,P2,Email,Email not syncing,user107@contoso-health.example,2,true,false,
+HD-21289,2026-09-03T18:12,2026-09-04T01:22,P3,Access,Account lockout,user211@contoso-health.example,1,false,false,KB1049
+HD-20718,2026-09-03T18:56,2026-09-04T15:57,P4,Hardware,New laptop setup,user076@contoso-health.example,2,false,false,KB1006
+HD-21308,2026-09-03T19:08,2026-09-04T01:57,P3,Email,Shared mailbox access,user096@contoso-health.example,4,false,false,
+HD-20201,2026-09-03T20:36,2026-09-04T00:50,P2,Network,VPN won't connect,user103@contoso-health.example,1,false,false,KB1077
+HD-20609,2026-09-03T21:37,2026-09-05T14:48,P4,Applications,Software install,user192@contoso-health.example,2,true,false,KB1059
+HD-20493,2026-09-03T22:33,2026-09-04T06:39,P2,Email,Email not syncing,user142@contoso-health.example,1,false,false,
+HD-20854,2026-09-03T22:55,2026-09-04T02:14,P2,Applications,EHR login error,user031@contoso-health.example,3,true,false,
+HD-21350,2026-09-03T23:15,2026-09-04T13:02,P3,Access,MFA enrollment,user034@contoso-health.example,3,true,false,
+HD-21170,2026-09-04T00:52,2026-09-04T19:16,P3,Hardware,Printer offline,user046@contoso-health.example,1,false,false,KB1076
+HD-20512,2026-09-04T01:22,2026-09-04T05:49,P2,Applications,EHR login error,user126@contoso-health.example,2,false,false,KB1008
+HD-21129,2026-09-04T02:03,2026-09-06T02:27,P4,Hardware,New laptop setup,user161@contoso-health.example,3,false,true,KB1038
+HD-20601,2026-09-04T02:25,2026-09-04T10:14,P3,Access,Account lockout,user184@contoso-health.example,3,true,false,KB1014
+HD-20725,2026-09-04T07:04,2026-09-04T21:41,P4,Hardware,New laptop setup,user174@contoso-health.example,2,false,false,KB1090
+HD-20106,2026-09-04T07:40,2026-09-04T23:44,P3,Access,Password reset,user013@contoso-health.example,1,false,false,KB1025
+HD-20517,2026-09-04T08:12,2026-09-07T15:37,P4,Hardware,New laptop setup,user098@contoso-health.example,6,false,false,KB1099
+HD-21197,2026-09-04T11:06,2026-09-04T13:30,P3,Access,Password reset,user111@contoso-health.example,1,false,false,KB1064
+HD-21487,2026-09-04T14:11,2026-09-05T00:47,P3,Access,Password reset,user189@contoso-health.example,1,false,false,KB1035
+HD-20992,2026-09-04T15:45,2026-09-05T01:36,P3,Email,Shared mailbox access,user028@contoso-health.example,3,true,false,
+HD-20842,2026-09-04T17:02,2026-09-05T06:53,P3,Access,Password reset,user086@contoso-health.example,1,false,false,KB1018
+HD-20228,2026-09-04T17:51,2026-09-05T05:43,P3,Access,Account lockout,user178@contoso-health.example,2,false,true,KB1019
+HD-21380,2026-09-04T19:25,2026-09-05T12:20,P3,Access,Password reset,user011@contoso-health.example,4,true,false,KB1073
+HD-20076,2026-09-05T00:54,2026-09-06T17:29,P4,Applications,Teams audio issues,user210@contoso-health.example,1,false,false,
+HD-20703,2026-09-05T01:42,2026-09-05T20:42,P3,Access,Account lockout,user059@contoso-health.example,1,false,false,KB1030
+HD-20669,2026-09-05T03:05,2026-09-05T13:38,P3,Access,MFA enrollment,user077@contoso-health.example,4,true,false,
+HD-20535,2026-09-05T03:34,2026-09-05T19:40,P3,Hardware,Printer offline,user098@contoso-health.example,1,false,false,KB1041
+HD-20322,2026-09-05T04:49,2026-09-05T16:04,P3,Access,Password reset,user162@contoso-health.example,6,false,false,KB1073
+HD-20833,2026-09-05T05:37,2026-09-05T18:17,P2,Email,Email not syncing,user010@contoso-health.example,6,true,false,
+HD-20453,2026-09-05T05:40,2026-09-05T09:40,P3,Access,Account lockout,user113@contoso-health.example,1,false,false,
+HD-20490,2026-09-05T06:37,2026-09-06T21:17,P4,Applications,Teams audio issues,user113@contoso-health.example,1,false,false,
+HD-20520,2026-09-05T07:06,2026-09-05T12:33,P2,Applications,EHR login error,user193@contoso-health.example,1,false,false,KB1033
+HD-21483,2026-09-05T07:08,2026-09-09T15:30,P4,Hardware,New laptop setup,user060@contoso-health.example,1,false,false,KB1093
+HD-21478,2026-09-05T07:51,2026-09-05T16:10,P3,Access,MFA enrollment,user147@contoso-health.example,5,false,false,
+HD-20302,2026-09-05T08:54,2026-09-06T15:09,P3,Access,Password reset,user039@contoso-health.example,1,false,false,
+HD-20764,2026-09-05T09:39,2026-09-05T18:26,P3,Hardware,Printer offline,user028@contoso-health.example,1,false,false,
+HD-20037,2026-09-05T10:33,2026-09-05T18:31,P3,Access,Account lockout,user024@contoso-health.example,1,false,false,KB1048
+HD-20780,2026-09-05T11:24,2026-09-05T19:00,P3,Hardware,Printer offline,user046@contoso-health.example,1,false,false,
+HD-20677,2026-09-05T13:25,2026-09-06T10:47,P3,Email,Shared mailbox access,user073@contoso-health.example,6,true,false,
+HD-21033,2026-09-05T17:15,2026-09-06T07:08,P3,Hardware,Printer offline,user200@contoso-health.example,1,false,false,
+HD-21000,2026-09-05T19:37,2026-09-06T06:57,P3,Access,Password reset,user116@contoso-health.example,4,false,false,KB1090
+HD-21251,2026-09-05T20:02,2026-09-08T10:02,P4,Applications,Software install,user119@contoso-health.example,1,false,false,KB1088
+HD-20003,2026-09-05T20:12,2026-09-06T09:19,P3,Access,Account lockout,user037@contoso-health.example,1,false,false,KB1073
+HD-20968,2026-09-05T20:50,2026-09-06T13:48,P4,Hardware,New laptop setup,user077@contoso-health.example,3,false,false,KB1023
+HD-20587,2026-09-05T22:47,2026-09-06T15:44,P3,Access,Account lockout,user040@contoso-health.example,4,true,false,KB1004
+HD-20150,2026-09-06T02:43,2026-09-06T03:54,P2,Applications,EHR login error,user217@contoso-health.example,5,false,false,KB1040
+HD-20786,2026-09-06T02:44,2026-09-06T06:30,P3,Hardware,Printer offline,user093@contoso-health.example,3,false,false,KB1090
+HD-20943,2026-09-06T04:07,2026-09-06T19:48,P3,Email,Shared mailbox access,user153@contoso-health.example,1,false,false,
+HD-20063,2026-09-06T04:39,2026-09-06T11:37,P2,Email,Shared mailbox access,user182@contoso-health.example,1,false,false,KB1067
+HD-20863,2026-09-06T10:31,2026-09-07T01:43,P3,Email,Shared mailbox access,user155@contoso-health.example,4,false,false,
+HD-21225,2026-09-06T10:48,2026-09-08T02:02,P4,Hardware,New laptop setup,user200@contoso-health.example,6,false,false,KB1065
+HD-20218,2026-09-06T13:33,2026-09-08T18:50,P4,Applications,Teams audio issues,user200@contoso-health.example,4,true,false,
+HD-20728,2026-09-06T16:29,2026-09-07T03:49,P3,Access,Account lockout,user073@contoso-health.example,1,false,false,KB1096
+HD-21221,2026-09-06T18:59,2026-09-07T08:23,P2,Email,Email not syncing,user050@contoso-health.example,4,false,true,
+HD-21012,2026-09-06T19:35,2026-09-07T05:07,P3,Access,Password reset,user066@contoso-health.example,1,false,false,KB1077
+HD-20013,2026-09-06T22:07,2026-09-07T02:19,P3,Access,Password reset,user042@contoso-health.example,1,false,false,KB1046
+HD-20930,2026-09-07T00:34,2026-09-07T16:11,P3,Access,Account lockout,user101@contoso-health.example,4,false,false,KB1099
+HD-21195,2026-09-07T02:03,2026-09-07T08:20,P3,Email,Shared mailbox access,user048@contoso-health.example,1,false,false,KB1007
+HD-21133,2026-09-07T03:23,2026-09-07T12:07,P3,Access,MFA enrollment,user107@contoso-health.example,2,false,true,
+HD-20714,2026-09-07T04:54,2026-09-10T13:43,P4,Applications,Software install,user002@contoso-health.example,2,false,false,KB1027
+HD-20049,2026-09-07T07:15,2026-09-07T10:05,P2,Applications,EHR login error,user161@contoso-health.example,4,false,false,
+HD-21364,2026-09-07T08:31,2026-09-07T16:47,P3,Hardware,Printer offline,user209@contoso-health.example,1,false,false,KB1030
+HD-20317,2026-09-07T09:35,2026-09-07T12:52,P2,Network,VPN won't connect,user171@contoso-health.example,1,false,false,
+HD-20746,2026-09-07T14:49,2026-09-08T12:25,P4,Hardware,New laptop setup,user039@contoso-health.example,3,true,false,
+HD-20193,2026-09-07T15:37,2026-09-08T01:37,P3,Hardware,Printer offline,user106@contoso-health.example,3,true,false,KB1000
+HD-21461,2026-09-07T16:36,2026-09-10T12:46,P4,Applications,Software install,user036@contoso-health.example,1,false,false,KB1069
+HD-21078,2026-09-07T18:41,2026-09-08T07:49,P3,Email,Shared mailbox access,user094@contoso-health.example,2,false,false,
+HD-21500,2026-09-07T22:15,2026-09-09T04:14,P4,Applications,Teams audio issues,user177@contoso-health.example,3,true,false,KB1020
+HD-20239,2026-09-07T23:39,2026-09-10T22:21,P4,Applications,Software install,user078@contoso-health.example,5,false,false,
+HD-21009,2026-09-08T01:11,2026-09-08T18:19,P3,Email,Shared mailbox access,user184@contoso-health.example,1,false,false,
+HD-20263,2026-09-08T02:28,2026-09-08T20:05,P2,Email,Email not syncing,user196@contoso-health.example,1,false,false,
+HD-20411,2026-09-08T04:39,2026-09-08T13:09,P2,Hardware,Printer offline,user107@contoso-health.example,1,false,false,
+HD-20596,2026-09-08T06:24,2026-09-08T09:04,P3,Hardware,Printer offline,user019@contoso-health.example,2,true,true,KB1002
+HD-21409,2026-09-08T08:44,2026-09-09T11:39,P4,Applications,Software install,user063@contoso-health.example,1,false,false,KB1054
+HD-20501,2026-09-08T08:57,2026-09-08T19:22,P3,Access,Password reset,user201@contoso-health.example,1,false,false,KB1023
+HD-20966,2026-09-08T11:04,2026-09-08T19:50,P3,Access,Account lockout,user089@contoso-health.example,1,false,false,KB1018
+HD-20798,2026-09-08T11:07,2026-09-09T12:30,P3,Access,Password reset,user156@contoso-health.example,1,false,false,KB1096
+HD-20439,2026-09-08T16:50,2026-09-09T00:52,P3,Access,Password reset,user115@contoso-health.example,1,false,false,
+HD-20719,2026-09-08T22:57,2026-09-10T05:42,P2,Email,Email not syncing,user159@contoso-health.example,3,true,false,KB1070
+HD-20038,2026-09-08T22:59,2026-09-09T05:03,P2,Email,Email not syncing,user199@contoso-health.example,1,false,false,KB1005
+HD-20021,2026-09-09T00:00,2026-09-09T01:17,P1,Network,Site-wide outage,user008@contoso-health.example,3,true,false,
+HD-21144,2026-09-09T00:54,2026-09-09T18:02,P3,Access,Password reset,user115@contoso-health.example,1,false,false,KB1029
+HD-20640,2026-09-09T02:04,2026-09-09T07:19,P2,Access,MFA enrollment,user091@contoso-health.example,6,true,false,
+HD-21490,2026-09-09T03:45,2026-09-09T22:40,P3,Access,Account lockout,user035@contoso-health.example,1,false,false,
+HD-20651,2026-09-09T03:50,2026-09-09T07:31,P2,Hardware,Printer offline,user168@contoso-health.example,1,false,false,KB1044
+HD-21327,2026-09-09T03:59,2026-09-10T00:56,P4,Hardware,New laptop setup,user055@contoso-health.example,3,false,false,KB1006
+HD-20383,2026-09-09T04:03,2026-09-09T09:16,P2,Access,Password reset,user014@contoso-health.example,2,true,false,KB1052
+HD-21164,2026-09-09T04:11,2026-09-09T19:06,P3,Hardware,Printer offline,user192@contoso-health.example,5,true,true,
+HD-20253,2026-09-09T06:03,2026-09-10T20:59,P4,Applications,Teams audio issues,user082@contoso-health.example,6,true,false,
+HD-20058,2026-09-09T06:22,2026-09-09T14:56,P3,Access,Password reset,user146@contoso-health.example,1,false,false,KB1081
+HD-21086,2026-09-09T07:06,2026-09-09T22:35,P3,Hardware,Printer offline,user109@contoso-health.example,1,false,false,
+HD-20200,2026-09-09T07:50,2026-09-10T03:02,P4,Hardware,New laptop setup,user092@contoso-health.example,2,true,false,KB1052
+HD-20379,2026-09-09T08:01,2026-09-09T09:39,P2,Network,VPN won't connect,user240@contoso-health.example,1,false,false,
+HD-21145,2026-09-09T12:00,2026-09-09T16:46,P3,Access,Password reset,user130@contoso-health.example,1,false,false,KB1099
+HD-20825,2026-09-09T13:00,2026-09-10T16:55,P3,Access,Password reset,user102@contoso-health.example,1,false,false,KB1038
+HD-21169,2026-09-09T13:37,2026-09-09T15:20,P2,Network,VPN won't connect,user239@contoso-health.example,1,false,false,
+HD-20002,2026-09-09T15:11,2026-09-09T20:09,P2,Applications,EHR login error,user032@contoso-health.example,2,false,false,
+HD-20933,2026-09-09T15:44,2026-09-10T18:50,P4,Applications,Software install,user113@contoso-health.example,1,false,false,KB1082
+HD-21255,2026-09-09T15:57,2026-09-10T20:50,P3,Access,Password reset,user145@contoso-health.example,1,false,false,KB1053
+HD-21205,2026-09-09T15:59,2026-09-12T12:15,P4,Hardware,New laptop setup,user149@contoso-health.example,3,false,false,
+HD-21103,2026-09-09T17:38,2026-09-10T14:26,P4,Applications,Teams audio issues,user047@contoso-health.example,6,false,false,KB1043
+HD-21457,2026-09-09T18:12,2026-09-10T09:41,P3,Email,Shared mailbox access,user170@contoso-health.example,4,false,false,
+HD-20396,2026-09-09T19:40,2026-09-10T03:24,P2,Applications,EHR login error,user092@contoso-health.example,1,false,false,KB1046
+HD-20225,2026-09-09T19:51,2026-09-10T01:03,P2,Email,Email not syncing,user013@contoso-health.example,1,false,false,
+HD-20198,2026-09-09T21:05,2026-09-10T04:56,P3,Hardware,Printer offline,user008@contoso-health.example,1,false,false,KB1022
+HD-20147,2026-09-09T22:11,2026-09-10T07:31,P3,Access,Account lockout,user092@contoso-health.example,1,false,false,KB1010
+HD-21411,2026-09-09T23:23,2026-09-10T02:06,P3,Access,MFA enrollment,user116@contoso-health.example,4,true,false,
+HD-20872,2026-09-09T23:26,2026-09-10T10:46,P3,Access,Password reset,user086@contoso-health.example,1,false,false,KB1041
+HD-20342,2026-09-10T00:01,2026-09-12T06:09,P4,Applications,Software install,user239@contoso-health.example,4,true,false,KB1002
+HD-21405,2026-09-10T01:47,2026-09-10T15:56,P3,Access,Password reset,user164@contoso-health.example,1,false,false,KB1008
+HD-21384,2026-09-10T01:54,2026-09-11T06:12,P4,Applications,Teams audio issues,user036@contoso-health.example,1,false,false,KB1079
+HD-20117,2026-09-10T06:35,2026-09-12T23:31,P4,Hardware,New laptop setup,user162@contoso-health.example,1,false,false,KB1052
+HD-20045,2026-09-10T08:08,2026-09-10T11:35,P2,Network,VPN won't connect,user074@contoso-health.example,6,true,false,
+HD-20521,2026-09-10T09:27,2026-09-11T05:44,P4,Hardware,New laptop setup,user214@contoso-health.example,5,false,false,KB1035
+HD-20350,2026-09-10T10:34,2026-09-10T18:40,P3,Access,MFA enrollment,user146@contoso-health.example,1,false,false,
+HD-20584,2026-09-10T12:54,2026-09-11T00:43,P3,Access,Password reset,user136@contoso-health.example,1,false,false,KB1009
+HD-21413,2026-09-10T19:00,2026-09-11T12:13,P4,Applications,Software install,user178@contoso-health.example,2,false,false,KB1069
+HD-21071,2026-09-10T19:31,2026-09-10T21:16,P2,Applications,EHR login error,user240@contoso-health.example,1,false,false,KB1063
+HD-20857,2026-09-10T19:46,2026-09-13T10:30,P4,Hardware,New laptop setup,user015@contoso-health.example,3,false,false,KB1010
+HD-20434,2026-09-10T19:53,2026-09-11T10:54,P3,Access,Account lockout,user132@contoso-health.example,1,false,false,KB1095
+HD-20551,2026-09-10T19:55,2026-09-10T23:44,P2,Hardware,Printer offline,user176@contoso-health.example,1,false,false,
+HD-20022,2026-09-10T20:28,2026-09-11T04:00,P3,Access,Password reset,user050@contoso-health.example,1,false,false,KB1075
+HD-20154,2026-09-10T21:56,2026-09-11T21:00,P3,Access,Account lockout,user124@contoso-health.example,1,false,false,
+HD-20190,2026-09-10T22:21,2026-09-11T15:58,P3,Access,Password reset,user211@contoso-health.example,1,false,false,KB1018
+HD-20831,2026-09-10T23:06,2026-09-12T06:40,P3,Access,Password reset,user198@contoso-health.example,1,false,false,KB1001
+HD-20741,2026-09-11T01:03,2026-09-12T00:23,P3,Access,Account lockout,user105@contoso-health.example,1,false,false,
+HD-21451,2026-09-11T01:39,2026-09-11T04:01,P3,Access,MFA enrollment,user065@contoso-health.example,1,false,false,
+HD-20025,2026-09-11T01:47,2026-09-11T03:38,P2,Access,Account lockout,user198@contoso-health.example,1,false,false,
+HD-20753,2026-09-11T02:57,2026-09-11T06:40,P2,Access,Password reset,user115@contoso-health.example,1,false,false,KB1000
+HD-20336,2026-09-11T03:23,2026-09-11T15:38,P4,Applications,Teams audio issues,user001@contoso-health.example,1,false,false,
+HD-20960,2026-09-11T03:38,2026-09-11T04:44,P1,Network,Site-wide outage,user111@contoso-health.example,2,false,true,
+HD-20250,2026-09-11T07:11,2026-09-11T14:05,P3,Access,Password reset,user103@contoso-health.example,1,false,false,
+HD-20906,2026-09-11T07:44,2026-09-11T08:52,P2,Access,Password reset,user014@contoso-health.example,1,false,false,KB1076
+HD-20414,2026-09-11T11:15,2026-09-11T19:13,P3,Access,Password reset,user173@contoso-health.example,1,false,false,KB1061
+HD-20861,2026-09-11T13:06,2026-09-11T22:15,P3,Access,MFA enrollment,user090@contoso-health.example,1,false,false,
+HD-20732,2026-09-11T14:25,2026-09-11T19:18,P2,Access,MFA enrollment,user181@contoso-health.example,6,true,false,KB1053
+HD-20693,2026-09-11T15:33,2026-09-11T19:42,P2,Network,VPN won't connect,user171@contoso-health.example,3,true,false,
+HD-20565,2026-09-11T20:57,2026-09-13T21:45,P4,Hardware,New laptop setup,user094@contoso-health.example,1,false,false,KB1007
+HD-20994,2026-09-11T23:47,2026-09-12T06:25,P3,Access,Password reset,user107@contoso-health.example,1,false,false,
+HD-21136,2026-09-12T00:39,2026-09-13T04:49,P3,Access,Account lockout,user009@contoso-health.example,1,false,false,KB1016
+HD-20793,2026-09-12T01:20,2026-09-12T07:17,P3,Access,Account lockout,user097@contoso-health.example,1,false,false,
+HD-21331,2026-09-12T04:16,2026-09-14T18:58,P3,Access,Password reset,user165@contoso-health.example,1,false,false,KB1091
+HD-21252,2026-09-12T07:18,2026-09-12T15:42,P2,Email,Email not syncing,user158@contoso-health.example,1,false,false,
+HD-21453,2026-09-12T07:41,2026-09-12T19:50,P3,Access,MFA enrollment,user006@contoso-health.example,4,true,false,
+HD-21166,2026-09-12T09:43,2026-09-12T19:45,P3,Email,Shared mailbox access,user078@contoso-health.example,1,false,false,
+HD-21285,2026-09-12T09:46,2026-09-13T06:34,P3,Email,Shared mailbox access,user155@contoso-health.example,1,false,false,KB1000
+HD-21334,2026-09-12T10:20,2026-09-12T23:56,P3,Access,Password reset,user152@contoso-health.example,1,false,false,KB1089
+HD-20248,2026-09-12T12:25,2026-09-12T19:23,P3,Access,Password reset,user067@contoso-health.example,1,false,false,KB1099
+HD-21248,2026-09-12T14:34,2026-09-13T04:10,P3,Access,Password reset,user164@contoso-health.example,1,false,false,KB1080
+HD-20750,2026-09-12T17:56,2026-09-13T13:15,P3,Access,Account lockout,user225@contoso-health.example,1,false,false,KB1090
+HD-20708,2026-09-12T18:31,2026-09-13T12:24,P4,Applications,Teams audio issues,user082@contoso-health.example,1,false,false,
+HD-20642,2026-09-12T19:36,2026-09-13T15:14,P4,Hardware,New laptop setup,user063@contoso-health.example,3,true,false,
+HD-20065,2026-09-12T19:51,2026-09-13T01:18,P3,Access,Password reset,user211@contoso-health.example,1,false,false,KB1041
+HD-20652,2026-09-12T20:50,2026-09-13T17:52,P3,Email,Shared mailbox access,user181@contoso-health.example,5,true,false,
+HD-21265,2026-09-12T23:36,2026-09-13T12:05,P3,Hardware,Printer offline,user045@contoso-health.example,1,false,false,KB1011
+HD-20635,2026-09-13T00:17,2026-09-13T10:41,P3,Hardware,Printer offline,user128@contoso-health.example,1,false,false,KB1033
+HD-20647,2026-09-13T01:43,2026-09-13T04:40,P2,Applications,EHR login error,user209@contoso-health.example,1,false,false,
+HD-20822,2026-09-13T01:50,2026-09-13T09:25,P3,Access,Password reset,user084@contoso-health.example,1,false,false,KB1044
+HD-20724,2026-09-13T02:11,2026-09-14T10:15,P4,Applications,Software install,user118@contoso-health.example,6,false,false,
+HD-20207,2026-09-13T02:19,2026-09-13T09:48,P3,Access,Password reset,user207@contoso-health.example,1,false,false,
+HD-20733,2026-09-13T03:14,2026-09-13T08:34,P2,Applications,EHR login error,user072@contoso-health.example,3,true,false,
+HD-20498,2026-09-13T03:34,2026-09-13T09:35,P3,Access,Password reset,user181@contoso-health.example,1,false,false,KB1012
+HD-20809,2026-09-13T04:11,2026-09-13T11:16,P2,Access,MFA enrollment,user044@contoso-health.example,6,false,false,
+HD-20370,2026-09-13T04:18,2026-09-14T08:39,P3,Access,Account lockout,user178@contoso-health.example,1,false,false,KB1090
+HD-20122,2026-09-13T06:03,2026-09-17T20:24,P4,Hardware,New laptop setup,user121@contoso-health.example,3,true,false,
+HD-20166,2026-09-13T11:40,2026-09-14T01:25,P3,Access,Password reset,user043@contoso-health.example,1,false,false,KB1089
+HD-21121,2026-09-13T12:58,2026-09-13T21:35,P3,Email,Shared mailbox access,user150@contoso-health.example,1,false,false,
+HD-21422,2026-09-13T13:40,2026-09-13T17:45,P3,Access,MFA enrollment,user233@contoso-health.example,5,false,false,
+HD-20382,2026-09-13T14:58,2026-09-15T05:35,P4,Applications,Software install,user017@contoso-health.example,2,false,false,KB1066
+HD-20027,2026-09-13T16:25,2026-09-13T19:16,P2,Network,VPN won't connect,user205@contoso-health.example,1,false,false,
+HD-20678,2026-09-13T17:28,2026-09-14T05:25,P4,Applications,Software install,user100@contoso-health.example,1,false,false,KB1071
+HD-20775,2026-09-13T18:23,2026-09-17T11:35,P4,Applications,Teams audio issues,user196@contoso-health.example,1,false,false,
+HD-20341,2026-09-13T19:47,2026-09-14T22:12,P4,Hardware,New laptop setup,user159@contoso-health.example,4,false,false,KB1048
+HD-20744,2026-09-13T21:10,2026-09-15T15:45,P4,Hardware,New laptop setup,user238@contoso-health.example,3,false,false,
+HD-20759,2026-09-13T22:12,2026-09-14T12:58,P3,Access,Account lockout,user037@contoso-health.example,1,false,false,
+HD-21143,2026-09-13T23:33,2026-09-14T14:47,P3,Access,Password reset,user180@contoso-health.example,1,false,false,KB1092
+HD-21459,2026-09-13T23:39,2026-09-14T11:10,P3,Access,Password reset,user070@contoso-health.example,1,false,false,KB1058
+HD-21139,2026-09-13T23:51,2026-09-14T08:56,P3,Access,Password reset,user222@contoso-health.example,2,true,false,
+HD-20925,2026-09-14T00:12,2026-09-15T18:56,P4,Hardware,New laptop setup,user173@contoso-health.example,2,false,false,KB1056
+HD-21328,2026-09-14T01:51,2026-09-15T12:41,P3,Hardware,Printer offline,user192@contoso-health.example,6,true,false,
+HD-21118,2026-09-14T02:30,2026-09-15T04:30,P3,Email,Shared mailbox access,user052@contoso-health.example,1,false,false,
+HD-21067,2026-09-14T03:33,2026-09-16T06:35,P4,Hardware,New laptop setup,user201@contoso-health.example,5,true,false,KB1069
+HD-21297,2026-09-14T04:08,2026-09-15T03:53,P3,Access,Password reset,user158@contoso-health.example,1,false,false,
+HD-20417,2026-09-14T04:29,2026-09-14T23:18,P3,Access,MFA enrollment,user002@contoso-health.example,3,false,false,
+HD-20598,2026-09-14T05:54,2026-09-14T07:12,P1,Network,Site-wide outage,user118@contoso-health.example,6,false,false,
+HD-20790,2026-09-14T06:20,2026-09-14T12:19,P3,Hardware,Printer offline,user038@contoso-health.example,1,false,false,
+HD-21084,2026-09-14T09:13,2026-09-14T20:11,P3,Access,Password reset,user070@contoso-health.example,3,true,false,KB1030
+HD-20080,2026-09-14T10:51,2026-09-14T17:21,P3,Access,MFA enrollment,user238@contoso-health.example,6,true,true,
+HD-20625,2026-09-14T13:11,2026-09-17T10:36,P3,Access,MFA enrollment,user168@contoso-health.example,2,true,false,
+HD-20398,2026-09-14T13:59,2026-09-14T15:56,P1,Network,Site-wide outage,user204@contoso-health.example,2,true,true,
+HD-20095,2026-09-14T14:11,2026-09-14T23:56,P2,Access,Account lockout,user003@contoso-health.example,6,false,false,
+HD-20681,2026-09-14T16:25,2026-09-14T22:48,P3,Access,Password reset,user160@contoso-health.example,1,false,false,KB1069
+HD-20221,2026-09-14T18:08,2026-09-15T03:42,P3,Email,Shared mailbox access,user093@contoso-health.example,3,false,false,
+HD-21047,2026-09-14T22:42,2026-09-15T09:21,P3,Access,Password reset,user137@contoso-health.example,1,false,false,KB1059
+HD-20582,2026-09-15T02:29,2026-09-15T18:30,P2,Applications,EHR login error,user096@contoso-health.example,4,true,false,
+HD-21013,2026-09-15T02:40,2026-09-15T15:37,P3,Access,MFA enrollment,user130@contoso-health.example,1,false,false,
+HD-21180,2026-09-15T04:01,2026-09-15T15:20,P3,Access,Password reset,user107@contoso-health.example,1,false,false,KB1048
+HD-20260,2026-09-15T05:16,2026-09-17T15:39,P4,Applications,Teams audio issues,user230@contoso-health.example,6,false,false,
+HD-21316,2026-09-15T08:19,2026-09-18T12:28,P4,Applications,Software install,user204@contoso-health.example,3,false,false,KB1091
+HD-20571,2026-09-15T08:57,2026-09-15T20:40,P3,Access,Password reset,user166@contoso-health.example,5,false,false,KB1046
+HD-21083,2026-09-15T09:08,2026-09-15T11:15,P2,Network,VPN won't connect,user216@contoso-health.example,1,false,false,
+HD-20447,2026-09-15T10:13,2026-09-15T21:58,P3,Access,Password reset,user152@contoso-health.example,6,true,false,KB1045
+HD-21309,2026-09-15T12:13,2026-09-15T16:34,P3,Hardware,Printer offline,user014@contoso-health.example,6,false,false,
+HD-20148,2026-09-15T14:16,2026-09-15T22:55,P2,Access,MFA enrollment,user006@contoso-health.example,1,false,false,
+HD-20111,2026-09-15T14:56,2026-09-16T01:13,P2,Email,Email not syncing,user044@contoso-health.example,1,false,false,KB1042
+HD-21305,2026-09-15T17:30,2026-09-15T21:34,P2,Network,VPN won't connect,user119@contoso-health.example,1,false,false,KB1004
+HD-20989,2026-09-15T18:47,2026-09-16T07:07,P3,Hardware,Printer offline,user046@contoso-health.example,1,false,false,KB1090
+HD-20659,2026-09-15T21:17,2026-09-16T10:48,P3,Access,Account lockout,user167@contoso-health.example,6,false,false,KB1001
+HD-20249,2026-09-15T21:22,2026-09-17T13:30,P4,Hardware,New laptop setup,user221@contoso-health.example,5,false,false,
+HD-21231,2026-09-15T22:50,2026-09-16T03:03,P2,Applications,EHR login error,user099@contoso-health.example,6,true,false,KB1036
+HD-21184,2026-09-15T23:28,2026-09-16T06:17,P3,Email,Shared mailbox access,user154@contoso-health.example,1,false,false,
+HD-21073,2026-09-15T23:49,2026-09-16T08:34,P3,Access,Account lockout,user019@contoso-health.example,1,false,false,KB1026
+HD-21466,2026-09-16T03:34,2026-09-16T12:26,P3,Hardware,Printer offline,user054@contoso-health.example,1,false,false,KB1023
+HD-20362,2026-09-16T05:21,2026-09-16T14:35,P3,Access,Password reset,user067@contoso-health.example,1,false,false,KB1035
+HD-20570,2026-09-16T06:13,2026-09-16T08:58,P3,Access,Password reset,user086@contoso-health.example,1,false,false,
+HD-20006,2026-09-16T06:44,2026-09-19T02:20,P4,Applications,Software install,user108@contoso-health.example,1,false,false,KB1040
+HD-20315,2026-09-16T07:09,2026-09-16T15:24,P3,Hardware,Printer offline,user031@contoso-health.example,1,false,false,
+HD-20932,2026-09-16T07:35,2026-09-17T05:11,P3,Access,Password reset,user206@contoso-health.example,1,false,false,KB1003
+HD-20519,2026-09-16T07:51,2026-09-16T09:40,P3,Access,MFA enrollment,user238@contoso-health.example,1,false,false,
+HD-20141,2026-09-16T09:18,2026-09-16T16:23,P2,Network,VPN won't connect,user116@contoso-health.example,4,true,false,
+HD-20088,2026-09-16T11:31,2026-09-17T09:44,P4,Applications,Software install,user090@contoso-health.example,6,true,false,KB1064
+HD-20401,2026-09-16T12:09,2026-09-17T06:20,P3,Email,Shared mailbox access,user211@contoso-health.example,6,false,false,
+HD-20560,2026-09-16T12:48,2026-09-16T15:23,P2,Applications,EHR login error,user232@contoso-health.example,1,false,false,
+HD-20208,2026-09-16T13:27,2026-09-17T03:03,P3,Access,Password reset,user036@contoso-health.example,1,false,false,KB1065
+HD-20384,2026-09-16T14:01,2026-09-19T10:07,P4,Hardware,New laptop setup,user087@contoso-health.example,6,true,false,KB1092
+HD-20883,2026-09-16T15:26,2026-09-16T16:51,P2,Network,VPN won't connect,user209@contoso-health.example,1,false,false,
+HD-21387,2026-09-16T16:45,2026-09-16T23:28,P3,Access,Password reset,user223@contoso-health.example,1,false,false,KB1093
+HD-21141,2026-09-16T17:23,2026-09-18T00:54,P3,Access,Account lockout,user068@contoso-health.example,4,true,false,KB1016
+HD-20491,2026-09-16T18:30,2026-09-16T23:03,P3,Access,Account lockout,user032@contoso-health.example,1,false,false,
+HD-21271,2026-09-16T21:13,2026-09-17T03:37,P3,Access,Password reset,user190@contoso-health.example,1,false,false,KB1023
+HD-21034,2026-09-16T21:49,2026-09-17T15:17,P3,Access,Account lockout,user039@contoso-health.example,1,false,false,
+HD-20356,2026-09-17T00:14,2026-09-17T15:23,P3,Access,Password reset,user068@contoso-health.example,5,false,false,KB1046
+HD-20265,2026-09-17T03:29,2026-09-17T10:12,P2,Network,VPN won't connect,user212@contoso-health.example,4,false,false,KB1019
+HD-20308,2026-09-17T03:50,2026-09-18T14:53,P4,Applications,Software install,user062@contoso-health.example,1,false,false,
+HD-20272,2026-09-17T04:18,2026-09-17T20:38,P3,Access,MFA enrollment,user193@contoso-health.example,2,false,false,
+HD-20832,2026-09-17T07:38,2026-09-17T11:25,P2,Network,VPN won't connect,user119@contoso-health.example,2,false,false,
+HD-20557,2026-09-17T08:40,2026-09-17T16:32,P3,Access,MFA enrollment,user129@contoso-health.example,5,false,false,KB1065
+HD-21333,2026-09-17T09:42,2026-09-17T12:10,P2,Network,VPN won't connect,user119@contoso-health.example,3,false,false,KB1062
+HD-20772,2026-09-17T13:56,2026-09-18T15:26,P3,Access,MFA enrollment,user145@contoso-health.example,2,true,true,
+HD-20736,2026-09-17T15:33,2026-09-19T05:47,P4,Applications,Software install,user210@contoso-health.example,1,false,false,KB1022
+HD-20482,2026-09-17T16:57,2026-09-19T10:56,P4,Applications,Teams audio issues,user063@contoso-health.example,3,false,false,
+HD-20700,2026-09-17T18:28,2026-09-19T01:43,P4,Applications,Teams audio issues,user112@contoso-health.example,1,false,false,
+HD-20461,2026-09-17T20:06,2026-09-18T01:29,P3,Access,MFA enrollment,user236@contoso-health.example,5,true,false,
+HD-20624,2026-09-17T22:28,2026-09-18T07:51,P3,Access,Account lockout,user164@contoso-health.example,1,false,false,KB1023
+HD-20425,2026-09-18T00:37,2026-09-19T00:44,P4,Hardware,New laptop setup,user048@contoso-health.example,3,false,false,KB1007
+HD-20069,2026-09-18T02:10,2026-09-18T23:41,P3,Hardware,Printer offline,user198@contoso-health.example,1,false,false,
+HD-20639,2026-09-18T03:38,2026-09-18T14:55,P4,Applications,Software install,user065@contoso-health.example,3,false,false,KB1041
+HD-20073,2026-09-18T06:16,2026-09-18T11:13,P3,Access,Account lockout,user135@contoso-health.example,3,false,false,KB1037
+HD-20803,2026-09-18T10:07,2026-09-18T21:21,P3,Access,Account lockout,user037@contoso-health.example,1,false,false,
+HD-21079,2026-09-18T13:12,2026-09-19T03:23,P3,Hardware,Printer offline,user030@contoso-health.example,1,false,false,KB1088
+HD-21167,2026-09-18T14:39,2026-09-19T06:46,P3,Access,Password reset,user160@contoso-health.example,1,false,false,KB1027
+HD-20622,2026-09-18T14:52,2026-09-20T12:09,P4,Hardware,New laptop setup,user169@contoso-health.example,1,false,false,KB1025
+HD-21142,2026-09-18T15:37,2026-09-19T14:14,P4,Applications,Software install,user229@contoso-health.example,6,false,false,KB1090
+HD-20156,2026-09-18T15:50,2026-09-18T17:42,P2,Network,VPN won't connect,user116@contoso-health.example,1,false,false,KB1057
+HD-20673,2026-09-18T17:21,2026-09-18T22:10,P3,Access,Account lockout,user081@contoso-health.example,1,false,false,KB1015
+HD-20100,2026-09-18T17:28,2026-09-19T02:20,P3,Email,Shared mailbox access,user219@contoso-health.example,2,false,false,
+HD-21045,2026-09-18T18:52,2026-09-19T03:44,P3,Hardware,Printer offline,user224@contoso-health.example,2,true,true,KB1016
+HD-20361,2026-09-18T19:17,2026-09-19T03:13,P3,Access,Account lockout,user070@contoso-health.example,4,false,false,KB1098
+HD-20870,2026-09-18T19:17,2026-09-20T01:44,P3,Access,Account lockout,user225@contoso-health.example,3,false,true,KB1079
+HD-21315,2026-09-18T20:18,2026-09-19T00:03,P3,Access,Password reset,user084@contoso-health.example,1,false,false,KB1012
+HD-21412,2026-09-18T21:13,2026-09-19T10:47,P3,Access,Password reset,user095@contoso-health.example,1,false,false,KB1091
+HD-21066,2026-09-18T21:59,2026-09-20T01:46,P3,Access,Password reset,user037@contoso-health.example,1,false,false,KB1057
+HD-20479,2026-09-18T22:36,2026-09-19T02:51,P2,Network,VPN won't connect,user116@contoso-health.example,5,true,false,KB1093
+HD-21057,2026-09-18T22:42,2026-09-19T01:45,P2,Email,Shared mailbox access,user069@contoso-health.example,5,false,false,KB1039
+HD-21313,2026-09-18T23:49,2026-09-19T05:53,P3,Access,MFA enrollment,user071@contoso-health.example,2,false,false,
+HD-20812,2026-09-19T00:48,2026-09-19T05:26,P3,Access,MFA enrollment,user004@contoso-health.example,3,false,false,
+HD-20189,2026-09-19T04:44,2026-09-19T11:34,P3,Email,Shared mailbox access,user166@contoso-health.example,6,true,false,
+HD-21272,2026-09-19T07:07,2026-09-19T18:40,P3,Email,Shared mailbox access,user015@contoso-health.example,1,false,false,
+HD-20018,2026-09-19T11:45,2026-09-19T16:18,P3,Hardware,Printer offline,user203@contoso-health.example,1,false,false,
+HD-20097,2026-09-19T12:02,2026-09-19T15:40,P2,Network,VPN won't connect,user209@contoso-health.example,2,false,false,
+HD-20241,2026-09-19T13:46,2026-09-19T21:31,P2,Applications,EHR login error,user051@contoso-health.example,1,false,false,
+HD-20662,2026-09-19T13:56,2026-09-19T22:47,P3,Access,Account lockout,user032@contoso-health.example,1,false,false,KB1067
+HD-21281,2026-09-19T16:14,2026-09-19T21:14,P3,Access,MFA enrollment,user128@contoso-health.example,3,false,false,
+HD-20277,2026-09-19T16:46,2026-09-19T20:05,P2,Email,Shared mailbox access,user081@contoso-health.example,1,false,false,
+HD-20310,2026-09-19T16:46,2026-09-19T22:22,P3,Access,Password reset,user134@contoso-health.example,1,false,false,KB1046
+HD-20608,2026-09-19T20:02,2026-09-21T04:27,P4,Applications,Software install,user191@contoso-health.example,4,true,false,
+HD-21210,2026-09-19T20:32,2026-09-24T23:15,P4,Hardware,New laptop setup,user053@contoso-health.example,1,false,false,KB1052
+HD-21100,2026-09-19T21:08,2026-09-20T03:05,P2,Email,Email not syncing,user121@contoso-health.example,4,false,false,
+HD-20077,2026-09-19T22:18,2026-09-20T03:20,P3,Email,Shared mailbox access,user026@contoso-health.example,3,true,false,
+HD-20470,2026-09-19T22:32,2026-09-20T12:14,P3,Access,Account lockout,user115@contoso-health.example,1,false,false,
+HD-20330,2026-09-20T00:17,2026-09-20T11:30,P3,Hardware,Printer offline,user008@contoso-health.example,1,false,false,KB1079
+HD-20395,2026-09-20T03:45,2026-09-20T16:04,P3,Access,MFA enrollment,user179@contoso-health.example,6,false,false,
+HD-21162,2026-09-20T05:23,2026-09-20T14:39,P2,Email,Email not syncing,user041@contoso-health.example,1,false,false,
+HD-20346,2026-09-20T05:30,2026-09-21T10:11,P4,Applications,Software install,user152@contoso-health.example,1,false,false,KB1068
+HD-20349,2026-09-20T05:53,2026-09-20T14:11,P3,Access,Account lockout,user135@contoso-health.example,1,false,false,KB1061
+HD-20934,2026-09-20T07:15,2026-09-20T16:49,P3,Access,Account lockout,user106@contoso-health.example,1,false,false,KB1071
+HD-21340,2026-09-20T09:26,2026-09-20T17:39,P2,Applications,EHR login error,user044@contoso-health.example,1,false,false,KB1023
+HD-21432,2026-09-20T10:13,2026-09-20T21:41,P3,Access,Password reset,user179@contoso-health.example,1,false,false,KB1038
+HD-20427,2026-09-20T13:36,2026-09-20T16:30,P2,Network,VPN won't connect,user074@contoso-health.example,1,false,false,
+HD-21441,2026-09-20T16:43,2026-09-20T23:28,P3,Access,Password reset,user090@contoso-health.example,1,false,false,KB1037
+HD-21019,2026-09-20T16:54,2026-09-20T22:44,P4,Applications,Teams audio issues,user073@contoso-health.example,2,true,false,KB1044
+HD-21192,2026-09-20T17:15,2026-09-21T03:56,P3,Hardware,Printer offline,user190@contoso-health.example,1,false,false,
+HD-20177,2026-09-20T18:26,2026-09-21T03:13,P3,Access,Password reset,user156@contoso-health.example,1,false,false,KB1013
+HD-21427,2026-09-20T19:10,2026-09-21T08:46,P3,Access,Password reset,user072@contoso-health.example,1,false,false,KB1055
+HD-20149,2026-09-20T21:35,2026-09-21T18:03,P3,Access,Account lockout,user115@contoso-health.example,2,true,false,KB1003
+HD-20009,2026-09-21T01:12,2026-09-21T10:49,P3,Hardware,Printer offline,user235@contoso-health.example,1,false,false,
+HD-20376,2026-09-21T01:30,2026-09-21T05:34,P2,Network,VPN won't connect,user129@contoso-health.example,1,false,false,KB1092
+HD-20321,2026-09-21T03:18,2026-09-22T07:52,P4,Hardware,New laptop setup,user129@contoso-health.example,1,false,false,
+HD-20940,2026-09-21T05:05,2026-09-21T10:11,P2,Access,MFA enrollment,user145@contoso-health.example,1,false,false,
+HD-20152,2026-09-21T06:18,2026-09-22T01:37,P3,Access,Account lockout,user232@contoso-health.example,1,false,false,KB1094
+HD-20462,2026-09-21T07:06,2026-09-21T09:55,P2,Applications,EHR login error,user144@contoso-health.example,4,false,false,
+HD-20997,2026-09-21T09:31,2026-09-21T18:14,P3,Email,Shared mailbox access,user219@contoso-health.example,1,false,false,
+HD-21117,2026-09-21T11:48,2026-09-21T18:44,P3,Access,Password reset,user056@contoso-health.example,1,false,false,KB1089
+HD-21127,2026-09-21T12:27,2026-09-22T12:13,P3,Access,Password reset,user101@contoso-health.example,1,false,false,KB1089
+HD-20222,2026-09-21T13:17,2026-09-21T21:01,P2,Email,Email not syncing,user172@contoso-health.example,1,false,false,KB1073
+HD-20426,2026-09-21T13:45,2026-09-21T19:30,P2,Email,Email not syncing,user198@contoso-health.example,1,false,false,
+HD-20711,2026-09-21T14:12,2026-09-26T03:15,P4,Hardware,New laptop setup,user025@contoso-health.example,4,false,false,KB1027
+HD-21403,2026-09-21T17:49,2026-09-22T12:52,P3,Hardware,Printer offline,user055@contoso-health.example,1,false,false,
+HD-20999,2026-09-21T19:39,2026-09-23T20:08,P4,Hardware,New laptop setup,user237@contoso-health.example,6,false,false,
+HD-20907,2026-09-21T21:32,2026-09-22T05:39,P3,Access,MFA enrollment,user081@contoso-health.example,6,true,false,
+HD-20617,2026-09-21T23:53,2026-09-22T02:32,P3,Access,MFA enrollment,user039@contoso-health.example,1,false,false,
+HD-21011,2026-09-22T01:37,2026-09-22T12:21,P3,Hardware,Printer offline,user136@contoso-health.example,1,false,false,
+HD-20062,2026-09-22T03:45,2026-09-23T01:10,P4,Hardware,New laptop setup,user160@contoso-health.example,5,false,true,KB1050
+HD-21388,2026-09-22T04:18,2026-09-22T11:06,P3,Access,Password reset,user227@contoso-health.example,1,false,false,KB1098
+HD-21237,2026-09-22T04:50,2026-09-24T17:52,P4,Applications,Software install,user211@contoso-health.example,5,false,false,KB1088
+HD-21151,2026-09-22T05:55,2026-09-22T12:25,P3,Access,Password reset,user216@contoso-health.example,1,false,false,KB1025
+HD-20074,2026-09-22T06:33,2026-09-23T03:57,P3,Email,Shared mailbox access,user050@contoso-health.example,1,false,false,
+HD-20862,2026-09-22T07:25,2026-09-22T22:55,P3,Hardware,Printer offline,user101@contoso-health.example,1,false,false,
+HD-20128,2026-09-22T10:12,2026-09-22T12:50,P2,Network,VPN won't connect,user034@contoso-health.example,6,false,true,
+HD-20539,2026-09-22T11:48,2026-09-23T02:35,P3,Access,Account lockout,user090@contoso-health.example,1,false,false,KB1088
+HD-20011,2026-09-22T11:51,2026-09-23T00:36,P3,Email,Shared mailbox access,user002@contoso-health.example,3,false,false,
+HD-20939,2026-09-22T12:40,2026-09-29T05:43,P4,Applications,Software install,user142@contoso-health.example,2,false,false,KB1003
+HD-20920,2026-09-22T15:23,2026-09-23T02:04,P2,Email,Email not syncing,user056@contoso-health.example,1,false,false,KB1067
+HD-20823,2026-09-22T16:07,2026-09-22T17:23,P2,Applications,EHR login error,user044@contoso-health.example,1,false,false,KB1087
+HD-20132,2026-09-22T17:46,2026-09-22T19:59,P2,Network,VPN won't connect,user209@contoso-health.example,4,true,false,KB1005
+HD-21106,2026-09-22T18:09,2026-09-23T02:34,P3,Access,Password reset,user083@contoso-health.example,2,true,false,KB1078
+HD-20816,2026-09-22T20:44,2026-09-23T11:47,P3,Access,MFA enrollment,user187@contoso-health.example,4,false,true,
+HD-20290,2026-09-22T21:35,2026-09-23T11:29,P3,Access,Password reset,user203@contoso-health.example,1,false,false,KB1019
+HD-21410,2026-09-22T22:50,2026-09-23T04:55,P2,Email,Email not syncing,user094@contoso-health.example,1,false,false,
+HD-20835,2026-09-23T03:11,2026-09-23T04:27,P2,Access,Password reset,user189@contoso-health.example,1,false,false,KB1034
+HD-21032,2026-09-23T03:29,2026-09-23T11:20,P3,Access,Password reset,user190@contoso-health.example,1,false,false,KB1038
+HD-20578,2026-09-23T06:21,2026-09-23T10:19,P2,Network,VPN won't connect,user187@contoso-health.example,1,false,false,KB1011
+HD-20353,2026-09-23T08:13,2026-09-23T12:46,P3,Access,Account lockout,user005@contoso-health.example,1,false,false,KB1058
+HD-20787,2026-09-23T15:27,2026-09-23T19:30,P2,Network,VPN won't connect,user074@contoso-health.example,3,false,false,KB1042
+HD-21064,2026-09-23T15:28,2026-09-24T01:46,P2,Email,Email not syncing,user036@contoso-health.example,1,false,false,
+HD-20547,2026-09-23T16:33,2026-09-24T00:30,P3,Access,Password reset,user034@contoso-health.example,1,false,false,KB1024
+HD-20057,2026-09-23T16:46,2026-09-25T10:20,P3,Access,Password reset,user175@contoso-health.example,1,false,false,
+HD-20005,2026-09-23T17:23,2026-09-25T09:16,P4,Hardware,New laptop setup,user021@contoso-health.example,5,true,false,KB1053
+HD-20779,2026-09-23T22:10,2026-09-24T02:37,P3,Access,Password reset,user136@contoso-health.example,1,false,false,KB1037
+HD-21223,2026-09-23T23:06,2026-09-24T01:06,P2,Applications,EHR login error,user108@contoso-health.example,1,false,false,
+HD-20329,2026-09-23T23:24,2026-09-25T00:48,P4,Applications,Teams audio issues,user209@contoso-health.example,5,true,false,
+HD-20096,2026-09-24T00:47,2026-09-24T15:55,P3,Access,Password reset,user104@contoso-health.example,1,false,false,KB1052
+HD-21053,2026-09-24T03:10,2026-09-24T04:10,P2,Email,Shared mailbox access,user030@contoso-health.example,1,false,false,
+HD-20091,2026-09-24T04:44,2026-09-24T06:41,P2,Applications,EHR login error,user096@contoso-health.example,1,false,false,KB1022
+HD-21462,2026-09-24T04:45,2026-09-24T15:43,P3,Hardware,Printer offline,user114@contoso-health.example,1,false,false,
+HD-21048,2026-09-24T06:08,2026-09-24T14:34,P3,Hardware,Printer offline,user056@contoso-health.example,1,false,false,KB1015
+HD-20811,2026-09-24T06:47,2026-09-26T10:44,P3,Access,Password reset,user166@contoso-health.example,1,false,false,KB1038
+HD-20924,2026-09-24T11:03,2026-09-24T17:27,P2,Applications,EHR login error,user126@contoso-health.example,1,false,false,KB1028
+HD-21458,2026-09-24T12:21,2026-09-24T17:02,P2,Network,VPN won't connect,user187@contoso-health.example,1,false,false,KB1053
+HD-20159,2026-09-24T13:50,2026-09-24T22:46,P3,Access,MFA enrollment,user062@contoso-health.example,1,false,false,KB1067
+HD-21325,2026-09-24T16:48,2026-09-25T02:55,P3,Access,Password reset,user211@contoso-health.example,1,false,false,KB1023
+HD-20067,2026-09-24T17:37,2026-09-27T18:58,P4,Applications,Teams audio issues,user070@contoso-health.example,1,false,false,
+HD-20938,2026-09-24T18:57,2026-09-25T11:10,P3,Access,MFA enrollment,user077@contoso-health.example,6,false,false,
+HD-20367,2026-09-24T19:17,2026-09-24T23:24,P3,Hardware,Printer offline,user158@contoso-health.example,3,false,false,
+HD-20424,2026-09-24T21:02,2026-09-24T22:30,P2,Network,VPN won't connect,user221@contoso-health.example,5,false,false,KB1077
+HD-21206,2026-09-24T22:24,2026-09-25T01:32,P3,Access,Account lockout,user164@contoso-health.example,3,false,false,KB1099
+HD-21247,2026-09-24T23:16,2026-09-25T06:39,P3,Access,MFA enrollment,user118@contoso-health.example,3,false,false,
+HD-20052,2026-09-24T23:31,2026-09-25T04:01,P3,Access,Account lockout,user101@contoso-health.example,1,false,false,
+HD-20047,2026-09-25T00:06,2026-09-25T10:30,P2,Email,Email not syncing,user072@contoso-health.example,5,true,false,
+HD-20108,2026-09-25T03:16,2026-09-25T06:47,P3,Access,Account lockout,user180@contoso-health.example,1,false,false,KB1013
+HD-20702,2026-09-25T03:35,2026-09-25T04:47,P2,Applications,EHR login error,user165@contoso-health.example,4,false,false,
+HD-21418,2026-09-25T04:06,2026-09-25T07:37,P3,Hardware,Printer offline,user149@contoso-health.example,4,true,false,KB1051
+HD-21219,2026-09-25T06:27,2026-09-25T10:19,P3,Email,Shared mailbox access,user002@contoso-health.example,4,true,true,
+HD-20312,2026-09-25T09:25,2026-09-26T02:19,P4,Applications,Teams audio issues,user215@contoso-health.example,1,false,false,
+HD-20032,2026-09-25T12:02,2026-09-26T09:26,P3,Access,Password reset,user156@contoso-health.example,1,false,false,KB1070
+HD-20442,2026-09-25T12:43,2026-09-25T19:45,P3,Access,Password reset,user177@contoso-health.example,1,false,false,KB1048
+HD-21115,2026-09-25T13:30,2026-09-26T19:34,P4,Applications,Teams audio issues,user235@contoso-health.example,1,false,false,
+HD-20973,2026-09-25T16:10,2026-09-25T23:53,P2,Access,MFA enrollment,user067@contoso-health.example,1,false,false,
+HD-20757,2026-09-25T16:57,2026-09-26T13:00,P3,Access,MFA enrollment,user040@contoso-health.example,1,false,false,
+HD-21348,2026-09-25T17:19,2026-09-27T18:45,P4,Hardware,New laptop setup,user086@contoso-health.example,2,false,false,KB1045
+HD-21406,2026-09-25T18:07,2026-09-26T02:43,P2,Email,Email not syncing,user020@contoso-health.example,4,false,false,
+HD-20879,2026-09-25T18:54,2026-09-26T12:21,P3,Email,Shared mailbox access,user019@contoso-health.example,6,false,true,
+HD-20980,2026-09-25T19:21,2026-09-26T15:49,P3,Access,Password reset,user098@contoso-health.example,1,false,false,
+HD-20320,2026-09-25T22:52,2026-09-26T09:53,P3,Access,Password reset,user174@contoso-health.example,1,false,false,
+HD-21177,2026-09-26T00:47,2026-09-26T14:40,P4,Applications,Teams audio issues,user105@contoso-health.example,1,false,false,KB1080
+HD-20339,2026-09-26T01:55,2026-09-26T04:53,P3,Access,Account lockout,user148@contoso-health.example,1,false,false,KB1066
+HD-20926,2026-09-26T07:17,2026-09-26T12:59,P3,Access,Password reset,user111@contoso-health.example,1,false,false,KB1042
+HD-20449,2026-09-26T10:24,2026-09-27T11:19,P3,Hardware,Printer offline,user133@contoso-health.example,6,true,false,
+HD-20956,2026-09-26T10:29,2026-09-26T15:26,P2,Network,VPN won't connect,user074@contoso-health.example,3,false,false,KB1015
+HD-20898,2026-09-26T13:19,2026-09-28T05:10,P4,Hardware,New laptop setup,user153@contoso-health.example,1,false,false,KB1026
+HD-21426,2026-09-26T14:10,2026-09-26T22:13,P3,Access,Password reset,user121@contoso-health.example,1,false,false,KB1016
+HD-20941,2026-09-26T18:02,2026-09-27T05:42,P3,Hardware,Printer offline,user155@contoso-health.example,6,true,false,KB1005
+HD-20674,2026-09-26T18:22,2026-09-27T10:58,P3,Email,Shared mailbox access,user212@contoso-health.example,1,false,false,
+HD-20965,2026-09-26T20:50,2026-09-27T10:52,P3,Hardware,Printer offline,user201@contoso-health.example,1,false,false,
+HD-21336,2026-09-26T21:24,2026-09-27T02:46,P3,Email,Shared mailbox access,user164@contoso-health.example,1,false,false,
+HD-21428,2026-09-26T21:35,2026-09-27T11:55,P3,Hardware,Printer offline,user205@contoso-health.example,1,false,false,
+HD-20473,2026-09-26T21:45,2026-09-26T23:28,P2,Applications,EHR login error,user178@contoso-health.example,1,false,false,
+HD-20235,2026-09-26T23:10,2026-09-29T17:58,P4,Applications,Teams audio issues,user175@contoso-health.example,1,false,false,
+HD-21293,2026-09-27T00:01,2026-09-29T05:58,P4,Applications,Software install,user113@contoso-health.example,3,false,false,KB1062
+HD-21431,2026-09-27T00:15,2026-09-27T11:21,P3,Email,Shared mailbox access,user099@contoso-health.example,1,false,false,
+HD-20792,2026-09-27T03:10,2026-09-27T07:18,P2,Access,Password reset,user129@contoso-health.example,1,false,false,KB1054
+HD-21120,2026-09-27T03:17,2026-09-27T19:24,P4,Applications,Software install,user034@contoso-health.example,3,false,false,KB1005
+HD-20160,2026-09-27T05:12,2026-09-27T07:47,P3,Access,Password reset,user071@contoso-health.example,1,false,false,KB1025
+HD-20564,2026-09-27T05:14,2026-09-28T10:41,P3,Access,Account lockout,user003@contoso-health.example,1,false,false,KB1049
+HD-20886,2026-09-27T05:29,2026-09-27T09:48,P2,Network,VPN won't connect,user237@contoso-health.example,1,false,false,KB1074
+HD-20856,2026-09-27T07:36,2026-09-27T08:31,P2,Applications,EHR login error,user036@contoso-health.example,4,true,true,KB1070
+HD-21495,2026-09-27T11:04,2026-09-27T13:01,P2,Applications,EHR login error,user148@contoso-health.example,6,false,false,
+HD-20534,2026-09-27T13:04,2026-09-27T19:09,P2,Network,VPN won't connect,user209@contoso-health.example,4,false,false,
+HD-21191,2026-09-27T13:04,2026-09-27T22:22,P3,Access,MFA enrollment,user164@contoso-health.example,2,false,false,
+HD-20107,2026-09-27T13:18,2026-09-27T18:59,P3,Access,Password reset,user025@contoso-health.example,1,false,false,KB1065
+HD-20526,2026-09-27T14:50,2026-09-28T01:17,P3,Access,MFA enrollment,user049@contoso-health.example,2,false,false,
+HD-20774,2026-09-27T15:49,2026-09-28T04:38,P3,Access,Password reset,user171@contoso-health.example,1,false,false,KB1097
+HD-21096,2026-09-27T16:36,2026-09-29T04:48,P4,Applications,Software install,user205@contoso-health.example,1,false,false,KB1051
+HD-20372,2026-09-27T17:27,2026-09-27T19:32,P2,Applications,EHR login error,user096@contoso-health.example,1,false,false,KB1040
+HD-21025,2026-09-27T17:52,2026-09-29T00:45,P3,Access,MFA enrollment,user116@contoso-health.example,6,false,false,
+HD-21232,2026-09-27T18:44,2026-09-28T08:38,P3,Access,Password reset,user098@contoso-health.example,1,false,false,
+HD-20923,2026-09-27T20:19,2026-09-30T07:53,P4,Applications,Software install,user125@contoso-health.example,2,true,false,
+HD-20373,2026-09-27T20:41,2026-09-29T22:03,P4,Applications,Teams audio issues,user238@contoso-health.example,1,false,false,
+HD-20600,2026-09-28T00:03,2026-09-28T17:26,P3,Hardware,Printer offline,user140@contoso-health.example,1,false,false,KB1096
+HD-21423,2026-09-28T08:52,2026-09-28T13:41,P3,Email,Shared mailbox access,user182@contoso-health.example,3,false,false,
+HD-20629,2026-09-28T09:07,2026-09-28T19:55,P3,Access,Password reset,user113@contoso-health.example,1,false,false,KB1017
+HD-20297,2026-09-28T14:23,2026-09-29T02:55,P2,Email,Shared mailbox access,user030@contoso-health.example,3,true,false,
+HD-20785,2026-09-28T14:58,2026-09-29T15:04,P3,Access,Password reset,user132@contoso-health.example,1,false,false,KB1094
+HD-20499,2026-09-28T15:47,2026-09-29T00:40,P3,Access,Password reset,user136@contoso-health.example,1,false,false,KB1089
+HD-20211,2026-09-28T16:32,2026-09-29T01:39,P3,Access,Account lockout,user042@contoso-health.example,1,false,false,KB1001
+HD-20388,2026-09-28T16:33,2026-09-29T03:53,P2,Access,MFA enrollment,user059@contoso-health.example,6,false,false,
+HD-20489,2026-09-28T16:54,2026-09-29T08:15,P3,Access,MFA enrollment,user059@contoso-health.example,6,false,false,
+HD-21085,2026-09-28T19:28,2026-09-29T01:56,P2,Applications,EHR login error,user049@contoso-health.example,2,true,false,
+HD-20721,2026-09-28T19:30,2026-09-29T06:38,P3,Access,Password reset,user228@contoso-health.example,1,false,false,KB1035
+HD-20523,2026-09-28T20:35,2026-09-29T12:29,P3,Access,Account lockout,user236@contoso-health.example,1,false,false,KB1044
+HD-21298,2026-09-28T22:43,2026-10-01T19:25,P4,Hardware,New laptop setup,user210@contoso-health.example,6,false,false,KB1059
+HD-21438,2026-09-28T23:02,2026-09-29T19:39,P3,Access,Account lockout,user104@contoso-health.example,2,false,false,KB1011
+HD-21436,2026-09-28T23:52,2026-09-29T22:55,P3,Access,Account lockout,user037@contoso-health.example,1,false,false,
+HD-20488,2026-09-29T00:48,2026-10-01T08:55,P4,Hardware,New laptop setup,user188@contoso-health.example,6,false,false,KB1059
+HD-21288,2026-09-29T03:26,2026-10-01T07:22,P4,Applications,Software install,user015@contoso-health.example,2,true,false,KB1056
+HD-21484,2026-09-29T04:22,2026-09-29T08:53,P2,Hardware,Printer offline,user155@contoso-health.example,1,false,false,
+HD-21238,2026-09-29T05:59,2026-09-30T13:20,P2,Email,Email not syncing,user212@contoso-health.example,1,false,false,
+HD-20928,2026-09-29T06:06,2026-09-29T14:16,P3,Access,MFA enrollment,user230@contoso-health.example,1,false,false,
+HD-20558,2026-09-29T07:43,2026-09-29T11:01,P2,Network,VPN won't connect,user221@contoso-health.example,1,false,false,
+HD-20986,2026-09-29T11:21,2026-10-02T19:53,P4,Applications,Software install,user091@contoso-health.example,1,false,false,KB1097
+HD-21135,2026-09-29T11:27,2026-09-29T14:40,P2,Email,Shared mailbox access,user080@contoso-health.example,2,true,false,
+HD-20610,2026-09-29T13:09,2026-10-01T08:55,P4,Applications,Teams audio issues,user006@contoso-health.example,1,false,false,
+HD-20140,2026-09-29T14:11,2026-09-30T06:59,P3,Access,Password reset,user125@contoso-health.example,3,true,false,KB1082
+HD-21354,2026-09-29T19:27,2026-10-01T06:25,P3,Access,Password reset,user189@contoso-health.example,1,false,false,KB1038
+HD-21051,2026-09-29T20:55,2026-09-30T17:08,P3,Email,Shared mailbox access,user217@contoso-health.example,6,false,true,
+HD-20843,2026-09-29T21:06,2026-09-30T10:37,P3,Hardware,Printer offline,user119@contoso-health.example,1,false,false,KB1091
+HD-21355,2026-09-29T21:20,2026-09-30T09:03,P3,Access,Password reset,user226@contoso-health.example,1,false,false,KB1043
+HD-20808,2026-09-29T21:57,2026-09-30T06:28,P3,Email,Shared mailbox access,user227@contoso-health.example,1,false,false,
+HD-20796,2026-09-29T23:00,2026-09-30T19:42,P3,Access,Password reset,user159@contoso-health.example,1,false,false,
+HD-20240,2026-09-30T02:20,2026-10-01T20:45,P4,Applications,Teams audio issues,user195@contoso-health.example,1,false,false,
+HD-20916,2026-09-30T03:49,2026-09-30T08:02,P3,Email,Shared mailbox access,user045@contoso-health.example,4,true,false,KB1093
+HD-21349,2026-09-30T03:52,2026-10-03T12:40,P4,Hardware,New laptop setup,user137@contoso-health.example,1,false,false,KB1022
+HD-21037,2026-09-30T04:45,2026-09-30T10:39,P2,Access,Password reset,user014@contoso-health.example,1,false,false,KB1065
+HD-21163,2026-09-30T05:22,2026-09-30T07:01,P2,Access,Password reset,user009@contoso-health.example,1,false,false,KB1007
+HD-20158,2026-09-30T07:03,2026-10-01T12:15,P3,Access,Password reset,user015@contoso-health.example,1,false,false,KB1015
+HD-20465,2026-09-30T07:48,2026-10-01T01:24,P3,Access,Password reset,user206@contoso-health.example,1,false,false,KB1082
+HD-20213,2026-09-30T09:42,2026-09-30T17:40,P3,Access,Password reset,user158@contoso-health.example,1,false,false,KB1099
+HD-20755,2026-09-30T10:29,2026-10-01T04:28,P4,Hardware,New laptop setup,user194@contoso-health.example,2,true,false,KB1043
+HD-20165,2026-09-30T11:25,2026-10-01T04:01,P3,Access,MFA enrollment,user016@contoso-health.example,1,false,false,KB1068
+HD-20001,2026-09-30T11:59,2026-09-30T14:53,P2,Email,Email not syncing,user019@contoso-health.example,6,true,false,KB1030
+HD-20657,2026-09-30T13:44,2026-10-01T23:03,P4,Applications,Software install,user206@contoso-health.example,5,true,false,
+HD-20593,2026-09-30T14:23,2026-09-30T16:39,P2,Network,VPN won't connect,user012@contoso-health.example,6,false,false,KB1045
+HD-20644,2026-09-30T14:37,2026-09-30T16:43,P2,Network,VPN won't connect,user034@contoso-health.example,1,false,false,
+HD-20602,2026-09-30T14:42,2026-09-30T17:35,P2,Network,VPN won't connect,user085@contoso-health.example,1,false,false,
+HD-21230,2026-09-30T17:09,2026-10-01T08:03,P3,Hardware,Printer offline,user018@contoso-health.example,1,false,false,KB1062
+HD-21270,2026-09-30T17:11,2026-09-30T23:59,P3,Access,Account lockout,user227@contoso-health.example,1,false,false,KB1064
+HD-20688,2026-09-30T17:28,2026-09-30T22:11,P3,Access,Password reset,user144@contoso-health.example,1,false,false,KB1011
+HD-21226,2026-09-30T18:10,2026-09-30T22:18,P2,Network,VPN won't connect,user059@contoso-health.example,1,false,false,
+HD-20496,2026-09-30T19:14,2026-10-01T03:06,P2,Email,Email not syncing,user025@contoso-health.example,2,true,false,KB1039
+HD-20023,2026-09-30T20:34,2026-10-01T03:37,P2,Applications,EHR login error,user032@contoso-health.example,6,true,false,KB1056
+HD-20113,2026-09-30T21:32,2026-10-02T13:11,P4,Applications,Software install,user027@contoso-health.example,1,false,false,KB1018
+HD-21161,2026-09-30T22:24,2026-10-02T04:08,P4,Applications,Teams audio issues,user076@contoso-health.example,6,false,false,KB1051
+HD-21132,2026-09-30T22:46,2026-10-01T13:39,P3,Email,Shared mailbox access,user140@contoso-health.example,1,false,false,
+HD-20429,2026-09-30T23:58,2026-10-01T23:33,P3,Access,Password reset,user029@contoso-health.example,1,false,false,KB1040
+HD-20668,2026-10-01T00:58,2026-10-01T04:51,P2,Applications,EHR login error,user144@contoso-health.example,1,false,false,
+HD-20696,2026-10-01T02:19,2026-10-01T07:42,P2,Network,VPN won't connect,user019@contoso-health.example,3,true,false,KB1000
+HD-20641,2026-10-01T02:33,2026-10-01T14:01,P3,Hardware,Printer offline,user198@contoso-health.example,1,false,false,KB1045
+HD-21240,2026-10-01T02:52,2026-10-01T10:01,P3,Access,Password reset,user207@contoso-health.example,4,true,false,KB1062
+HD-21242,2026-10-01T05:36,2026-10-01T14:45,P3,Hardware,Printer offline,user057@contoso-health.example,3,true,false,KB1089
+HD-21222,2026-10-01T05:52,2026-10-01T12:33,P3,Access,MFA enrollment,user060@contoso-health.example,1,false,false,KB1039
+HD-21213,2026-10-01T08:06,2026-10-01T15:34,P2,Email,Email not syncing,user232@contoso-health.example,4,false,false,KB1092
+HD-21421,2026-10-01T08:12,2026-10-01T11:47,P2,Hardware,Printer offline,user036@contoso-health.example,1,false,false,
+HD-20694,2026-10-01T08:42,2026-10-02T07:01,P3,Access,Password reset,user240@contoso-health.example,1,false,false,KB1030
+HD-20288,2026-10-01T11:44,2026-10-02T06:46,P4,Applications,Teams audio issues,user039@contoso-health.example,1,false,false,KB1034
+HD-20991,2026-10-01T11:53,2026-10-01T23:44,P2,Email,Email not syncing,user156@contoso-health.example,2,false,false,
+HD-20983,2026-10-01T12:16,2026-10-01T17:25,P2,Access,Account lockout,user057@contoso-health.example,1,false,false,KB1083
+HD-20987,2026-10-01T12:27,2026-10-01T16:30,P2,Applications,EHR login error,user218@contoso-health.example,4,true,false,
+HD-21464,2026-10-01T14:58,2026-10-02T01:06,P2,Applications,EHR login error,user195@contoso-health.example,4,false,false,KB1065
+HD-21322,2026-10-01T15:51,2026-10-03T01:47,P4,Applications,Teams audio issues,user174@contoso-health.example,1,false,false,
+HD-20739,2026-10-01T17:11,2026-10-02T03:30,P3,Access,MFA enrollment,user010@contoso-health.example,1,false,false,
+HD-21068,2026-10-01T18:02,2026-10-02T21:24,P3,Hardware,Printer offline,user012@contoso-health.example,1,false,false,KB1019
+HD-20945,2026-10-01T19:26,2026-10-03T10:11,P3,Access,Account lockout,user073@contoso-health.example,1,false,false,
+HD-20274,2026-10-01T20:30,2026-10-02T02:44,P3,Email,Shared mailbox access,user216@contoso-health.example,6,false,false,
+HD-20386,2026-10-01T21:23,2026-10-02T06:02,P3,Access,Account lockout,user179@contoso-health.example,4,false,false,KB1000
+HD-20029,2026-10-01T21:26,2026-10-02T12:36,P3,Access,Account lockout,user005@contoso-health.example,1,false,false,KB1037
+HD-20895,2026-10-01T22:31,2026-10-02T09:44,P3,Access,Account lockout,user165@contoso-health.example,1,false,false,KB1036
+HD-21081,2026-10-01T23:23,2026-10-02T17:13,P4,Applications,Teams audio issues,user011@contoso-health.example,2,false,false,
+HD-20993,2026-10-01T23:42,2026-10-05T09:20,P4,Applications,Teams audio issues,user233@contoso-health.example,1,false,false,KB1012
+HD-20007,2026-10-02T01:09,2026-10-02T04:29,P2,Network,VPN won't connect,user205@contoso-health.example,2,false,false,
+HD-20131,2026-10-02T03:00,2026-10-02T10:42,P3,Access,MFA enrollment,user135@contoso-health.example,4,false,false,
+HD-21360,2026-10-02T03:34,2026-10-02T20:54,P3,Access,Account lockout,user091@contoso-health.example,1,false,false,KB1091
+HD-20343,2026-10-02T04:22,2026-10-02T15:35,P3,Access,MFA enrollment,user001@contoso-health.example,4,false,false,KB1015
+HD-21076,2026-10-02T05:23,2026-10-03T05:33,P4,Applications,Software install,user107@contoso-health.example,3,true,false,
+HD-21275,2026-10-02T08:57,2026-10-02T13:07,P2,Applications,EHR login error,user137@contoso-health.example,1,false,false,KB1008
+HD-20850,2026-10-02T09:04,2026-10-02T12:21,P2,Access,Account lockout,user037@contoso-health.example,1,false,false,
+HD-21415,2026-10-02T10:20,2026-10-02T19:29,P3,Access,Password reset,user056@contoso-health.example,1,false,false,KB1089
+HD-21260,2026-10-02T11:29,2026-10-03T22:35,P4,Applications,Teams audio issues,user085@contoso-health.example,1,false,false,
+HD-21157,2026-10-02T11:51,2026-10-02T17:26,P3,Access,Account lockout,user223@contoso-health.example,1,false,false,KB1029
+HD-20998,2026-10-02T15:06,2026-10-02T16:09,P2,Email,Shared mailbox access,user137@contoso-health.example,5,false,false,
+HD-20476,2026-10-02T17:11,2026-10-02T19:36,P3,Access,Account lockout,user216@contoso-health.example,1,false,false,KB1076
+HD-20929,2026-10-02T19:39,2026-10-03T15:19,P3,Access,Password reset,user228@contoso-health.example,1,false,false,KB1006
+HD-20316,2026-10-02T20:15,2026-10-05T08:22,P4,Applications,Teams audio issues,user134@contoso-health.example,1,false,false,KB1087
+HD-20577,2026-10-02T20:42,2026-10-03T07:45,P3,Access,MFA enrollment,user064@contoso-health.example,6,false,false,
+HD-21202,2026-10-02T21:34,2026-10-03T03:15,P4,Applications,Software install,user135@contoso-health.example,1,false,false,KB1091
+HD-21250,2026-10-02T23:08,2026-10-03T08:21,P3,Access,Account lockout,user037@contoso-health.example,1,false,false,KB1059
+HD-21018,2026-10-03T00:15,2026-10-03T11:21,P3,Access,Account lockout,user042@contoso-health.example,1,false,false,
+HD-20454,2026-10-03T00:24,2026-10-03T10:15,P3,Hardware,Printer offline,user010@contoso-health.example,4,false,false,KB1065
+HD-20406,2026-10-03T06:12,2026-10-03T16:29,P3,Access,MFA enrollment,user222@contoso-health.example,5,false,false,
+HD-21361,2026-10-03T08:15,2026-10-05T08:29,P4,Hardware,New laptop setup,user056@contoso-health.example,1,false,false,KB1042
+HD-20394,2026-10-03T09:03,2026-10-03T14:18,P3,Email,Shared mailbox access,user230@contoso-health.example,1,false,false,
+HD-21485,2026-10-03T10:03,2026-10-04T15:39,P3,Access,Account lockout,user220@contoso-health.example,1,false,false,
+HD-20874,2026-10-03T10:12,2026-10-03T13:04,P2,Network,VPN won't connect,user221@contoso-health.example,1,false,false,
+HD-20927,2026-10-03T11:13,2026-10-04T00:32,P3,Access,Password reset,user216@contoso-health.example,1,false,false,KB1001
+HD-20404,2026-10-03T13:30,2026-10-04T00:21,P3,Access,Account lockout,user115@contoso-health.example,1,false,false,KB1056
+HD-20864,2026-10-03T17:06,2026-10-04T01:28,P3,Email,Shared mailbox access,user235@contoso-health.example,1,false,false,
+HD-21059,2026-10-03T18:59,2026-10-04T05:17,P3,Email,Shared mailbox access,user033@contoso-health.example,1,false,false,KB1013
+HD-20890,2026-10-03T22:32,2026-10-04T09:33,P3,Access,Password reset,user050@contoso-health.example,1,false,false,KB1081
+HD-20286,2026-10-04T02:26,2026-10-04T03:52,P2,Applications,EHR login error,user186@contoso-health.example,3,false,false,KB1065
+HD-21228,2026-10-04T02:34,2026-10-04T05:37,P2,Applications,EHR login error,user183@contoso-health.example,1,false,false,
+HD-21456,2026-10-04T03:20,2026-10-04T14:53,P3,Hardware,Printer offline,user146@contoso-health.example,1,false,false,
+HD-21077,2026-10-04T04:49,2026-10-04T11:44,P2,Network,VPN won't connect,user034@contoso-health.example,4,false,false,KB1039
+HD-20666,2026-10-04T04:53,2026-10-04T11:33,P3,Access,Password reset,user141@contoso-health.example,5,false,false,KB1010
+HD-21020,2026-10-04T05:20,2026-10-04T10:36,P2,Network,VPN won't connect,user237@contoso-health.example,1,false,false,KB1060
+HD-20380,2026-10-04T05:53,2026-10-04T15:58,P3,Email,Shared mailbox access,user028@contoso-health.example,6,true,false,
+HD-20588,2026-10-04T09:43,2026-10-04T16:17,P3,Hardware,Printer offline,user145@contoso-health.example,5,false,false,KB1061
+HD-20328,2026-10-04T09:48,2026-10-04T15:04,P2,Network,VPN won't connect,user237@contoso-health.example,2,false,false,KB1045
+HD-20066,2026-10-04T10:44,2026-10-04T19:15,P3,Access,Password reset,user208@contoso-health.example,1,false,false,KB1007
+HD-21126,2026-10-04T13:20,2026-10-05T04:46,P3,Access,Password reset,user093@contoso-health.example,1,false,false,KB1082
+HD-20597,2026-10-04T13:59,2026-10-04T21:33,P3,Access,Account lockout,user168@contoso-health.example,1,false,false,KB1012
+HD-20848,2026-10-04T15:19,2026-10-04T20:39,P3,Access,Password reset,user166@contoso-health.example,1,false,false,KB1029
+HD-20922,2026-10-04T17:10,2026-10-05T18:19,P3,Hardware,Printer offline,user122@contoso-health.example,1,false,false,KB1023
+HD-20054,2026-10-04T18:37,2026-10-04T22:47,P3,Access,Password reset,user226@contoso-health.example,1,false,false,KB1073
+HD-21052,2026-10-04T18:42,2026-10-05T00:52,P2,Network,VPN won't connect,user054@contoso-health.example,1,false,false,KB1065
+HD-21050,2026-10-04T20:43,2026-10-05T07:49,P3,Access,Password reset,user113@contoso-health.example,1,false,false,KB1045
+HD-21445,2026-10-04T21:35,2026-10-04T23:14,P2,Access,Account lockout,user190@contoso-health.example,1,false,false,KB1080
+HD-20581,2026-10-04T21:42,2026-10-05T17:09,P3,Email,Shared mailbox access,user117@contoso-health.example,6,false,false,
+HD-21335,2026-10-04T21:56,2026-10-05T08:43,P3,Access,Password reset,user120@contoso-health.example,1,false,false,KB1021
+HD-20868,2026-10-04T22:55,2026-10-05T19:50,P3,Access,Account lockout,user216@contoso-health.example,1,false,false,
+HD-20504,2026-10-05T01:21,2026-10-06T16:06,P4,Applications,Software install,user065@contoso-health.example,1,false,false,KB1085
+HD-20497,2026-10-05T02:40,2026-10-05T11:06,P4,Applications,Teams audio issues,user154@contoso-health.example,6,false,false,
+HD-20563,2026-10-05T03:00,2026-10-05T14:42,P3,Access,Password reset,user210@contoso-health.example,1,false,false,KB1090
+HD-21330,2026-10-05T05:13,2026-10-05T14:56,P2,Email,Email not syncing,user140@contoso-health.example,2,true,false,KB1043
+HD-20604,2026-10-05T07:38,2026-10-05T13:33,P2,Applications,EHR login error,user239@contoso-health.example,1,false,false,
+HD-20251,2026-10-05T08:47,2026-10-05T11:20,P2,Applications,EHR login error,user032@contoso-health.example,1,false,false,
+HD-20271,2026-10-05T15:46,2026-10-05T17:11,P2,Network,VPN won't connect,user194@contoso-health.example,5,false,false,
+HD-20110,2026-10-05T19:08,2026-10-06T07:13,P3,Access,Password reset,user137@contoso-health.example,1,false,false,KB1066
+HD-21358,2026-10-05T22:33,2026-10-06T02:38,P2,Applications,EHR login error,user135@contoso-health.example,1,false,false,KB1024
+HD-21128,2026-10-05T23:47,2026-10-06T03:22,P2,Access,Password reset,user236@contoso-health.example,1,false,false,KB1033
+HD-20913,2026-10-06T00:34,2026-10-06T09:23,P2,Network,VPN won't connect,user194@contoso-health.example,6,false,false,
+HD-21379,2026-10-06T02:15,2026-10-06T13:32,P3,Access,Password reset,user018@contoso-health.example,1,false,false,KB1030
+HD-20195,2026-10-06T08:22,2026-10-06T11:36,P3,Access,MFA enrollment,user072@contoso-health.example,1,false,false,KB1034
+HD-20273,2026-10-06T08:34,2026-10-06T20:09,P3,Access,Password reset,user147@contoso-health.example,1,false,false,KB1091
+HD-20340,2026-10-06T09:14,2026-10-10T18:23,P4,Applications,Teams audio issues,user054@contoso-health.example,2,false,false,KB1087
+HD-21227,2026-10-06T11:00,2026-10-06T12:43,P2,Access,Password reset,user012@contoso-health.example,1,false,false,
+HD-20712,2026-10-06T11:42,2026-10-06T19:55,P2,Email,Email not syncing,user045@contoso-health.example,1,false,false,KB1096
+HD-20838,2026-10-06T11:43,2026-10-07T00:45,P3,Access,Account lockout,user055@contoso-health.example,1,false,false,
+HD-21437,2026-10-06T12:44,2026-10-06T19:35,P2,Access,Password reset,user113@contoso-health.example,1,false,false,KB1039
+HD-20540,2026-10-06T13:22,2026-10-06T21:31,P3,Access,Account lockout,user201@contoso-health.example,1,false,false,KB1099
+HD-21399,2026-10-06T13:44,2026-10-06T17:51,P2,Network,VPN won't connect,user081@contoso-health.example,4,false,false,
+HD-20972,2026-10-06T18:23,2026-10-08T03:46,P3,Access,Password reset,user124@contoso-health.example,1,false,false,KB1027
+HD-21383,2026-10-06T19:12,2026-10-07T06:24,P4,Hardware,New laptop setup,user114@contoso-health.example,1,false,false,KB1023
+HD-20039,2026-10-06T20:59,2026-10-07T11:59,P2,Email,Email not syncing,user019@contoso-health.example,4,false,false,KB1079
+HD-20614,2026-10-06T21:03,2026-10-07T08:51,P3,Access,MFA enrollment,user129@contoso-health.example,4,false,false,
+HD-20214,2026-10-06T22:14,2026-10-07T13:53,P3,Access,MFA enrollment,user135@contoso-health.example,1,false,false,
+HD-21224,2026-10-06T22:18,2026-10-08T04:07,P4,Applications,Teams audio issues,user085@contoso-health.example,1,false,false,KB1090
+HD-21044,2026-10-06T23:30,2026-10-07T17:22,P3,Hardware,Printer offline,user139@contoso-health.example,4,true,false,KB1055
+HD-21091,2026-10-06T23:47,2026-10-07T15:45,P3,Hardware,Printer offline,user018@contoso-health.example,1,false,false,
+HD-20303,2026-10-06T23:48,2026-10-09T00:26,P4,Applications,Software install,user156@contoso-health.example,1,false,false,KB1000
+HD-20231,2026-10-07T01:30,2026-10-07T04:23,P2,Email,Email not syncing,user044@contoso-health.example,1,false,false,KB1046
+HD-21351,2026-10-07T01:54,2026-10-07T18:56,P3,Access,MFA enrollment,user178@contoso-health.example,4,true,false,
+HD-21102,2026-10-07T02:31,2026-10-07T13:54,P3,Hardware,Printer offline,user122@contoso-health.example,1,false,false,
+HD-21006,2026-10-07T02:49,2026-10-09T15:17,P4,Applications,Software install,user073@contoso-health.example,1,false,false,KB1058
+HD-20794,2026-10-07T02:54,2026-10-09T04:17,P4,Hardware,New laptop setup,user079@contoso-health.example,3,false,false,KB1044
+HD-20455,2026-10-07T07:30,2026-10-07T13:31,P3,Access,Account lockout,user140@contoso-health.example,1,false,false,KB1004
+HD-20133,2026-10-07T10:07,2026-10-08T01:05,P3,Access,MFA enrollment,user103@contoso-health.example,1,false,false,
+HD-20083,2026-10-07T11:37,2026-10-08T19:17,P3,Access,MFA enrollment,user064@contoso-health.example,4,true,false,
+HD-20524,2026-10-07T13:02,2026-10-07T15:05,P2,Access,Password reset,user002@contoso-health.example,1,false,false,KB1052
+HD-20731,2026-10-07T18:14,2026-10-08T07:57,P2,Network,VPN won't connect,user204@contoso-health.example,1,false,false,
+HD-20813,2026-10-07T18:31,2026-10-08T10:03,P3,Hardware,Printer offline,user091@contoso-health.example,6,true,false,
+HD-20738,2026-10-07T19:06,2026-10-09T00:10,P3,Access,Account lockout,user038@contoso-health.example,6,true,false,
+HD-20851,2026-10-07T19:10,2026-10-07T21:51,P2,Network,VPN won't connect,user116@contoso-health.example,1,false,false,KB1052
+HD-20957,2026-10-07T20:06,2026-10-08T15:02,P3,Access,Password reset,user035@contoso-health.example,1,false,false,KB1026
+HD-20902,2026-10-07T20:37,2026-10-08T05:44,P3,Access,Password reset,user160@contoso-health.example,1,false,false,KB1084
+HD-21108,2026-10-07T23:18,2026-10-08T11:10,P3,Access,Password reset,user206@contoso-health.example,3,true,false,KB1043
+HD-20174,2026-10-08T00:01,2026-10-08T13:59,P3,Access,Account lockout,user140@contoso-health.example,1,false,false,KB1070
+HD-20243,2026-10-08T01:16,2026-10-08T01:54,P2,Access,Account lockout,user080@contoso-health.example,1,false,false,
+HD-21154,2026-10-08T05:33,2026-10-09T09:58,P4,Applications,Software install,user115@contoso-health.example,1,false,false,KB1042
+HD-20348,2026-10-08T09:12,2026-10-08T12:36,P2,Network,VPN won't connect,user025@contoso-health.example,3,true,false,KB1026
+HD-20660,2026-10-08T09:41,2026-10-08T20:42,P3,Access,Password reset,user176@contoso-health.example,1,false,false,KB1009
+HD-20834,2026-10-08T11:32,2026-10-08T18:03,P3,Access,MFA enrollment,user184@contoso-health.example,3,true,false,
+HD-20180,2026-10-08T12:11,2026-10-09T00:27,P3,Access,MFA enrollment,user031@contoso-health.example,4,false,false,
+HD-20051,2026-10-08T12:39,2026-10-08T14:24,P2,Access,Password reset,user125@contoso-health.example,4,true,false,KB1083
+HD-20880,2026-10-08T18:06,2026-10-08T23:26,P3,Hardware,Printer offline,user112@contoso-health.example,1,false,false,KB1009
+HD-20914,2026-10-08T21:42,2026-10-08T23:14,P2,Network,VPN won't connect,user033@contoso-health.example,5,false,false,
+HD-20530,2026-10-08T21:44,2026-10-09T18:52,P3,Access,Password reset,user210@contoso-health.example,1,false,false,KB1052
+HD-20494,2026-10-08T21:57,2026-10-09T10:14,P3,Access,Account lockout,user013@contoso-health.example,4,false,false,KB1008
+HD-20876,2026-10-08T22:31,2026-10-09T19:32,P3,Access,Password reset,user116@contoso-health.example,1,false,false,KB1070
+HD-20935,2026-10-08T22:51,2026-10-10T16:16,P3,Access,Password reset,user187@contoso-health.example,1,false,false,KB1065
+HD-20730,2026-10-08T23:30,2026-10-09T05:41,P3,Access,Password reset,user030@contoso-health.example,1,false,false,KB1024
+HD-21256,2026-10-09T01:20,2026-10-09T17:10,P3,Access,Password reset,user055@contoso-health.example,1,false,false,KB1025
+HD-20686,2026-10-09T03:38,2026-10-09T14:40,P2,Network,VPN won't connect,user093@contoso-health.example,3,false,false,
+HD-20484,2026-10-09T03:53,2026-10-10T11:19,P4,Hardware,New laptop setup,user174@contoso-health.example,5,false,false,KB1006
+HD-20033,2026-10-09T06:30,2026-10-09T12:23,P2,Email,Email not syncing,user019@contoso-health.example,4,false,false,KB1057
+HD-20817,2026-10-09T08:38,2026-10-10T01:12,P3,Access,MFA enrollment,user110@contoso-health.example,1,false,false,
+HD-20105,2026-10-09T10:32,2026-10-10T08:12,P3,Access,Account lockout,user184@contoso-health.example,5,false,false,KB1052
+HD-20626,2026-10-09T14:09,2026-10-10T09:52,P3,Access,MFA enrollment,user145@contoso-health.example,2,false,false,
+HD-20566,2026-10-09T14:21,2026-10-10T02:41,P3,Hardware,Printer offline,user149@contoso-health.example,6,true,false,KB1091
+HD-21004,2026-10-09T14:55,2026-10-09T19:10,P2,Applications,EHR login error,user067@contoso-health.example,3,false,false,KB1028
+HD-21056,2026-10-09T17:12,2026-10-10T06:38,P4,Applications,Teams audio issues,user021@contoso-health.example,1,false,false,
+HD-21402,2026-10-09T22:35,2026-10-10T05:17,P3,Hardware,Printer offline,user222@contoso-health.example,1,false,false,KB1093
+HD-20226,2026-10-09T23:59,2026-10-10T11:23,P2,Email,Email not syncing,user145@contoso-health.example,1,false,false,KB1043
+HD-20671,2026-10-10T02:59,2026-10-10T08:26,P2,Email,Email not syncing,user024@contoso-health.example,2,false,false,
+HD-20438,2026-10-10T03:10,2026-10-10T09:23,P2,Access,Password reset,user214@contoso-health.example,4,true,false,KB1083
+HD-20949,2026-10-10T04:53,2026-10-10T07:23,P2,Applications,EHR login error,user072@contoso-health.example,2,false,false,KB1096
+HD-21467,2026-10-10T06:54,2026-10-10T15:23,P3,Access,Account lockout,user239@contoso-health.example,5,false,false,KB1049
+HD-20751,2026-10-10T07:53,2026-10-12T00:10,P4,Hardware,New laptop setup,user077@contoso-health.example,3,false,false,KB1008
+HD-21303,2026-10-10T07:56,2026-10-10T23:34,P3,Access,MFA enrollment,user174@contoso-health.example,6,false,false,
+HD-21398,2026-10-10T09:03,2026-10-11T02:37,P3,Access,Password reset,user065@contoso-health.example,1,false,false,KB1021
+HD-20507,2026-10-10T09:45,2026-10-10T15:46,P3,Access,Account lockout,user013@contoso-health.example,1,false,false,
+HD-20826,2026-10-10T11:06,2026-10-11T21:15,P3,Hardware,Printer offline,user130@contoso-health.example,5,true,true,KB1086
+HD-20828,2026-10-10T11:25,2026-10-10T21:36,P3,Access,Account lockout,user104@contoso-health.example,1,false,false,KB1013
+HD-21494,2026-10-10T11:46,2026-10-10T21:18,P3,Hardware,Printer offline,user007@contoso-health.example,1,false,false,
+HD-20990,2026-10-10T14:22,2026-10-11T12:26,P3,Access,Password reset,user139@contoso-health.example,1,false,false,KB1087
+HD-20827,2026-10-10T15:13,2026-10-11T01:05,P3,Access,Password reset,user213@contoso-health.example,1,false,false,KB1032
+HD-20182,2026-10-10T15:45,2026-10-10T22:07,P3,Access,Password reset,user085@contoso-health.example,1,false,false,
+HD-20963,2026-10-10T15:48,2026-10-11T12:55,P4,Applications,Software install,user043@contoso-health.example,1,false,false,KB1058
+HD-21499,2026-10-10T15:51,2026-10-10T22:29,P3,Hardware,Printer offline,user198@contoso-health.example,5,false,false,
+HD-20050,2026-10-10T16:26,2026-10-13T21:46,P4,Hardware,New laptop setup,user110@contoso-health.example,6,false,false,KB1093
+HD-20556,2026-10-10T17:01,2026-10-11T06:21,P2,Network,VPN won't connect,user128@contoso-health.example,2,false,false,
+HD-21279,2026-10-10T18:30,2026-10-11T06:09,P3,Access,Password reset,user134@contoso-health.example,5,false,false,
+HD-20059,2026-10-10T23:29,2026-10-11T07:13,P3,Access,Password reset,user150@contoso-health.example,1,false,false,KB1031
+HD-21317,2026-10-11T00:08,2026-10-11T07:10,P2,Email,Email not syncing,user011@contoso-health.example,1,false,false,KB1067
+HD-21338,2026-10-11T00:46,2026-10-11T02:43,P1,Network,Site-wide outage,user138@contoso-health.example,4,true,false,
+HD-20869,2026-10-11T01:41,2026-10-12T22:27,P4,Applications,Teams audio issues,user174@contoso-health.example,1,false,false,KB1090
+HD-21404,2026-10-11T02:21,2026-10-11T13:04,P3,Access,Account lockout,user164@contoso-health.example,1,false,false,KB1056
+HD-20192,2026-10-11T02:49,2026-10-11T20:03,P3,Access,Account lockout,user078@contoso-health.example,6,true,false,
+HD-20206,2026-10-11T06:19,2026-10-11T09:44,P2,Network,VPN won't connect,user215@contoso-health.example,3,false,false,
+HD-20167,2026-10-11T10:00,2026-10-11T20:49,P3,Access,Password reset,user070@contoso-health.example,1,false,false,KB1051
+HD-20137,2026-10-11T11:31,2026-10-11T21:17,P3,Access,MFA enrollment,user169@contoso-health.example,5,true,false,KB1000
+HD-21152,2026-10-11T12:05,2026-10-11T18:24,P3,Access,MFA enrollment,user089@contoso-health.example,5,false,false,
+HD-21414,2026-10-11T14:28,2026-10-11T22:25,P3,Access,Password reset,user196@contoso-health.example,1,false,false,KB1020
+HD-21198,2026-10-11T16:22,2026-10-12T13:15,P3,Access,MFA enrollment,user059@contoso-health.example,6,true,false,
+HD-20893,2026-10-11T18:30,2026-10-11T20:51,P2,Email,Shared mailbox access,user022@contoso-health.example,1,false,false,KB1060
+HD-20735,2026-10-11T22:57,2026-10-12T03:39,P3,Access,Password reset,user166@contoso-health.example,1,false,false,KB1053
+HD-20181,2026-10-12T04:30,2026-10-12T13:34,P3,Hardware,Printer offline,user101@contoso-health.example,1,false,false,KB1018
+HD-20483,2026-10-12T04:45,2026-10-12T05:43,P2,Access,Password reset,user090@contoso-health.example,1,false,false,KB1039
+HD-21493,2026-10-12T08:12,2026-10-12T15:54,P3,Access,MFA enrollment,user062@contoso-health.example,6,false,false,
+HD-20537,2026-10-12T09:17,2026-10-12T23:42,P3,Access,MFA enrollment,user153@contoso-health.example,4,false,false,
+HD-21394,2026-10-12T13:16,2026-10-12T16:40,P2,Network,VPN won't connect,user237@contoso-health.example,1,false,false,
+HD-21002,2026-10-12T15:08,2026-10-12T22:00,P2,Email,Email not syncing,user226@contoso-health.example,1,false,false,KB1081
+HD-20859,2026-10-12T18:26,2026-10-13T06:34,P3,Hardware,Printer offline,user130@contoso-health.example,1,false,false,
+HD-21104,2026-10-12T19:28,2026-10-13T01:47,P3,Access,Account lockout,user171@contoso-health.example,1,false,false,KB1024
+HD-20630,2026-10-12T19:53,2026-10-13T06:19,P3,Access,Password reset,user039@contoso-health.example,1,false,false,KB1016
+HD-20555,2026-10-12T21:29,2026-10-13T02:54,P2,Applications,EHR login error,user008@contoso-health.example,3,false,false,
+HD-20474,2026-10-12T23:18,2026-10-13T05:53,P2,Network,VPN won't connect,user197@contoso-health.example,3,true,false,
+HD-20761,2026-10-13T00:28,2026-10-13T12:45,P3,Access,Account lockout,user101@contoso-health.example,1,false,false,
+HD-20961,2026-10-13T04:13,2026-10-14T03:52,P4,Hardware,New laptop setup,user024@contoso-health.example,5,false,false,KB1073
+HD-20900,2026-10-13T05:05,2026-10-13T13:57,P3,Access,Password reset,user156@contoso-health.example,5,false,false,KB1028
+HD-20112,2026-10-13T05:48,2026-10-13T22:31,P3,Access,Account lockout,user078@contoso-health.example,3,false,false,KB1030
+HD-21173,2026-10-13T07:21,2026-10-13T11:19,P2,Network,VPN won't connect,user225@contoso-health.example,5,false,false,KB1075
+HD-21486,2026-10-13T07:34,2026-10-14T11:55,P3,Access,Password reset,user052@contoso-health.example,1,false,false,KB1023
+HD-20855,2026-10-13T09:37,2026-10-13T15:45,P3,Access,Password reset,user141@contoso-health.example,1,false,false,
+HD-21137,2026-10-13T15:04,2026-10-13T20:32,P3,Access,Password reset,user205@contoso-health.example,5,true,true,KB1051
+HD-20129,2026-10-13T15:25,2026-10-14T01:17,P2,Email,Email not syncing,user096@contoso-health.example,4,false,true,
+HD-21123,2026-10-13T15:27,2026-10-14T11:38,P4,Applications,Software install,user166@contoso-health.example,4,true,false,KB1011
+HD-21263,2026-10-13T16:48,2026-10-13T20:28,P3,Access,Account lockout,user168@contoso-health.example,1,false,false,KB1039
+HD-20690,2026-10-13T17:18,2026-10-14T09:53,P3,Email,Shared mailbox access,user196@contoso-health.example,1,false,false,KB1090
+HD-21080,2026-10-13T17:23,2026-10-14T06:00,P3,Access,Account lockout,user024@contoso-health.example,1,false,false,KB1076
+HD-21039,2026-10-13T17:30,2026-10-14T02:54,P3,Access,MFA enrollment,user219@contoso-health.example,5,false,false,
+HD-20212,2026-10-13T20:47,2026-10-14T00:39,P2,Network,VPN won't connect,user085@contoso-health.example,5,false,false,
+HD-20747,2026-10-13T21:23,2026-10-14T04:22,P3,Access,Password reset,user002@contoso-health.example,1,false,false,KB1024
+HD-21446,2026-10-13T21:39,2026-10-14T07:48,P3,Access,MFA enrollment,user120@contoso-health.example,2,false,false,
+HD-21146,2026-10-14T00:23,2026-10-14T10:14,P3,Hardware,Printer offline,user107@contoso-health.example,1,false,false,KB1092
+HD-21337,2026-10-14T03:49,2026-10-14T08:04,P2,Email,Shared mailbox access,user058@contoso-health.example,1,false,false,
+HD-20060,2026-10-14T04:00,2026-10-14T16:44,P3,Access,Account lockout,user181@contoso-health.example,1,false,false,KB1054
+HD-21046,2026-10-14T04:01,2026-10-14T05:49,P2,Applications,EHR login error,user177@contoso-health.example,3,false,false,
+HD-20853,2026-10-14T05:04,2026-10-14T08:16,P2,Network,VPN won't connect,user237@contoso-health.example,3,false,false,
+HD-21209,2026-10-14T05:05,2026-10-14T06:57,P2,Applications,EHR login error,user094@contoso-health.example,1,false,false,KB1076
+HD-20246,2026-10-14T06:50,2026-10-14T14:15,P2,Email,Email not syncing,user141@contoso-health.example,6,false,false,KB1071
+HD-21433,2026-10-14T06:53,2026-10-14T09:05,P2,Network,VPN won't connect,user238@contoso-health.example,4,true,false,KB1038
+HD-20942,2026-10-14T07:11,2026-10-14T21:04,P2,Network,VPN won't connect,user197@contoso-health.example,3,false,false,
+HD-20247,2026-10-14T09:12,2026-10-16T04:30,P4,Hardware,New laptop setup,user161@contoso-health.example,1,false,false,KB1017
+HD-21440,2026-10-14T10:50,2026-10-14T19:34,P3,Access,Password reset,user156@contoso-health.example,1,false,false,KB1043
+HD-21452,2026-10-14T11:13,2026-10-14T20:27,P2,Access,Account lockout,user178@contoso-health.example,1,false,false,
+HD-20970,2026-10-14T13:32,2026-10-14T15:00,P2,Access,Password reset,user083@contoso-health.example,1,false,false,
+HD-20015,2026-10-14T15:46,2026-10-15T20:39,P3,Access,Password reset,user190@contoso-health.example,1,false,false,KB1069
+HD-20680,2026-10-14T16:04,2026-10-15T13:21,P3,Access,MFA enrollment,user120@contoso-health.example,4,false,true,
+HD-20237,2026-10-14T18:38,2026-10-16T07:08,P3,Access,Account lockout,user090@contoso-health.example,1,false,false,KB1050
+HD-20685,2026-10-14T20:16,2026-10-15T02:44,P3,Access,Password reset,user132@contoso-health.example,1,false,false,KB1001
+HD-20444,2026-10-14T21:00,2026-10-16T17:45,P3,Hardware,Printer offline,user149@contoso-health.example,2,true,false,KB1074
+HD-20506,2026-10-15T00:24,2026-10-15T04:02,P3,Access,MFA enrollment,user119@contoso-health.example,6,false,false,
+HD-21113,2026-10-15T01:35,2026-10-15T06:50,P2,Network,VPN won't connect,user069@contoso-health.example,1,false,false,
+HD-20472,2026-10-15T02:28,2026-10-17T10:08,P4,Applications,Teams audio issues,user139@contoso-health.example,1,false,false,KB1028
+HD-20656,2026-10-15T02:59,2026-10-15T11:39,P3,Access,Password reset,user016@contoso-health.example,1,false,false,KB1099
+HD-21090,2026-10-15T04:23,2026-10-15T07:42,P2,Email,Shared mailbox access,user118@contoso-health.example,1,false,false,
+HD-20559,2026-10-15T06:00,2026-10-15T09:24,P3,Hardware,Printer offline,user195@contoso-health.example,1,false,false,KB1060
+HD-20486,2026-10-15T07:11,2026-10-15T21:42,P3,Access,Password reset,user224@contoso-health.example,1,false,false,KB1084
+HD-20300,2026-10-15T07:31,2026-10-15T18:52,P3,Access,Password reset,user108@contoso-health.example,1,false,false,KB1059
+HD-20230,2026-10-15T08:07,2026-10-15T16:52,P3,Access,Password reset,user020@contoso-health.example,1,false,false,KB1057
+HD-20754,2026-10-15T08:22,2026-10-15T16:26,P2,Email,Email not syncing,user103@contoso-health.example,3,false,false,KB1015
+HD-21468,2026-10-15T08:22,2026-10-15T12:16,P1,Network,Site-wide outage,user238@contoso-health.example,5,true,false,
+HD-20818,2026-10-15T11:44,2026-10-15T22:40,P3,Access,Password reset,user192@contoso-health.example,1,false,false,KB1072
+HD-20951,2026-10-15T12:41,2026-10-16T00:40,P3,Access,Account lockout,user108@contoso-health.example,6,false,true,KB1064
+HD-20715,2026-10-15T14:50,2026-10-15T16:38,P1,Network,Site-wide outage,user096@contoso-health.example,4,false,false,
+HD-21326,2026-10-15T18:47,2026-10-16T00:42,P3,Access,Account lockout,user199@contoso-health.example,5,true,false,KB1088
+HD-21029,2026-10-15T20:49,2026-10-16T00:54,P2,Network,VPN won't connect,user193@contoso-health.example,1,false,false,KB1062
+HD-20982,2026-10-16T00:03,2026-10-17T10:32,P3,Access,MFA enrollment,user072@contoso-health.example,6,true,false,
+HD-21043,2026-10-16T00:34,2026-10-16T14:46,P3,Access,MFA enrollment,user109@contoso-health.example,3,false,false,
+HD-20562,2026-10-16T01:24,2026-10-16T05:09,P2,Email,Shared mailbox access,user110@contoso-health.example,1,false,false,KB1033
+HD-21005,2026-10-16T02:15,2026-10-19T10:30,P4,Hardware,New laptop setup,user053@contoso-health.example,4,true,false,KB1048
+HD-21179,2026-10-16T03:09,2026-10-16T20:11,P4,Applications,Software install,user191@contoso-health.example,4,true,false,KB1052
+HD-20035,2026-10-16T04:32,2026-10-16T18:45,P3,Access,MFA enrollment,user177@contoso-health.example,1,false,false,
+HD-21443,2026-10-16T09:02,2026-10-17T01:48,P2,Email,Email not syncing,user228@contoso-health.example,1,false,false,
+HD-21373,2026-10-16T09:38,2026-10-16T14:41,P3,Access,Password reset,user116@contoso-health.example,1,false,false,KB1012
+HD-20513,2026-10-16T11:36,2026-10-16T23:42,P3,Access,Password reset,user169@contoso-health.example,1,false,false,KB1098
+HD-21386,2026-10-16T13:21,2026-10-18T09:32,P4,Applications,Teams audio issues,user173@contoso-health.example,1,false,false,
+HD-20357,2026-10-16T13:35,2026-10-16T15:01,P2,Network,VPN won't connect,user025@contoso-health.example,2,false,false,
+HD-21236,2026-10-16T14:05,2026-10-16T23:07,P3,Hardware,Printer offline,user050@contoso-health.example,6,false,true,KB1057
+HD-20185,2026-10-16T15:26,2026-10-17T23:03,P4,Applications,Software install,user049@contoso-health.example,6,false,false,KB1095
+HD-20443,2026-10-16T16:51,2026-10-17T18:07,P3,Access,Password reset,user127@contoso-health.example,1,false,false,KB1008
+HD-20466,2026-10-16T17:49,2026-10-18T04:14,P4,Hardware,New laptop setup,user223@contoso-health.example,5,false,false,KB1038
+HD-20505,2026-10-16T18:11,2026-10-17T08:05,P3,Access,Account lockout,user096@contoso-health.example,1,false,false,KB1089
+HD-21215,2026-10-16T19:41,2026-10-17T02:38,P3,Access,MFA enrollment,user122@contoso-health.example,3,true,false,KB1076
+HD-20086,2026-10-16T22:56,2026-10-17T09:53,P3,Access,Password reset,user237@contoso-health.example,1,false,false,KB1048
+HD-20978,2026-10-16T23:23,2026-10-17T14:45,P3,Hardware,Printer offline,user065@contoso-health.example,3,true,false,KB1035
+HD-21234,2026-10-16T23:35,2026-10-17T10:36,P2,Access,MFA enrollment,user219@contoso-health.example,6,true,true,
+HD-20650,2026-10-17T01:38,2026-10-17T05:31,P2,Network,VPN won't connect,user194@contoso-health.example,1,false,false,KB1020
+HD-20634,2026-10-17T01:50,2026-10-17T10:05,P3,Access,Account lockout,user209@contoso-health.example,5,true,false,
+HD-20839,2026-10-17T03:28,2026-10-17T17:01,P4,Applications,Software install,user177@contoso-health.example,6,false,false,KB1033
+HD-20549,2026-10-17T06:11,2026-10-17T08:29,P2,Network,VPN won't connect,user085@contoso-health.example,4,false,false,
+HD-20030,2026-10-17T10:07,2026-10-19T10:09,P4,Applications,Software install,user225@contoso-health.example,1,false,false,KB1054
+HD-20448,2026-10-17T11:33,2026-10-17T20:34,P3,Access,Password reset,user129@contoso-health.example,1,false,false,KB1037
+HD-21070,2026-10-17T12:19,2026-10-17T17:03,P2,Network,VPN won't connect,user042@contoso-health.example,1,false,false,KB1001
+HD-20837,2026-10-17T13:13,2026-10-18T09:54,P4,Applications,Teams audio issues,user036@contoso-health.example,6,true,false,
+HD-20705,2026-10-17T14:19,2026-10-19T04:38,P3,Access,Account lockout,user169@contoso-health.example,1,false,false,KB1092
+HD-20324,2026-10-17T14:59,2026-10-18T01:30,P3,Access,Password reset,user015@contoso-health.example,1,false,false,KB1087
+HD-20305,2026-10-17T16:43,2026-10-19T01:50,P4,Applications,Software install,user171@contoso-health.example,4,false,false,KB1080
+HD-20845,2026-10-17T20:04,2026-10-17T23:06,P3,Access,MFA enrollment,user138@contoso-health.example,6,false,false,
+HD-20633,2026-10-17T20:56,2026-10-17T21:47,P2,Network,VPN won't connect,user012@contoso-health.example,1,false,false,KB1053
+HD-21099,2026-10-17T22:39,2026-10-18T07:37,P3,Hardware,Printer offline,user024@contoso-health.example,1,false,false,
+HD-20119,2026-10-18T01:31,2026-10-18T18:56,P3,Email,Shared mailbox access,user184@contoso-health.example,1,false,false,
+HD-21371,2026-10-18T02:00,2026-10-18T09:44,P3,Access,Password reset,user226@contoso-health.example,1,false,false,KB1005
+HD-21058,2026-10-18T02:52,2026-10-20T12:45,P3,Hardware,Printer offline,user042@contoso-health.example,1,false,false,KB1039
+HD-20275,2026-10-18T03:05,2026-10-18T12:59,P3,Access,MFA enrollment,user077@contoso-health.example,4,true,false,
+HD-20118,2026-10-18T05:02,2026-10-19T06:55,P4,Applications,Teams audio issues,user084@contoso-health.example,2,true,false,KB1025
+HD-21028,2026-10-18T05:45,2026-10-18T15:51,P2,Email,Email not syncing,user029@contoso-health.example,6,true,false,KB1058
+HD-21041,2026-10-18T06:10,2026-10-18T16:23,P4,Applications,Software install,user147@contoso-health.example,1,false,false,KB1022
+HD-20264,2026-10-18T11:22,2026-10-18T18:52,P3,Access,Password reset,user238@contoso-health.example,1,false,false,KB1086
+HD-20847,2026-10-18T12:21,2026-10-18T21:28,P3,Access,Account lockout,user190@contoso-health.example,1,false,false,KB1096
+HD-21186,2026-10-18T12:50,2026-10-18T15:14,P2,Network,VPN won't connect,user165@contoso-health.example,1,false,false,KB1054
+HD-20178,2026-10-18T14:06,2026-10-19T07:23,P3,Hardware,Printer offline,user107@contoso-health.example,1,false,false,
+HD-20169,2026-10-18T18:17,2026-10-23T08:35,P4,Applications,Software install,user087@contoso-health.example,6,false,false,
+HD-20773,2026-10-18T19:11,2026-10-18T20:38,P2,Applications,EHR login error,user099@contoso-health.example,1,false,false,KB1053
+HD-20452,2026-10-18T19:12,2026-10-21T23:45,P4,Applications,Software install,user059@contoso-health.example,3,false,false,KB1062
+HD-20875,2026-10-18T21:25,2026-10-19T09:36,P3,Access,MFA enrollment,user209@contoso-health.example,3,true,true,KB1069
+HD-20554,2026-10-18T21:38,2026-10-21T08:31,P4,Applications,Software install,user065@contoso-health.example,1,false,false,KB1017
+HD-21463,2026-10-18T23:14,2026-10-19T05:04,P3,Access,Password reset,user059@contoso-health.example,1,false,false,KB1080
+HD-21030,2026-10-19T00:48,2026-10-19T15:56,P3,Access,MFA enrollment,user065@contoso-health.example,1,false,false,
+HD-20171,2026-10-19T02:13,2026-10-20T07:21,P3,Access,MFA enrollment,user006@contoso-health.example,6,true,false,
+HD-21448,2026-10-19T03:38,2026-10-19T15:00,P3,Access,Password reset,user220@contoso-health.example,1,false,false,KB1003
+HD-20492,2026-10-19T04:37,2026-10-19T13:56,P3,Hardware,Printer offline,user149@contoso-health.example,1,false,false,KB1002
+HD-20234,2026-10-19T05:22,2026-10-19T06:26,P1,Network,Site-wide outage,user144@contoso-health.example,5,false,false,
+HD-21017,2026-10-19T07:48,2026-10-19T13:41,P2,Network,VPN won't connect,user171@contoso-health.example,4,false,false,KB1009
+HD-20819,2026-10-19T08:07,2026-10-20T18:59,P4,Applications,Teams audio issues,user149@contoso-health.example,4,false,false,
+HD-20612,2026-10-19T09:03,2026-10-20T07:09,P4,Applications,Software install,user057@contoso-health.example,1,false,false,
+HD-20873,2026-10-19T10:31,2026-10-20T05:38,P3,Access,Password reset,user107@contoso-health.example,1,false,false,KB1091
+HD-20280,2026-10-19T10:59,2026-10-22T10:35,P4,Hardware,New laptop setup,user133@contoso-health.example,1,false,false,KB1032
+HD-20094,2026-10-19T12:49,2026-10-19T20:44,P3,Access,Account lockout,user094@contoso-health.example,1,false,false,KB1081
+HD-20017,2026-10-19T13:11,2026-10-19T20:20,P3,Access,Account lockout,user208@contoso-health.example,1,false,false,KB1029
+HD-20409,2026-10-19T13:20,2026-10-19T23:37,P2,Email,Email not syncing,user086@contoso-health.example,1,false,false,
+HD-21160,2026-10-19T13:21,2026-10-20T09:12,P4,Applications,Software install,user182@contoso-health.example,5,true,false,KB1059
+HD-20569,2026-10-19T13:49,2026-10-20T01:02,P4,Applications,Software install,user234@contoso-health.example,3,true,false,KB1077
+HD-20323,2026-10-19T15:22,2026-10-20T16:27,P4,Hardware,New laptop setup,user130@contoso-health.example,1,false,false,KB1049
+HD-20844,2026-10-19T17:26,2026-10-19T20:33,P2,Network,VPN won't connect,user082@contoso-health.example,5,true,false,
+HD-21449,2026-10-19T18:18,2026-10-20T03:08,P3,Access,MFA enrollment,user037@contoso-health.example,5,false,false,KB1092
+HD-21310,2026-10-19T18:45,2026-10-20T08:26,P4,Applications,Teams audio issues,user186@contoso-health.example,1,false,false,
+HD-20098,2026-10-19T21:42,2026-10-20T05:35,P3,Access,MFA enrollment,user021@contoso-health.example,3,false,false,
+HD-20840,2026-10-19T22:18,2026-10-20T14:21,P4,Applications,Software install,user089@contoso-health.example,1,false,false,
+HD-20390,2026-10-19T22:52,2026-10-20T04:45,P2,Applications,EHR login error,user217@contoso-health.example,1,false,false,
+HD-20276,2026-10-19T23:34,2026-10-20T10:05,P3,Access,Password reset,user167@contoso-health.example,1,false,false,KB1043
+HD-20821,2026-10-20T00:46,2026-10-20T07:11,P2,Access,MFA enrollment,user026@contoso-health.example,5,false,false,
+HD-21217,2026-10-20T01:11,2026-10-20T03:34,P2,Access,Password reset,user202@contoso-health.example,1,false,false,KB1066
+HD-21095,2026-10-20T04:15,2026-10-21T23:17,P4,Applications,Teams audio issues,user026@contoso-health.example,1,false,false,
+HD-20257,2026-10-20T04:40,2026-10-21T01:37,P3,Email,Shared mailbox access,user136@contoso-health.example,1,false,false,
+HD-20616,2026-10-20T05:15,2026-10-20T18:38,P2,Applications,EHR login error,user182@contoso-health.example,1,false,false,
+HD-20446,2026-10-20T10:07,2026-10-20T15:49,P3,Access,Password reset,user169@contoso-health.example,1,false,false,KB1000
+HD-21233,2026-10-20T12:36,2026-10-20T17:01,P2,Network,VPN won't connect,user007@contoso-health.example,6,false,false,KB1084
+HD-21294,2026-10-20T13:22,2026-10-20T16:03,P2,Network,VPN won't connect,user124@contoso-health.example,1,false,false,KB1043
+HD-21376,2026-10-20T14:56,2026-10-21T16:07,P4,Applications,Software install,user208@contoso-health.example,6,false,false,KB1048
+HD-20645,2026-10-20T14:59,2026-10-21T21:29,P4,Applications,Software install,user062@contoso-health.example,6,false,false,KB1041
+HD-20196,2026-10-20T15:47,2026-10-20T22:02,P3,Email,Shared mailbox access,user204@contoso-health.example,1,false,false,
+HD-20770,2026-10-20T18:15,2026-10-20T22:52,P3,Access,Password reset,user147@contoso-health.example,1,false,false,KB1024
+HD-20468,2026-10-20T20:16,2026-10-21T11:09,P3,Access,Password reset,user021@contoso-health.example,1,false,false,KB1022
+HD-20836,2026-10-20T22:08,2026-10-21T00:06,P2,Applications,EHR login error,user212@contoso-health.example,5,false,false,
+HD-21063,2026-10-20T23:23,2026-10-21T12:05,P3,Access,MFA enrollment,user089@contoso-health.example,1,false,false,
+HD-20053,2026-10-21T00:21,2026-10-21T06:03,P3,Access,Account lockout,user110@contoso-health.example,1,false,false,KB1030
+HD-20713,2026-10-21T01:11,2026-10-21T03:09,P2,Access,Password reset,user118@contoso-health.example,1,false,false,KB1074
+HD-21268,2026-10-21T01:17,2026-10-22T05:30,P4,Applications,Software install,user237@contoso-health.example,5,false,false,KB1016
+HD-20224,2026-10-21T03:21,2026-10-22T07:46,P4,Hardware,New laptop setup,user185@contoso-health.example,6,true,false,KB1099
+HD-20157,2026-10-21T03:44,2026-10-21T04:58,P2,Applications,EHR login error,user106@contoso-health.example,1,false,false,KB1013
+HD-20777,2026-10-21T04:06,2026-10-21T12:59,P3,Hardware,Printer offline,user233@contoso-health.example,1,false,false,KB1030
+HD-21187,2026-10-21T05:48,2026-10-23T21:45,P4,Hardware,New laptop setup,user006@contoso-health.example,4,true,false,KB1051
+HD-21188,2026-10-21T07:01,2026-10-22T01:22,P3,Email,Shared mailbox access,user045@contoso-health.example,5,true,false,
+HD-20229,2026-10-21T07:04,2026-10-21T14:06,P3,Hardware,Printer offline,user037@contoso-health.example,1,false,false,KB1019
+HD-20675,2026-10-21T08:51,2026-10-21T19:50,P3,Access,Password reset,user134@contoso-health.example,1,false,false,KB1027
+HD-20354,2026-10-21T11:21,2026-10-21T19:37,P3,Access,MFA enrollment,user237@contoso-health.example,4,false,true,
+HD-20605,2026-10-21T12:55,2026-10-22T11:38,P3,Access,Password reset,user190@contoso-health.example,1,false,false,KB1068
+HD-21372,2026-10-21T14:20,2026-10-21T22:54,P3,Access,Password reset,user239@contoso-health.example,1,false,false,KB1021
+HD-21262,2026-10-21T17:22,2026-10-22T12:17,P3,Access,Password reset,user040@contoso-health.example,4,false,false,KB1067
+HD-20331,2026-10-21T20:19,2026-10-24T12:03,P4,Hardware,New laptop setup,user002@contoso-health.example,1,false,false,KB1075
+HD-20485,2026-10-21T20:35,2026-10-22T06:38,P3,Email,Shared mailbox access,user143@contoso-health.example,1,false,false,
+HD-21408,2026-10-21T22:10,2026-10-22T19:48,P4,Applications,Software install,user046@contoso-health.example,3,false,false,KB1084
+HD-21417,2026-10-21T23:48,2026-10-22T12:14,P3,Access,Password reset,user170@contoso-health.example,1,false,false,
+HD-21178,2026-10-22T03:43,2026-10-22T13:35,P3,Access,MFA enrollment,user120@contoso-health.example,4,false,false,
+HD-20203,2026-10-22T04:42,2026-10-22T09:31,P2,Network,VPN won't connect,user237@contoso-health.example,1,false,false,KB1097
+HD-21097,2026-10-22T05:43,2026-10-22T10:34,P2,Hardware,Printer offline,user146@contoso-health.example,1,false,false,KB1007
+HD-20500,2026-10-22T06:09,2026-10-22T14:49,P3,Access,Account lockout,user103@contoso-health.example,1,false,false,KB1095
+HD-20151,2026-10-22T08:40,2026-10-24T18:05,P4,Applications,Software install,user101@contoso-health.example,1,false,false,KB1092
+HD-20477,2026-10-22T08:43,2026-10-23T03:56,P3,Hardware,Printer offline,user158@contoso-health.example,5,true,false,KB1065
+HD-20804,2026-10-22T08:59,2026-10-23T00:36,P3,Access,Password reset,user034@contoso-health.example,1,false,false,KB1064
+HD-20623,2026-10-22T10:01,2026-10-23T04:09,P4,Applications,Software install,user072@contoso-health.example,5,true,false,KB1067
+HD-21434,2026-10-22T12:55,2026-10-22T17:42,P2,Network,VPN won't connect,user215@contoso-health.example,6,false,false,KB1067
+HD-20219,2026-10-22T13:31,2026-10-23T06:42,P3,Email,Shared mailbox access,user110@contoso-health.example,4,false,false,
+HD-20238,2026-10-22T14:28,2026-10-23T03:53,P3,Access,Password reset,user078@contoso-health.example,1,false,false,
+HD-20912,2026-10-22T15:12,2026-10-22T18:54,P3,Access,Account lockout,user083@contoso-health.example,1,false,false,KB1026
+HD-20627,2026-10-22T15:21,2026-10-22T18:32,P2,Access,Password reset,user057@contoso-health.example,1,false,false,KB1055
+HD-20658,2026-10-22T15:26,2026-10-23T05:54,P3,Hardware,Printer offline,user099@contoso-health.example,4,false,false,
+HD-20101,2026-10-22T18:00,2026-10-23T06:33,P3,Access,Password reset,user020@contoso-health.example,1,false,false,
+HD-21474,2026-10-22T19:55,2026-10-23T04:48,P2,Access,MFA enrollment,user211@contoso-health.example,1,false,false,
+HD-21276,2026-10-22T20:11,2026-10-23T11:36,P4,Applications,Software install,user012@contoso-health.example,5,false,false,KB1056
+HD-20495,2026-10-22T20:58,2026-10-22T23:00,P2,Applications,EHR login error,user174@contoso-health.example,1,false,false,KB1074
+HD-20756,2026-10-23T01:30,2026-10-23T12:52,P3,Access,Account lockout,user177@contoso-health.example,1,false,false,
+HD-21072,2026-10-23T02:49,2026-10-23T10:11,P3,Access,MFA enrollment,user056@contoso-health.example,1,false,false,
+HD-20699,2026-10-23T04:34,2026-10-23T15:18,P3,Hardware,Printer offline,user128@contoso-health.example,4,false,false,KB1073
+HD-20946,2026-10-23T09:31,2026-10-23T16:54,P3,Email,Shared mailbox access,user024@contoso-health.example,1,false,false,
+HD-20287,2026-10-23T14:17,2026-10-24T03:29,P3,Hardware,Printer offline,user215@contoso-health.example,1,false,false,KB1011
+HD-20748,2026-10-23T16:58,2026-10-24T15:43,P4,Applications,Software install,user087@contoso-health.example,1,false,false,KB1007
+HD-20136,2026-10-23T17:13,2026-10-24T00:51,P2,Network,VPN won't connect,user212@contoso-health.example,1,false,false,
+HD-20646,2026-10-23T17:45,2026-10-24T03:37,P3,Access,Password reset,user067@contoso-health.example,1,false,false,KB1032
+HD-20282,2026-10-23T19:25,2026-10-24T08:54,P3,Email,Shared mailbox access,user234@contoso-health.example,2,true,false,
+HD-20769,2026-10-23T23:31,2026-10-24T16:39,P3,Hardware,Printer offline,user002@contoso-health.example,4,false,false,KB1096
+HD-20613,2026-10-23T23:50,2026-10-25T21:03,P4,Hardware,New laptop setup,user003@contoso-health.example,1,false,false,KB1043
+HD-20405,2026-10-24T01:52,2026-10-24T04:57,P2,Network,VPN won't connect,user025@contoso-health.example,1,false,false,
+HD-20360,2026-10-24T04:19,2026-10-24T09:37,P3,Access,MFA enrollment,user004@contoso-health.example,5,false,false,
+HD-21346,2026-10-24T05:02,2026-10-24T14:29,P3,Access,MFA enrollment,user178@contoso-health.example,1,false,false,
+HD-21385,2026-10-24T05:41,2026-10-25T03:35,P4,Applications,Teams audio issues,user084@contoso-health.example,3,false,false,
+HD-21332,2026-10-24T06:08,2026-10-24T22:20,P3,Access,Password reset,user234@contoso-health.example,1,false,false,KB1064
+HD-21329,2026-10-24T06:10,2026-10-24T14:27,P3,Access,Password reset,user088@contoso-health.example,4,false,true,KB1055
+HD-20881,2026-10-24T06:28,2026-10-24T08:51,P2,Network,VPN won't connect,user170@contoso-health.example,3,false,false,KB1053
+HD-20457,2026-10-24T06:29,2026-10-24T16:43,P3,Access,Account lockout,user131@contoso-health.example,1,false,false,KB1053
+HD-21390,2026-10-24T09:42,2026-10-24T12:19,P2,Applications,EHR login error,user227@contoso-health.example,2,true,false,
+HD-21060,2026-10-24T11:40,2026-10-25T01:55,P3,Access,Account lockout,user070@contoso-health.example,1,false,false,KB1078
+HD-21300,2026-10-24T16:16,2026-10-25T00:20,P3,Hardware,Printer offline,user222@contoso-health.example,1,false,false,
+HD-20706,2026-10-24T16:52,2026-10-25T01:28,P2,Applications,EHR login error,user095@contoso-health.example,2,true,false,
+HD-21159,2026-10-24T19:01,2026-10-25T03:29,P3,Access,Password reset,user004@contoso-health.example,1,false,false,KB1040
+HD-20402,2026-10-24T20:34,2026-10-25T04:45,P2,Applications,EHR login error,user131@contoso-health.example,1,false,false,KB1008
+HD-21460,2026-10-24T21:17,2026-10-25T02:28,P3,Access,MFA enrollment,user161@contoso-health.example,4,false,false,KB1071
+HD-20371,2026-10-24T21:47,2026-10-25T09:53,P3,Access,MFA enrollment,user167@contoso-health.example,2,false,false,
+HD-20805,2026-10-24T23:54,2026-10-25T16:08,P3,Access,Account lockout,user189@contoso-health.example,1,false,false,KB1078
+HD-21023,2026-10-24T23:55,2026-10-25T07:02,P3,Email,Shared mailbox access,user123@contoso-health.example,6,true,false,KB1034
+HD-21389,2026-10-25T00:09,2026-10-25T04:21,P2,Network,VPN won't connect,user108@contoso-health.example,2,true,false,
+HD-20070,2026-10-25T02:52,2026-10-25T06:46,P2,Access,MFA enrollment,user105@contoso-health.example,1,false,false,
+HD-21007,2026-10-25T03:04,2026-10-25T04:25,P2,Network,VPN won't connect,user163@contoso-health.example,1,false,false,KB1070
+HD-21024,2026-10-25T04:12,2026-10-25T09:07,P2,Network,VPN won't connect,user204@contoso-health.example,1,false,false,
+HD-20480,2026-10-25T04:29,2026-10-25T21:54,P3,Access,Password reset,user027@contoso-health.example,1,false,false,KB1070
+HD-20460,2026-10-25T09:57,2026-10-27T18:55,P4,Applications,Software install,user027@contoso-health.example,3,false,true,
+HD-20400,2026-10-25T14:09,2026-10-27T11:12,P3,Access,Account lockout,user132@contoso-health.example,1,false,false,
+HD-20161,2026-10-25T16:41,2026-10-26T07:32,P4,Applications,Teams audio issues,user195@contoso-health.example,1,false,false,
+HD-21312,2026-10-25T17:07,2026-10-27T22:40,P4,Applications,Software install,user057@contoso-health.example,2,false,false,
+HD-20143,2026-10-25T19:48,2026-10-26T20:12,P4,Hardware,New laptop setup,user001@contoso-health.example,2,true,false,
+HD-20026,2026-10-25T22:15,2026-10-28T07:06,P3,Access,Account lockout,user207@contoso-health.example,4,false,false,KB1057
+HD-20358,2026-10-26T00:09,2026-10-26T02:49,P3,Access,Password reset,user083@contoso-health.example,1,false,false,KB1029
+HD-21492,2026-10-26T01:32,2026-10-27T07:42,P4,Hardware,New laptop setup,user110@contoso-health.example,6,true,false,
+HD-20126,2026-10-26T06:29,2026-10-26T12:29,P2,Applications,EHR login error,user116@contoso-health.example,1,false,false,
+HD-20726,2026-10-26T09:34,2026-10-26T18:06,P3,Access,MFA enrollment,user147@contoso-health.example,6,false,false,
+HD-20014,2026-10-26T13:22,2026-10-26T22:35,P3,Access,Password reset,user163@contoso-health.example,1,false,false,KB1059
+HD-21258,2026-10-26T13:38,2026-10-27T21:10,P4,Applications,Software install,user028@contoso-health.example,2,false,false,KB1031
+HD-21476,2026-10-26T15:53,2026-10-27T20:46,P3,Access,Password reset,user057@contoso-health.example,1,false,false,KB1006
+HD-20971,2026-10-26T17:11,2026-10-26T22:37,P3,Access,MFA enrollment,user083@contoso-health.example,1,false,false,
+HD-20093,2026-10-26T21:59,2026-10-27T02:03,P2,Network,VPN won't connect,user034@contoso-health.example,2,true,false,KB1045
+HD-21016,2026-10-26T22:00,2026-10-27T13:00,P3,Access,Account lockout,user127@contoso-health.example,1,false,false,
+HD-21203,2026-10-27T00:34,2026-10-27T18:50,P3,Access,Account lockout,user112@contoso-health.example,1,false,false,
+HD-20092,2026-10-27T01:47,2026-10-27T15:49,P3,Access,Account lockout,user080@contoso-health.example,4,false,false,KB1037
+HD-20301,2026-10-27T03:33,2026-10-27T14:55,P3,Access,Password reset,user180@contoso-health.example,1,false,false,KB1080
+HD-21491,2026-10-27T04:06,2026-10-27T10:27,P3,Access,Account lockout,user206@contoso-health.example,1,false,false,KB1001
+HD-21148,2026-10-27T06:09,2026-10-27T14:07,P2,Network,VPN won't connect,user036@contoso-health.example,2,true,true,
+HD-21147,2026-10-27T06:52,2026-10-27T09:07,P2,Network,VPN won't connect,user176@contoso-health.example,1,false,false,KB1004
+HD-20682,2026-10-27T06:54,2026-10-29T12:43,P4,Applications,Software install,user155@contoso-health.example,1,false,false,KB1096
+HD-20172,2026-10-27T07:25,2026-10-27T09:27,P2,Network,VPN won't connect,user011@contoso-health.example,1,false,false,KB1076
+HD-20125,2026-10-27T10:19,2026-10-28T23:33,P4,Applications,Teams audio issues,user078@contoso-health.example,2,true,true,
+HD-20082,2026-10-27T11:11,2026-10-27T17:09,P3,Access,Password reset,user057@contoso-health.example,1,false,false,KB1005
+HD-20456,2026-10-27T13:56,2026-10-29T10:32,P3,Access,Password reset,user157@contoso-health.example,1,false,false,KB1060
+HD-20525,2026-10-27T16:03,2026-10-28T12:13,P3,Access,MFA enrollment,user151@contoso-health.example,3,false,true,
+HD-20084,2026-10-27T20:28,2026-10-28T07:19,P3,Access,MFA enrollment,user109@contoso-health.example,2,false,false,
+HD-21243,2026-10-27T20:31,2026-10-28T07:58,P3,Hardware,Printer offline,user196@contoso-health.example,1,false,false,KB1039
+HD-21065,2026-10-27T21:31,2026-10-27T23:09,P2,Email,Shared mailbox access,user001@contoso-health.example,1,false,false,
+HD-20042,2026-10-27T22:27,2026-10-28T02:27,P2,Network,VPN won't connect,user205@contoso-health.example,2,false,false,
+HD-21189,2026-10-27T22:34,2026-10-28T11:53,P3,Access,Account lockout,user109@contoso-health.example,1,false,false,
+HD-20109,2026-10-27T22:53,2026-10-28T12:36,P3,Access,MFA enrollment,user228@contoso-health.example,4,true,false,
+HD-20888,2026-10-28T00:05,2026-10-29T08:52,P4,Applications,Teams audio issues,user080@contoso-health.example,1,false,false,
+HD-21465,2026-10-28T02:43,2026-10-28T09:42,P3,Access,Account lockout,user165@contoso-health.example,3,false,false,KB1068
+HD-20676,2026-10-28T08:40,2026-10-28T22:05,P3,Access,Password reset,user128@contoso-health.example,1,false,false,KB1070
+HD-21295,2026-10-28T13:31,2026-10-28T15:57,P2,Email,Shared mailbox access,user042@contoso-health.example,1,false,false,
+HD-20516,2026-10-28T15:18,2026-10-28T17:44,P3,Access,Password reset,user078@contoso-health.example,1,false,false,KB1031
+HD-20104,2026-10-28T17:03,2026-10-29T11:35,P2,Email,Email not syncing,user026@contoso-health.example,1,false,false,KB1043
+HD-21287,2026-10-28T18:22,2026-10-29T00:47,P3,Access,Account lockout,user196@contoso-health.example,4,false,false,KB1003
+HD-20538,2026-10-28T19:39,2026-10-28T22:37,P2,Access,Account lockout,user216@contoso-health.example,1,false,false,KB1063
+HD-20545,2026-10-28T20:21,2026-10-28T23:41,P2,Network,VPN won't connect,user023@contoso-health.example,6,false,false,KB1053
+HD-21352,2026-10-28T20:32,2026-10-29T19:14,P2,Email,Email not syncing,user177@contoso-health.example,1,false,false,
+HD-20004,2026-10-28T22:46,2026-10-29T09:29,P3,Email,Shared mailbox access,user017@contoso-health.example,4,false,false,
+HD-20776,2026-10-28T23:48,2026-10-29T12:47,P3,Access,Password reset,user148@contoso-health.example,1,false,false,KB1009
+HD-21199,2026-10-29T02:10,2026-10-29T04:51,P2,Applications,EHR login error,user157@contoso-health.example,1,false,false,
+HD-20463,2026-10-29T02:27,2026-10-29T12:01,P3,Hardware,Printer offline,user122@contoso-health.example,1,false,false,
+HD-21369,2026-10-29T03:22,2026-10-31T20:42,P4,Applications,Teams audio issues,user158@contoso-health.example,1,false,false,
+HD-20335,2026-10-29T03:39,2026-10-29T08:36,P3,Access,Account lockout,user005@contoso-health.example,1,false,false,KB1041
+HD-20044,2026-10-29T04:08,2026-10-29T09:21,P3,Access,Password reset,user191@contoso-health.example,1,false,false,KB1086
+HD-20040,2026-10-29T04:47,2026-10-29T10:15,P2,Applications,EHR login error,user161@contoso-health.example,1,false,false,
+HD-20369,2026-10-29T05:45,2026-10-31T04:46,P3,Access,Password reset,user227@contoso-health.example,1,false,false,KB1045
+HD-20252,2026-10-29T06:14,2026-10-29T07:30,P1,Network,Site-wide outage,user146@contoso-health.example,4,false,false,
+HD-20327,2026-10-29T08:16,2026-10-29T10:44,P3,Email,Shared mailbox access,user161@contoso-health.example,5,false,false,
+HD-20419,2026-10-29T08:22,2026-10-30T16:15,P4,Hardware,New laptop setup,user147@contoso-health.example,2,false,false,KB1054
+HD-21269,2026-10-29T09:55,2026-10-29T10:56,P2,Network,VPN won't connect,user190@contoso-health.example,1,false,false,KB1023
+HD-21074,2026-10-29T10:15,2026-10-29T14:42,P2,Applications,EHR login error,user036@contoso-health.example,1,false,false,KB1079
+HD-20841,2026-10-29T10:48,2026-10-30T01:30,P3,Access,MFA enrollment,user208@contoso-health.example,5,false,false,
+HD-21283,2026-10-29T15:00,2026-10-29T21:57,P3,Access,Account lockout,user028@contoso-health.example,4,true,false,KB1036
+HD-20508,2026-10-29T16:18,2026-10-30T22:16,P4,Applications,Software install,user115@contoso-health.example,2,false,false,KB1095
+HD-20621,2026-10-29T20:36,2026-10-30T00:12,P2,Network,VPN won't connect,user214@contoso-health.example,2,true,false,
+HD-20153,2026-10-29T21:41,2026-10-30T04:24,P2,Access,Password reset,user194@contoso-health.example,1,false,false,KB1083
+HD-20580,2026-10-29T21:49,2026-10-30T06:07,P3,Access,Account lockout,user115@contoso-health.example,1,false,false,KB1051
+HD-20256,2026-10-29T22:14,2026-10-30T01:55,P2,Access,MFA enrollment,user006@contoso-health.example,1,false,false,
+HD-21362,2026-10-29T22:35,2026-10-30T00:53,P2,Network,VPN won't connect,user141@contoso-health.example,6,true,false,
+HD-20270,2026-10-29T23:11,2026-10-30T10:59,P3,Access,MFA enrollment,user149@contoso-health.example,3,true,true,
+HD-21003,2026-10-29T23:19,2026-10-31T13:10,P4,Hardware,New laptop setup,user131@contoso-health.example,5,true,true,
+HD-20309,2026-10-30T00:27,2026-10-30T04:05,P3,Hardware,Printer offline,user182@contoso-health.example,5,false,false,KB1017
+HD-20319,2026-10-30T01:17,2026-10-31T05:21,P3,Access,Password reset,user181@contoso-health.example,1,false,false,KB1065
+HD-20897,2026-10-30T02:25,2026-10-30T11:28,P3,Hardware,Printer offline,user072@contoso-health.example,3,true,false,
+HD-21190,2026-10-30T02:49,2026-10-30T20:42,P3,Access,Account lockout,user200@contoso-health.example,1,false,false,KB1035
+HD-21368,2026-10-30T04:42,2026-10-31T04:16,P4,Applications,Software install,user212@contoso-health.example,3,true,false,KB1013
+HD-21323,2026-10-30T04:58,2026-10-30T09:08,P2,Email,Shared mailbox access,user050@contoso-health.example,1,false,false,
+HD-20536,2026-10-30T06:36,2026-10-30T13:29,P3,Access,Password reset,user009@contoso-health.example,1,false,false,KB1097
+HD-20259,2026-10-30T07:10,2026-10-30T16:14,P3,Email,Shared mailbox access,user224@contoso-health.example,1,false,false,
+HD-20407,2026-10-30T07:38,2026-10-31T06:04,P3,Access,Password reset,user161@contoso-health.example,1,false,false,KB1043
+HD-20606,2026-10-30T08:23,2026-10-31T05:45,P3,Access,Password reset,user085@contoso-health.example,1,false,false,
+HD-20087,2026-10-30T08:46,2026-10-30T17:40,P3,Access,Password reset,user158@contoso-health.example,1,false,false,
+HD-21267,2026-10-30T08:49,2026-10-30T13:22,P3,Access,Password reset,user088@contoso-health.example,1,false,false,KB1022
+HD-20220,2026-10-30T10:24,2026-10-30T11:43,P2,Applications,EHR login error,user163@contoso-health.example,1,false,false,KB1010
+HD-20451,2026-10-30T11:40,2026-10-30T17:41,P2,Email,Email not syncing,user070@contoso-health.example,1,false,false,KB1077
+HD-20283,2026-10-30T12:22,2026-10-30T23:35,P3,Access,Password reset,user048@contoso-health.example,1,false,false,KB1096
+HD-21425,2026-10-30T13:29,2026-10-31T00:14,P3,Hardware,Printer offline,user162@contoso-health.example,1,false,false,KB1004
+HD-21093,2026-10-30T14:51,2026-11-02T06:23,P4,Applications,Software install,user122@contoso-health.example,1,false,false,KB1030
+HD-20824,2026-10-30T15:37,2026-10-31T02:10,P2,Network,VPN won't connect,user198@contoso-health.example,1,false,false,KB1070
+HD-20679,2026-10-30T22:02,2026-10-31T20:26,P3,Access,Password reset,user126@contoso-health.example,5,true,false,KB1088
+HD-21244,2026-10-30T23:41,2026-10-31T07:14,P2,Applications,EHR login error,user132@contoso-health.example,6,false,true,
+HD-20533,2026-10-31T00:48,2026-10-31T09:21,P2,Email,Email not syncing,user161@contoso-health.example,4,true,false,
+HD-20261,2026-10-31T00:52,2026-10-31T12:00,P2,Email,Email not syncing,user199@contoso-health.example,4,false,false,KB1082
+HD-21246,2026-10-31T02:10,2026-10-31T06:02,P3,Email,Shared mailbox access,user007@contoso-health.example,3,false,false,KB1020
+HD-21345,2026-10-31T02:40,2026-10-31T06:43,P2,Applications,EHR login error,user019@contoso-health.example,5,false,false,
+HD-20289,2026-10-31T03:03,2026-10-31T05:14,P2,Network,VPN won't connect,user011@contoso-health.example,3,false,false,
+HD-20313,2026-10-31T04:01,2026-10-31T10:00,P3,Access,MFA enrollment,user006@contoso-health.example,4,false,true,
+HD-20749,2026-10-31T05:26,2026-10-31T08:54,P2,Email,Email not syncing,user153@contoso-health.example,1,false,false,KB1060
+HD-20548,2026-10-31T05:57,2026-10-31T07:50,P2,Network,VPN won't connect,user012@contoso-health.example,2,false,false,
+HD-20464,2026-10-31T07:24,2026-10-31T12:37,P3,Access,MFA enrollment,user203@contoso-health.example,1,false,false,
+HD-20691,2026-10-31T09:29,2026-10-31T16:13,P2,Applications,EHR login error,user081@contoso-health.example,6,true,false,KB1004
+HD-21054,2026-10-31T09:34,2026-10-31T15:26,P3,Access,Password reset,user085@contoso-health.example,1,false,false,KB1070
+HD-21131,2026-10-31T12:56,2026-11-01T08:21,P3,Access,Password reset,user019@contoso-health.example,1,false,false,KB1095
+HD-20607,2026-10-31T13:26,2026-10-31T21:57,P3,Access,Password reset,user180@contoso-health.example,3,true,false,KB1033
+HD-20078,2026-10-31T13:39,2026-10-31T22:43,P3,Access,Password reset,user227@contoso-health.example,1,false,false,KB1026
+HD-20431,2026-10-31T17:33,2026-10-31T21:50,P2,Email,Email not syncing,user182@contoso-health.example,1,false,false,KB1030
+HD-20432,2026-10-31T19:01,2026-11-02T12:00,P4,Applications,Software install,user174@contoso-health.example,5,true,false,
+HD-21273,2026-10-31T19:01,2026-10-31T21:49,P2,Network,VPN won't connect,user129@contoso-health.example,1,false,false,
+HD-21314,2026-10-31T19:31,2026-11-01T10:32,P3,Hardware,Printer offline,user139@contoso-health.example,2,false,false,
+HD-21092,2026-10-31T19:39,2026-11-02T15:53,P3,Email,Shared mailbox access,user100@contoso-health.example,2,true,false,
+HD-20471,2026-10-31T20:37,2026-11-02T08:15,P3,Hardware,Printer offline,user198@contoso-health.example,3,true,false,
+HD-21253,2026-10-31T21:47,2026-11-01T19:55,P3,Access,Password reset,user025@contoso-health.example,1,false,false,KB1089
+HD-20903,2026-10-31T23:01,2026-11-01T09:14,P3,Access,MFA enrollment,user125@contoso-health.example,5,true,false,
+HD-21194,2026-10-31T23:58,2026-11-01T05:59,P2,Applications,EHR login error,user022@contoso-health.example,5,false,false,
+HD-20901,2026-11-01T02:34,2026-11-01T13:25,P3,Access,Password reset,user122@contoso-health.example,1,false,false,KB1078
+HD-20976,2026-11-01T02:37,2026-11-02T02:47,P4,Hardware,New laptop setup,user063@contoso-health.example,3,false,false,KB1029
+HD-20012,2026-11-01T04:07,2026-11-03T05:31,P4,Applications,Teams audio issues,user200@contoso-health.example,5,true,false,
+HD-20210,2026-11-01T06:55,2026-11-02T01:27,P4,Applications,Software install,user104@contoso-health.example,4,false,true,
+HD-20996,2026-11-01T08:23,2026-11-01T15:38,P3,Access,Password reset,user234@contoso-health.example,1,false,false,KB1017
+HD-20553,2026-11-01T10:13,2026-11-04T08:16,P4,Applications,Software install,user172@contoso-health.example,1,false,false,KB1002
+HD-21341,2026-11-01T10:26,2026-11-01T16:42,P2,Network,VPN won't connect,user043@contoso-health.example,3,false,false,
+HD-20603,2026-11-01T11:41,2026-11-01T20:57,P3,Email,Shared mailbox access,user019@contoso-health.example,6,false,false,
+HD-20068,2026-11-01T12:31,2026-11-02T11:38,P3,Email,Shared mailbox access,user017@contoso-health.example,4,false,false,KB1063
+HD-20846,2026-11-01T13:03,2026-11-03T15:13,P4,Hardware,New laptop setup,user169@contoso-health.example,1,false,false,KB1031
+HD-20467,2026-11-01T14:17,2026-11-02T06:03,P2,Email,Email not syncing,user147@contoso-health.example,4,false,false,KB1057
+HD-20008,2026-11-01T18:55,2026-11-02T05:13,P3,Hardware,Printer offline,user228@contoso-health.example,1,false,false,KB1007
+HD-20649,2026-11-01T19:12,2026-11-02T09:42,P3,Access,Password reset,user066@contoso-health.example,1,false,false,KB1089
+HD-20048,2026-11-01T19:17,2026-11-02T11:20,P3,Hardware,Printer offline,user097@contoso-health.example,3,false,false,KB1047
+HD-20802,2026-11-01T19:38,2026-11-02T16:14,P3,Access,MFA enrollment,user151@contoso-health.example,4,false,false,
+HD-20090,2026-11-01T20:03,2026-11-02T05:49,P3,Access,Password reset,user030@contoso-health.example,1,false,false,KB1013
+HD-21075,2026-11-01T21:36,2026-11-02T08:57,P2,Email,Email not syncing,user151@contoso-health.example,1,false,false,KB1055
+HD-20723,2026-11-01T22:02,2026-11-02T19:56,P3,Access,Password reset,user178@contoso-health.example,1,false,false,
+HD-21397,2026-11-02T01:10,2026-11-02T10:58,P3,Access,Password reset,user090@contoso-health.example,1,false,false,KB1049
+HD-20130,2026-11-02T02:42,2026-11-02T09:29,P3,Access,Account lockout,user131@contoso-health.example,1,false,false,KB1016
+HD-20509,2026-11-02T04:41,2026-11-02T21:39,P3,Access,Password reset,user127@contoso-health.example,1,false,false,KB1022
+HD-20661,2026-11-02T06:52,2026-11-02T11:46,P2,Network,VPN won't connect,user240@contoso-health.example,1,false,false,
+HD-20891,2026-11-02T07:23,2026-11-02T13:43,P2,Network,VPN won't connect,user171@contoso-health.example,1,false,false,KB1054
+HD-20306,2026-11-02T10:48,2026-11-04T12:27,P4,Hardware,New laptop setup,user168@contoso-health.example,5,true,false,KB1077
+HD-21430,2026-11-02T10:49,2026-11-03T19:13,P3,Access,Account lockout,user086@contoso-health.example,1,false,false,
+HD-21471,2026-11-02T10:50,2026-11-02T20:20,P3,Hardware,Printer offline,user161@contoso-health.example,4,true,true,
+HD-21374,2026-11-02T10:56,2026-11-03T07:39,P3,Email,Shared mailbox access,user080@contoso-health.example,5,false,false,KB1046
+HD-20985,2026-11-02T12:04,2026-11-03T22:20,P4,Hardware,New laptop setup,user065@contoso-health.example,1,false,false,KB1003
+HD-21366,2026-11-02T13:29,2026-11-02T18:20,P2,Hardware,Printer offline,user107@contoso-health.example,1,false,false,KB1086
+HD-20124,2026-11-02T13:43,2026-11-02T21:08,P3,Hardware,Printer offline,user207@contoso-health.example,1,false,false,KB1054
+HD-20209,2026-11-02T14:01,2026-11-02T17:25,P2,Email,Email not syncing,user035@contoso-health.example,4,false,false,KB1021
+HD-20722,2026-11-02T15:02,2026-11-02T16:17,P2,Hardware,Printer offline,user207@contoso-health.example,1,false,false,
+HD-20969,2026-11-02T18:09,2026-11-02T19:22,P1,Network,Site-wide outage,user140@contoso-health.example,5,true,false,
+HD-21424,2026-11-02T18:40,2026-11-09T04:38,P4,Applications,Software install,user073@contoso-health.example,1,false,false,
+HD-21155,2026-11-02T18:54,2026-11-02T21:16,P2,Network,VPN won't connect,user224@contoso-health.example,3,true,false,
+HD-20643,2026-11-02T19:34,2026-11-03T08:17,P3,Access,Password reset,user147@contoso-health.example,1,false,false,KB1077
+HD-20865,2026-11-02T19:55,2026-11-03T10:12,P3,Access,Password reset,user087@contoso-health.example,1,false,false,KB1035
+HD-20583,2026-11-02T20:00,2026-11-03T01:30,P3,Access,Account lockout,user213@contoso-health.example,1,false,false,
+HD-20894,2026-11-02T20:54,2026-11-06T21:00,P4,Applications,Software install,user208@contoso-health.example,2,false,false,KB1042
+HD-20433,2026-11-02T21:19,2026-11-03T04:45,P3,Access,MFA enrollment,user137@contoso-health.example,1,false,false,
+HD-20115,2026-11-02T21:50,2026-11-03T10:54,P2,Email,Email not syncing,user037@contoso-health.example,1,false,false,
+HD-21026,2026-11-02T22:07,2026-11-03T05:01,P3,Hardware,Printer offline,user239@contoso-health.example,1,false,false,KB1056
+HD-20800,2026-11-02T23:21,2026-11-03T09:28,P2,Access,MFA enrollment,user094@contoso-health.example,6,true,false,
+HD-20684,2026-11-02T23:38,2026-11-04T16:50,P4,Hardware,New laptop setup,user091@contoso-health.example,6,true,false,
+HD-20692,2026-11-03T00:28,2026-11-03T05:16,P3,Access,Password reset,user179@contoso-health.example,1,false,false,KB1094
+HD-21150,2026-11-03T00:28,2026-11-03T05:10,P2,Network,VPN won't connect,user098@contoso-health.example,1,false,false,
+HD-21116,2026-11-03T04:48,2026-11-03T10:12,P3,Access,MFA enrollment,user034@contoso-health.example,6,true,false,
+HD-20510,2026-11-03T05:22,2026-11-03T13:21,P2,Network,VPN won't connect,user205@contoso-health.example,1,false,false,
+HD-20314,2026-11-03T05:56,2026-11-03T09:43,P3,Email,Shared mailbox access,user063@contoso-health.example,5,false,false,
+HD-21153,2026-11-03T06:26,2026-11-03T16:09,P3,Email,Shared mailbox access,user104@contoso-health.example,2,false,false,KB1035
+HD-20223,2026-11-03T07:16,2026-11-03T22:04,P4,Applications,Teams audio issues,user218@contoso-health.example,1,false,false,
+HD-21183,2026-11-03T07:40,2026-11-03T17:59,P3,Hardware,Printer offline,user117@contoso-health.example,1,false,false,KB1005
+HD-20102,2026-11-03T08:54,2026-11-03T12:31,P3,Access,Password reset,user011@contoso-health.example,1,false,false,KB1068
+HD-20953,2026-11-03T09:40,2026-11-03T14:28,P3,Access,Account lockout,user134@contoso-health.example,1,false,false,KB1099
+HD-20917,2026-11-03T10:08,2026-11-04T04:08,P3,Access,Account lockout,user097@contoso-health.example,1,false,false,KB1020
+HD-20423,2026-11-03T10:53,2026-11-03T15:08,P2,Access,Password reset,user208@contoso-health.example,3,true,false,
+HD-20266,2026-11-03T16:24,2026-11-03T21:46,P3,Access,MFA enrollment,user134@contoso-health.example,5,false,false,
+HD-20653,2026-11-03T16:59,2026-11-03T21:07,P3,Access,Password reset,user199@contoso-health.example,1,false,false,KB1042
+HD-20904,2026-11-03T17:12,2026-11-03T21:02,P2,Network,VPN won't connect,user108@contoso-health.example,5,true,false,
+HD-21035,2026-11-03T19:20,2026-11-03T22:22,P3,Access,Password reset,user030@contoso-health.example,1,false,false,
+HD-20887,2026-11-03T19:56,2026-11-04T04:25,P3,Access,MFA enrollment,user086@contoso-health.example,1,false,false,
+HD-20188,2026-11-03T22:34,2026-11-04T13:50,P2,Email,Email not syncing,user037@contoso-health.example,5,false,false,
+HD-20884,2026-11-04T00:34,2026-11-04T08:56,P3,Access,Account lockout,user166@contoso-health.example,1,false,false,KB1053
+HD-20440,2026-11-04T00:41,2026-11-04T09:15,P3,Access,Password reset,user159@contoso-health.example,1,false,false,KB1066
+HD-20281,2026-11-04T00:50,2026-11-04T18:27,P3,Access,MFA enrollment,user237@contoso-health.example,1,false,false,
+HD-20366,2026-11-04T01:07,2026-11-04T05:03,P2,Network,VPN won't connect,user136@contoso-health.example,4,false,false,
+HD-21001,2026-11-04T04:11,2026-11-04T09:58,P2,Email,Shared mailbox access,user192@contoso-health.example,1,false,false,
+HD-20931,2026-11-04T04:14,2026-11-04T12:17,P3,Access,Password reset,user139@contoso-health.example,1,false,false,KB1079
+HD-21069,2026-11-04T04:18,2026-11-04T09:46,P3,Access,Password reset,user018@contoso-health.example,1,false,false,KB1026
+HD-20979,2026-11-04T05:20,2026-11-04T14:05,P3,Access,Password reset,user152@contoso-health.example,1,false,false,KB1056
+HD-20858,2026-11-04T08:43,2026-11-04T23:43,P3,Access,Account lockout,user186@contoso-health.example,1,false,false,
+HD-20175,2026-11-04T09:59,2026-11-04T18:43,P3,Email,Shared mailbox access,user121@contoso-health.example,1,false,false,
+HD-21477,2026-11-04T15:40,2026-11-04T23:29,P3,Access,Password reset,user143@contoso-health.example,1,false,false,KB1002
+HD-20381,2026-11-04T17:20,2026-11-05T07:58,P3,Access,MFA enrollment,user238@contoso-health.example,1,false,false,
+HD-21429,2026-11-04T19:41,2026-11-05T10:36,P3,Access,MFA enrollment,user069@contoso-health.example,1,false,false,
+HD-20191,2026-11-04T19:55,2026-11-05T08:13,P3,Access,Password reset,user026@contoso-health.example,3,false,false,
+HD-20589,2026-11-04T21:16,2026-11-05T02:36,P3,Access,MFA enrollment,user167@contoso-health.example,3,true,false,KB1068
+HD-20958,2026-11-04T21:41,2026-11-05T05:29,P3,Access,Account lockout,user156@contoso-health.example,1,false,false,KB1051
+HD-20829,2026-11-04T23:42,2026-11-06T11:24,P4,Hardware,New laptop setup,user180@contoso-health.example,4,false,false,KB1037
+HD-21122,2026-11-05T00:47,2026-11-05T14:27,P3,Access,Password reset,user225@contoso-health.example,1,false,false,KB1041
+HD-20752,2026-11-05T03:21,2026-11-07T06:21,P4,Hardware,New laptop setup,user036@contoso-health.example,3,false,false,KB1080
+HD-20632,2026-11-05T04:23,2026-11-05T05:38,P1,Network,Site-wide outage,user231@contoso-health.example,4,true,false,
+HD-21447,2026-11-05T04:33,2026-11-05T23:40,P3,Access,Password reset,user192@contoso-health.example,1,false,false,KB1072
+HD-21259,2026-11-05T05:23,2026-11-08T09:25,P4,Applications,Software install,user151@contoso-health.example,6,true,false,KB1007
+HD-20670,2026-11-05T05:30,2026-11-05T15:01,P3,Access,MFA enrollment,user228@contoso-health.example,6,false,false,KB1063
+HD-21185,2026-11-05T06:42,2026-11-05T10:13,P2,Network,VPN won't connect,user036@contoso-health.example,2,true,false,KB1089
+HD-21049,2026-11-05T08:05,2026-11-05T09:57,P2,Applications,EHR login error,user026@contoso-health.example,4,false,false,
+HD-21140,2026-11-05T11:49,2026-11-05T15:28,P2,Network,VPN won't connect,user051@contoso-health.example,1,false,false,
+HD-20962,2026-11-05T12:21,2026-11-06T10:16,P3,Hardware,Printer offline,user190@contoso-health.example,1,false,false,KB1010
+HD-20797,2026-11-05T15:04,2026-11-06T20:41,P4,Applications,Software install,user192@contoso-health.example,4,true,true,KB1095
+HD-20636,2026-11-05T15:07,2026-11-06T03:05,P3,Access,Password reset,user073@contoso-health.example,3,false,false,KB1074
+HD-21401,2026-11-05T15:58,2026-11-05T19:58,P1,Network,Site-wide outage,user050@contoso-health.example,4,false,false,
+HD-20783,2026-11-05T19:56,2026-11-06T06:33,P3,Access,Password reset,user153@contoso-health.example,1,false,false,KB1086
+HD-20232,2026-11-05T21:09,2026-11-06T01:13,P2,Network,VPN won't connect,user081@contoso-health.example,1,false,false,KB1058
+HD-20184,2026-11-05T21:52,2026-11-05T23:53,P2,Network,VPN won't connect,user212@contoso-health.example,1,false,false,
+HD-20544,2026-11-05T23:16,2026-11-06T18:16,P3,Access,Password reset,user205@contoso-health.example,1,false,false,KB1014
+HD-21472,2026-11-06T00:48,2026-11-08T21:55,P4,Hardware,New laptop setup,user223@contoso-health.example,6,false,false,KB1083
+HD-20567,2026-11-06T01:35,2026-11-06T14:53,P2,Access,Password reset,user147@contoso-health.example,1,false,false,KB1093
+HD-20531,2026-11-06T03:24,2026-11-06T12:11,P3,Hardware,Printer offline,user226@contoso-health.example,1,false,false,
+HD-20763,2026-11-06T03:42,2026-11-07T11:01,P4,Applications,Software install,user165@contoso-health.example,2,false,false,KB1089
+HD-20921,2026-11-06T05:01,2026-11-06T11:47,P3,Email,Shared mailbox access,user048@contoso-health.example,3,false,false,KB1001
+HD-21488,2026-11-06T07:37,2026-11-06T18:52,P3,Access,Password reset,user120@contoso-health.example,1,false,false,KB1017
+HD-20955,2026-11-06T10:04,2026-11-07T23:13,P4,Applications,Software install,user024@contoso-health.example,6,true,false,
+HD-20849,2026-11-06T10:58,2026-11-07T17:39,P3,Access,MFA enrollment,user195@contoso-health.example,4,false,false,
+HD-20216,2026-11-06T11:23,2026-11-06T12:32,P2,Email,Email not syncing,user037@contoso-health.example,1,false,false,KB1005
+HD-20254,2026-11-06T12:09,2026-11-08T06:33,P4,Hardware,New laptop setup,user112@contoso-health.example,3,false,false,KB1082
+HD-20619,2026-11-06T13:26,2026-11-06T20:33,P3,Hardware,Printer offline,user192@contoso-health.example,6,true,false,KB1000
+HD-20697,2026-11-06T14:07,2026-11-06T23:37,P3,Email,Shared mailbox access,user212@contoso-health.example,6,false,false,KB1063
+HD-21321,2026-11-06T14:58,2026-11-07T09:00,P2,Email,Email not syncing,user156@contoso-health.example,2,false,false,KB1097
+HD-20202,2026-11-06T15:40,2026-11-07T10:21,P3,Access,Password reset,user146@contoso-health.example,1,false,false,KB1022
+HD-20338,2026-11-06T18:29,2026-11-07T21:53,P4,Applications,Software install,user023@contoso-health.example,3,false,false,KB1047
+HD-21274,2026-11-06T19:59,2026-11-07T04:40,P2,Email,Email not syncing,user146@contoso-health.example,1,false,false,
+HD-20120,2026-11-07T06:31,2026-11-07T08:03,P1,Network,Site-wide outage,user132@contoso-health.example,4,true,true,
+HD-21021,2026-11-07T09:21,2026-11-08T08:04,P4,Hardware,New laptop setup,user192@contoso-health.example,2,true,false,KB1014
+HD-20830,2026-11-07T09:31,2026-11-08T14:23,P3,Access,Password reset,user173@contoso-health.example,1,false,false,KB1054
+HD-20441,2026-11-07T09:57,2026-11-07T13:07,P2,Network,VPN won't connect,user116@contoso-health.example,2,false,false,KB1031
+HD-20977,2026-11-07T10:43,2026-11-08T02:06,P3,Access,Password reset,user188@contoso-health.example,4,false,false,KB1056
+HD-20064,2026-11-07T11:20,2026-11-07T18:45,P2,Email,Email not syncing,user096@contoso-health.example,2,true,false,
+HD-21280,2026-11-07T11:52,2026-11-07T18:24,P3,Access,MFA enrollment,user238@contoso-health.example,1,false,false,
+HD-20355,2026-11-07T12:08,2026-11-07T13:46,P2,Applications,EHR login error,user220@contoso-health.example,1,false,false,KB1066
+HD-20573,2026-11-07T15:36,2026-11-09T02:34,P4,Applications,Software install,user028@contoso-health.example,3,false,false,KB1086
+HD-20561,2026-11-07T15:37,2026-11-09T07:09,P4,Hardware,New laptop setup,user144@contoso-health.example,1,false,false,KB1000
+HD-21158,2026-11-07T17:36,2026-11-07T20:38,P3,Access,Password reset,user203@contoso-health.example,1,false,false,
+HD-21302,2026-11-07T18:11,2026-11-08T08:21,P3,Access,Password reset,user235@contoso-health.example,1,false,false,KB1068
+HD-20205,2026-11-07T18:50,2026-11-08T06:06,P3,Hardware,Printer offline,user192@contoso-health.example,1,false,false,
+HD-20307,2026-11-07T18:57,2026-11-08T08:19,P3,Access,Account lockout,user240@contoso-health.example,1,false,false,KB1050
+HD-21175,2026-11-07T19:47,2026-11-08T01:48,P3,Access,MFA enrollment,user086@contoso-health.example,3,false,false,
+HD-20576,2026-11-07T20:50,2026-11-07T23:28,P2,Applications,EHR login error,user182@contoso-health.example,2,true,false,KB1048
+HD-20743,2026-11-07T21:09,2026-11-08T03:03,P3,Access,Password reset,user092@contoso-health.example,1,false,false,
+HD-20437,2026-11-08T02:21,2026-11-08T10:24,P3,Access,Password reset,user237@contoso-health.example,1,false,false,KB1049
+HD-21130,2026-11-08T02:30,2026-11-08T16:20,P3,Access,Password reset,user164@contoso-health.example,1,false,false,KB1071
+HD-21489,2026-11-08T05:48,2026-11-09T05:52,P4,Hardware,New laptop setup,user202@contoso-health.example,1,false,false,
+HD-20041,2026-11-08T06:52,2026-11-09T08:34,P4,Hardware,New laptop setup,user021@contoso-health.example,1,false,false,KB1002
+HD-20413,2026-11-08T08:36,2026-11-09T00:36,P4,Applications,Software install,user015@contoso-health.example,1,false,false,KB1021
+HD-20799,2026-11-08T09:25,2026-11-08T18:39,P3,Access,Password reset,user171@contoso-health.example,1,false,false,
+HD-20081,2026-11-08T10:36,2026-11-11T22:04,P4,Hardware,New laptop setup,user215@contoso-health.example,2,false,false,KB1091
+HD-21286,2026-11-08T11:19,2026-11-10T05:24,P4,Applications,Software install,user238@contoso-health.example,1,false,false,KB1013
+HD-20820,2026-11-08T20:57,2026-11-09T06:42,P3,Access,MFA enrollment,user003@contoso-health.example,2,true,false,
+HD-21420,2026-11-09T00:14,2026-11-09T12:17,P3,Access,Account lockout,user156@contoso-health.example,1,false,false,KB1073
+HD-20420,2026-11-09T00:36,2026-11-09T18:18,P4,Applications,Teams audio issues,user110@contoso-health.example,2,false,false,
+HD-20515,2026-11-09T01:26,2026-11-09T15:51,P3,Access,Account lockout,user238@contoso-health.example,1,false,false,
+HD-20683,2026-11-09T05:41,2026-11-10T14:39,P4,Hardware,New laptop setup,user093@contoso-health.example,5,true,false,KB1099
+HD-20085,2026-11-09T08:06,2026-11-09T10:57,P2,Network,VPN won't connect,user074@contoso-health.example,1,false,false,
+HD-20717,2026-11-09T08:06,2026-11-09T18:38,P3,Access,MFA enrollment,user006@contoso-health.example,5,true,false,KB1035
+HD-21375,2026-11-09T09:22,2026-11-09T18:29,P3,Access,MFA enrollment,user156@contoso-health.example,1,false,false,
+HD-21014,2026-11-09T09:28,2026-11-09T21:19,P2,Email,Email not syncing,user233@contoso-health.example,3,false,false,KB1013
+HD-21208,2026-11-09T09:31,2026-11-09T18:25,P2,Network,VPN won't connect,user074@contoso-health.example,3,false,false,
+HD-21212,2026-11-09T10:18,2026-11-10T14:07,P3,Hardware,Printer offline,user052@contoso-health.example,1,false,false,KB1047
+HD-21114,2026-11-09T10:37,2026-11-09T15:20,P2,Network,VPN won't connect,user103@contoso-health.example,1,false,false,
+HD-20285,2026-11-09T12:36,2026-11-10T01:24,P3,Email,Shared mailbox access,user149@contoso-health.example,4,true,false,
+HD-21344,2026-11-09T15:58,2026-11-10T15:49,P4,Applications,Software install,user045@contoso-health.example,1,false,false,KB1066
+HD-21176,2026-11-09T16:07,2026-11-11T06:22,P4,Hardware,New laptop setup,user140@contoso-health.example,6,false,false,KB1075
+HD-20294,2026-11-09T16:37,2026-11-10T23:42,P4,Applications,Software install,user182@contoso-health.example,4,false,false,KB1025
+HD-20430,2026-11-09T18:21,2026-11-10T06:57,P2,Network,VPN won't connect,user117@contoso-health.example,4,false,false,KB1085
+HD-21119,2026-11-09T19:01,2026-11-09T23:14,P2,Access,Password reset,user095@contoso-health.example,1,false,false,
+HD-20885,2026-11-09T20:10,2026-11-10T21:34,P4,Applications,Teams audio issues,user007@contoso-health.example,1,false,false,KB1051
+HD-20146,2026-11-09T21:12,2026-11-10T08:05,P3,Email,Shared mailbox access,user227@contoso-health.example,1,false,false,
+HD-20199,2026-11-10T05:46,2026-11-10T16:34,P3,Access,Password reset,user018@contoso-health.example,1,false,false,KB1039
+HD-20767,2026-11-10T06:43,2026-11-10T15:31,P2,Access,Password reset,user075@contoso-health.example,1,false,false,KB1062
+HD-20204,2026-11-10T07:02,2026-11-10T12:24,P3,Access,Password reset,user156@contoso-health.example,1,false,false,KB1044
+HD-20024,2026-11-10T10:20,2026-11-12T16:58,P4,Hardware,New laptop setup,user037@contoso-health.example,4,false,false,KB1099
+HD-20326,2026-11-10T14:09,2026-11-11T14:35,P3,Hardware,Printer offline,user052@contoso-health.example,2,true,false,
+HD-20072,2026-11-10T14:12,2026-11-10T21:51,P3,Access,Account lockout,user066@contoso-health.example,1,false,false,KB1074
+HD-20075,2026-11-10T16:27,2026-11-11T01:32,P3,Access,Password reset,user159@contoso-health.example,1,false,false,
+HD-20511,2026-11-10T17:10,2026-11-11T03:01,P3,Access,Account lockout,user126@contoso-health.example,1,false,false,
+HD-21082,2026-11-10T18:21,2026-11-11T01:15,P3,Access,Account lockout,user215@contoso-health.example,5,true,false,
+HD-20638,2026-11-10T19:32,2026-11-11T00:39,P3,Access,Password reset,user056@contoso-health.example,1,false,false,KB1023
+HD-20284,2026-11-10T23:50,2026-11-12T16:10,P4,Applications,Teams audio issues,user072@contoso-health.example,2,true,false,
+HD-21061,2026-11-11T00:03,2026-11-11T19:35,P3,Access,Password reset,user043@contoso-health.example,1,false,false,KB1090
+HD-20416,2026-11-11T00:09,2026-11-12T00:41,P4,Applications,Teams audio issues,user039@contoso-health.example,3,false,false,
+HD-21343,2026-11-11T02:35,2026-11-13T00:38,P4,Applications,Teams audio issues,user033@contoso-health.example,1,false,false,
+HD-20878,2026-11-11T02:44,2026-11-11T15:15,P3,Access,Account lockout,user056@contoso-health.example,1,false,false,KB1031
+HD-21087,2026-11-11T04:08,2026-11-11T14:37,P3,Hardware,Printer offline,user158@contoso-health.example,1,false,false,
+HD-20611,2026-11-11T05:12,2026-11-11T20:15,P2,Applications,EHR login error,user123@contoso-health.example,2,true,false,
+HD-20318,2026-11-11T05:50,2026-11-11T11:55,P2,Applications,EHR login error,user057@contoso-health.example,4,false,false,
+HD-21040,2026-11-11T07:13,2026-11-11T11:30,P2,Network,VPN won't connect,user030@contoso-health.example,1,false,false,
+HD-20663,2026-11-11T07:27,2026-11-11T20:17,P3,Email,Shared mailbox access,user202@contoso-health.example,2,true,false,
+HD-21324,2026-11-11T08:03,2026-11-13T23:09,P4,Applications,Software install,user088@contoso-health.example,2,false,false,KB1008
+HD-20592,2026-11-11T08:35,2026-11-11T18:48,P3,Hardware,Printer offline,user147@contoso-health.example,4,false,false,
+HD-21416,2026-11-11T09:06,2026-11-11T17:37,P3,Hardware,Printer offline,user057@contoso-health.example,5,false,false,
+HD-20364,2026-11-11T11:57,2026-11-12T11:15,P3,Email,Shared mailbox access,user039@contoso-health.example,1,false,false,KB1013
+HD-21124,2026-11-11T13:00,2026-11-11T23:40,P3,Access,MFA enrollment,user152@contoso-health.example,6,false,false,
+HD-20655,2026-11-11T13:09,2026-11-11T23:21,P3,Hardware,Printer offline,user227@contoso-health.example,5,true,false,KB1037
+HD-21318,2026-11-11T14:55,2026-11-11T20:26,P3,Access,Account lockout,user171@contoso-health.example,1,false,false,KB1041
+HD-20387,2026-11-11T16:57,2026-11-11T19:10,P3,Access,Password reset,user156@contoso-health.example,1,false,false,
+HD-21229,2026-11-11T17:07,2026-11-12T01:43,P3,Access,MFA enrollment,user129@contoso-health.example,4,false,false,
+HD-20337,2026-11-11T18:42,2026-11-12T14:13,P3,Hardware,Printer offline,user158@contoso-health.example,1,false,false,KB1083
+HD-20574,2026-11-11T18:46,2026-11-12T23:46,P3,Hardware,Printer offline,user168@contoso-health.example,1,false,false,KB1062
+HD-20374,2026-11-11T20:26,2026-11-13T10:37,P3,Access,Account lockout,user049@contoso-health.example,5,true,false,KB1009
+HD-20947,2026-11-11T22:10,2026-11-12T03:39,P2,Network,VPN won't connect,user057@contoso-health.example,2,true,false,KB1096
+HD-21254,2026-11-11T22:23,2026-11-11T23:53,P2,Access,Password reset,user106@contoso-health.example,1,false,false,KB1016
+HD-21304,2026-11-11T22:35,2026-11-12T11:02,P2,Email,Email not syncing,user072@contoso-health.example,1,false,false,KB1030
+HD-20984,2026-11-11T22:48,2026-11-12T21:52,P4,Applications,Teams audio issues,user172@contoso-health.example,1,false,false,
+HD-21008,2026-11-12T01:45,2026-11-12T07:01,P3,Hardware,Printer offline,user017@contoso-health.example,5,false,false,KB1059
+HD-20114,2026-11-12T03:17,2026-11-13T01:55,P3,Access,MFA enrollment,user164@contoso-health.example,1,false,false,KB1055
+HD-20155,2026-11-12T06:05,2026-11-12T09:28,P2,Applications,EHR login error,user178@contoso-health.example,1,false,false,
+HD-21110,2026-11-12T06:55,2026-11-12T16:35,P2,Applications,EHR login error,user204@contoso-health.example,5,false,false,KB1019
+HD-20667,2026-11-12T08:28,2026-11-12T23:51,P3,Access,Password reset,user036@contoso-health.example,6,false,false,KB1053
+HD-20628,2026-11-12T09:30,2026-11-12T13:48,P3,Hardware,Printer offline,user012@contoso-health.example,1,false,false,KB1039
+HD-20408,2026-11-12T10:50,2026-11-12T18:27,P3,Email,Shared mailbox access,user074@contoso-health.example,5,true,false,KB1070
+HD-20267,2026-11-12T10:52,2026-11-13T00:57,P3,Access,Password reset,user094@contoso-health.example,1,false,false,KB1032
+HD-20585,2026-11-12T12:00,2026-11-12T15:51,P2,Access,Password reset,user111@contoso-health.example,1,false,false,KB1052
+HD-20375,2026-11-12T12:14,2026-11-13T10:25,P3,Email,Shared mailbox access,user182@contoso-health.example,5,false,false,KB1074
+HD-20768,2026-11-12T13:04,2026-11-12T23:45,P3,Email,Shared mailbox access,user194@contoso-health.example,5,false,false,
+HD-20292,2026-11-12T15:08,2026-11-12T19:43,P3,Access,Password reset,user026@contoso-health.example,1,false,false,KB1023
+HD-20334,2026-11-12T15:50,2026-11-12T20:19,P3,Access,Password reset,user191@contoso-health.example,1,false,false,
+HD-20142,2026-11-12T17:10,2026-11-12T21:21,P2,Applications,EHR login error,user004@contoso-health.example,5,false,false,KB1048
+HD-20716,2026-11-12T18:14,2026-11-13T11:19,P3,Access,Password reset,user107@contoso-health.example,1,false,false,KB1064
+HD-20745,2026-11-12T20:28,2026-11-13T04:58,P2,Network,VPN won't connect,user240@contoso-health.example,1,false,false,KB1017
+HD-20852,2026-11-12T20:30,2026-11-13T01:33,P2,Access,Account lockout,user240@contoso-health.example,1,false,false,KB1091
+HD-20689,2026-11-12T20:37,2026-11-13T03:51,P3,Email,Shared mailbox access,user047@contoso-health.example,3,true,false,
+HD-21301,2026-11-12T21:00,2026-11-13T08:10,P3,Access,MFA enrollment,user054@contoso-health.example,6,true,false,
+HD-20227,2026-11-12T23:14,2026-11-13T03:34,P3,Access,Password reset,user062@contoso-health.example,1,false,false,KB1014
+HD-20552,2026-11-12T23:37,2026-11-13T10:18,P3,Access,Account lockout,user209@contoso-health.example,1,false,false,
+HD-20522,2026-11-13T01:36,2026-11-13T21:42,P3,Access,Password reset,user096@contoso-health.example,1,false,false,KB1099
+HD-20389,2026-11-13T01:55,2026-11-13T09:46,P3,Hardware,Printer offline,user209@contoso-health.example,1,false,false,KB1030
+HD-20421,2026-11-13T04:22,2026-11-13T09:11,P2,Network,VPN won't connect,user010@contoso-health.example,4,true,false,
+HD-20911,2026-11-13T06:58,2026-11-13T14:54,P2,Email,Email not syncing,user026@contoso-health.example,4,true,false,KB1036
+HD-21038,2026-11-13T07:55,2026-11-13T09:59,P2,Email,Shared mailbox access,user097@contoso-health.example,4,false,false,
+HD-20459,2026-11-13T08:17,2026-11-14T11:54,P4,Hardware,New laptop setup,user004@contoso-health.example,1,false,false,KB1099
+HD-20909,2026-11-13T09:49,2026-11-13T11:22,P2,Access,Password reset,user087@contoso-health.example,1,false,false,KB1009
+HD-21473,2026-11-13T11:59,2026-11-13T23:25,P3,Access,Password reset,user119@contoso-health.example,1,false,false,KB1000
+HD-20995,2026-11-13T12:08,2026-11-13T21:52,P3,Access,MFA enrollment,user075@contoso-health.example,3,false,false,
+HD-20742,2026-11-13T13:48,2026-11-13T16:03,P2,Network,VPN won't connect,user216@contoso-health.example,5,true,false,
+HD-20162,2026-11-13T13:51,2026-11-14T16:08,P3,Access,Password reset,user188@contoso-health.example,1,false,false,KB1036
+HD-21181,2026-11-13T14:40,2026-11-15T00:18,P4,Hardware,New laptop setup,user090@contoso-health.example,6,false,false,KB1089
+HD-20481,2026-11-13T17:57,2026-11-13T19:59,P2,Access,Password reset,user230@contoso-health.example,1,false,false,KB1062
+HD-20279,2026-11-13T18:51,2026-11-14T13:34,P3,Access,Password reset,user189@contoso-health.example,1,false,false,KB1027
+HD-20186,2026-11-13T19:01,2026-11-14T08:34,P3,Access,Account lockout,user212@contoso-health.example,1,false,false,KB1065
+HD-20620,2026-11-13T21:00,2026-11-14T10:34,P2,Applications,EHR login error,user068@contoso-health.example,1,false,false,KB1000
+HD-20123,2026-11-13T22:37,2026-11-14T14:24,P3,Access,Account lockout,user033@contoso-health.example,1,false,false,
+HD-20758,2026-11-14T00:19,2026-11-14T02:33,P2,Access,Password reset,user082@contoso-health.example,1,false,false,KB1062
+HD-20518,2026-11-14T01:44,2026-11-14T09:22,P3,Access,MFA enrollment,user089@contoso-health.example,6,true,false,
+HD-20450,2026-11-14T03:54,2026-11-14T14:10,P3,Hardware,Printer offline,user116@contoso-health.example,4,false,false,KB1055
+HD-21353,2026-11-14T04:25,2026-11-15T11:53,P4,Hardware,New laptop setup,user036@contoso-health.example,1,false,false,
+HD-20599,2026-11-14T06:12,2026-11-15T17:39,P4,Hardware,New laptop setup,user159@contoso-health.example,5,true,false,
+HD-20010,2026-11-14T09:17,2026-11-14T17:16,P3,Access,Account lockout,user092@contoso-health.example,1,false,false,KB1084
+HD-20179,2026-11-14T09:57,2026-11-15T01:31,P3,Hardware,Printer offline,user195@contoso-health.example,1,false,false,
+HD-20701,2026-11-14T11:22,2026-11-15T15:27,P4,Hardware,New laptop setup,user223@contoso-health.example,6,true,true,KB1092
+HD-21239,2026-11-14T11:46,2026-11-18T19:19,P4,Applications,Teams audio issues,user083@contoso-health.example,3,false,false,
+HD-21278,2026-11-14T12:06,2026-11-15T02:57,P3,Email,Shared mailbox access,user135@contoso-health.example,1,false,false,
+HD-21370,2026-11-14T16:37,2026-11-15T23:08,P4,Hardware,New laptop setup,user088@contoso-health.example,5,false,false,KB1025
+HD-20215,2026-11-14T16:54,2026-11-14T22:53,P3,Access,MFA enrollment,user095@contoso-health.example,1,false,false,
+HD-21245,2026-11-14T17:14,2026-11-14T19:39,P2,Network,VPN won't connect,user224@contoso-health.example,1,false,false,
+HD-20299,2026-11-14T18:43,2026-11-15T17:02,P3,Access,Password reset,user215@contoso-health.example,1,false,false,KB1038
+HD-20877,2026-11-14T19:39,2026-11-15T04:50,P3,Access,MFA enrollment,user094@contoso-health.example,1,false,false,
+HD-21172,2026-11-14T23:49,2026-11-15T03:26,P3,Access,Password reset,user008@contoso-health.example,1,false,false,KB1066
+HD-20378,2026-11-15T00:27,2026-11-16T09:59,P4,Applications,Software install,user080@contoso-health.example,1,false,false,KB1040
+HD-21022,2026-11-15T03:19,2026-11-15T11:39,P2,Applications,EHR login error,user219@contoso-health.example,6,true,false,
+HD-20529,2026-11-15T03:39,2026-11-19T15:45,P4,Applications,Teams audio issues,user151@contoso-health.example,1,false,false,
+HD-21182,2026-11-15T05:10,2026-11-16T21:25,P4,Hardware,New laptop setup,user167@contoso-health.example,5,false,false,KB1002
+HD-20296,2026-11-15T05:46,2026-11-16T22:13,P4,Applications,Teams audio issues,user214@contoso-health.example,5,false,false,
+HD-20791,2026-11-15T21:02,2026-11-16T05:00,P3,Access,Password reset,user026@contoso-health.example,3,false,false,KB1046
+HD-21439,2026-11-15T21:26,2026-11-16T05:26,P3,Access,MFA enrollment,user062@contoso-health.example,5,true,false,
+HD-20528,2026-11-15T22:01,2026-11-16T05:12,P3,Access,Account lockout,user143@contoso-health.example,1,false,false,KB1057
+HD-20590,2026-11-15T23:09,2026-11-16T01:18,P2,Network,VPN won't connect,user010@contoso-health.example,5,true,false,KB1054
+HD-20698,2026-11-15T23:50,2026-11-16T11:12,P3,Hardware,Printer offline,user226@contoso-health.example,1,false,false,KB1041
+HD-20245,2026-11-16T02:17,2026-11-16T18:30,P3,Access,MFA enrollment,user175@contoso-health.example,4,true,false,
+HD-20974,2026-11-16T09:17,2026-11-16T15:55,P2,Access,Password reset,user061@contoso-health.example,1,false,false,KB1053
+HD-20784,2026-11-16T09:38,2026-11-17T10:35,P3,Email,Shared mailbox access,user229@contoso-health.example,5,true,false,KB1089
+HD-20291,2026-11-16T09:42,2026-11-16T13:36,P3,Access,MFA enrollment,user029@contoso-health.example,3,true,false,
+HD-20163,2026-11-16T10:09,2026-11-16T12:50,P2,Network,VPN won't connect,user116@contoso-health.example,4,true,false,
+HD-20391,2026-11-16T12:53,2026-11-18T17:29,P4,Applications,Software install,user119@contoso-health.example,4,true,true,KB1003
+HD-20043,2026-11-16T12:59,2026-11-17T21:04,P4,Hardware,New laptop setup,user167@contoso-health.example,5,false,false,KB1080
+HD-20720,2026-11-16T13:22,2026-11-16T17:43,P2,Applications,EHR login error,user068@contoso-health.example,1,false,false,
+HD-20502,2026-11-16T14:07,2026-11-17T01:15,P3,Access,Password reset,user146@contoso-health.example,1,false,false,KB1042
+HD-20170,2026-11-16T14:25,2026-11-17T01:35,P2,Network,VPN won't connect,user240@contoso-health.example,1,false,false,KB1013
+HD-20116,2026-11-16T17:01,2026-11-17T17:35,P2,Email,Email not syncing,user165@contoso-health.example,2,false,false,
+HD-21098,2026-11-16T17:08,2026-11-16T18:47,P2,Network,VPN won't connect,user030@contoso-health.example,1,false,false,
+HD-20936,2026-11-16T18:04,2026-11-18T21:57,P4,Applications,Teams audio issues,user186@contoso-health.example,4,false,false,
+HD-20031,2026-11-17T00:52,2026-11-18T18:09,P4,Applications,Software install,user138@contoso-health.example,2,true,false,KB1009
+HD-20217,2026-11-17T01:14,2026-11-17T19:17,P3,Access,Password reset,user009@contoso-health.example,1,false,false,KB1084
+HD-20915,2026-11-17T02:52,2026-11-17T05:55,P2,Access,Password reset,user238@contoso-health.example,6,true,false,
+HD-20304,2026-11-17T03:34,2026-11-17T07:53,P3,Access,Account lockout,user169@contoso-health.example,1,false,false,
+HD-20236,2026-11-17T04:22,2026-11-18T05:39,P4,Applications,Teams audio issues,user086@contoso-health.example,1,false,false,
+HD-20262,2026-11-17T07:36,2026-11-17T16:48,P3,Email,Shared mailbox access,user061@contoso-health.example,6,true,false,
+HD-21363,2026-11-17T07:57,2026-11-17T20:31,P4,Applications,Software install,user092@contoso-health.example,3,false,false,KB1014
+HD-20766,2026-11-17T09:52,2026-11-18T15:07,P3,Access,MFA enrollment,user093@contoso-health.example,5,true,false,
+HD-21156,2026-11-17T09:58,2026-11-17T21:46,P3,Access,Password reset,user080@contoso-health.example,3,false,false,KB1029
+HD-20618,2026-11-17T10:26,2026-11-18T02:41,P3,Access,Password reset,user232@contoso-health.example,1,false,false,KB1000
+HD-20771,2026-11-17T13:59,2026-11-18T08:41,P3,Hardware,Printer offline,user128@contoso-health.example,5,false,false,
+HD-20139,2026-11-17T14:09,2026-11-19T04:12,P3,Access,Password reset,user182@contoso-health.example,1,false,false,KB1049
+HD-20164,2026-11-17T15:59,2026-11-22T03:59,P4,Applications,Software install,user019@contoso-health.example,1,false,false,
+HD-20269,2026-11-17T16:13,2026-11-18T07:40,P3,Access,MFA enrollment,user159@contoso-health.example,2,false,false,
+HD-21381,2026-11-17T16:51,2026-11-17T23:44,P2,Applications,EHR login error,user142@contoso-health.example,5,true,false,KB1074
+HD-21112,2026-11-17T20:08,2026-11-18T02:05,P3,Access,MFA enrollment,user077@contoso-health.example,3,false,true,
+HD-20595,2026-11-17T20:36,2026-11-18T13:31,P4,Applications,Software install,user057@contoso-health.example,5,false,false,KB1003
+HD-20665,2026-11-17T21:54,2026-11-18T04:11,P2,Access,Account lockout,user016@contoso-health.example,1,false,false,KB1049
+HD-21207,2026-11-17T23:08,2026-11-18T10:43,P3,Hardware,Printer offline,user134@contoso-health.example,1,false,false,KB1092
+HD-21347,2026-11-17T23:57,2026-11-19T15:39,P4,Applications,Teams audio issues,user121@contoso-health.example,2,false,false,
+HD-20527,2026-11-18T00:35,2026-11-18T11:32,P3,Access,Account lockout,user129@contoso-health.example,1,false,false,KB1048
+HD-20950,2026-11-18T01:06,2026-11-18T02:37,P2,Access,Password reset,user096@contoso-health.example,1,false,false,KB1006
+HD-20905,2026-11-18T02:27,2026-11-18T10:13,P3,Email,Shared mailbox access,user034@contoso-health.example,5,false,false,KB1011
+HD-21377,2026-11-18T03:18,2026-11-18T09:54,P3,Access,Password reset,user061@contoso-health.example,1,false,false,
+HD-21470,2026-11-18T04:32,2026-11-19T23:29,P3,Hardware,Printer offline,user182@contoso-health.example,1,false,false,
+HD-20948,2026-11-18T05:32,2026-11-19T02:05,P4,Hardware,New laptop setup,user153@contoso-health.example,6,true,false,KB1072
+HD-20333,2026-11-18T06:34,2026-11-19T13:26,P3,Hardware,Printer offline,user226@contoso-health.example,1,false,false,KB1030
+HD-20295,2026-11-18T07:26,2026-11-19T05:09,P3,Access,MFA enrollment,user167@contoso-health.example,1,false,false,
+HD-20975,2026-11-18T08:25,2026-11-18T20:20,P3,Hardware,Printer offline,user013@contoso-health.example,1,false,false,KB1030
+HD-20807,2026-11-18T09:24,2026-11-20T21:08,P4,Applications,Teams audio issues,user041@contoso-health.example,3,false,false,
+HD-20866,2026-11-18T10:33,2026-11-18T20:11,P3,Access,Password reset,user214@contoso-health.example,1,false,false,KB1031
+HD-21419,2026-11-18T11:59,2026-11-18T17:26,P3,Access,Password reset,user112@contoso-health.example,5,true,false,
+HD-21214,2026-11-18T16:02,2026-11-18T23:28,P3,Access,Password reset,user157@contoso-health.example,1,false,false,KB1088
+HD-21089,2026-11-18T19:13,2026-11-19T10:01,P3,Access,Password reset,user114@contoso-health.example,5,false,false,KB1087
+HD-20781,2026-11-18T22:52,2026-11-19T10:34,P3,Access,Password reset,user164@contoso-health.example,1,false,false,
+HD-21216,2026-11-19T04:11,2026-11-21T14:53,P4,Hardware,New laptop setup,user071@contoso-health.example,5,false,false,KB1053
+HD-21168,2026-11-19T04:48,2026-11-19T15:26,P3,Access,Account lockout,user005@contoso-health.example,1,false,false,
+HD-21391,2026-11-19T05:17,2026-11-19T18:31,P3,Access,MFA enrollment,user081@contoso-health.example,1,false,false,
+HD-21450,2026-11-19T06:26,2026-11-19T19:04,P3,Email,Shared mailbox access,user153@contoso-health.example,1,false,false,
+HD-20892,2026-11-19T07:53,2026-11-20T16:46,P4,Applications,Software install,user050@contoso-health.example,1,false,false,KB1069
+HD-20233,2026-11-19T09:50,2026-11-19T17:46,P2,Email,Email not syncing,user037@contoso-health.example,1,false,false,
+HD-20710,2026-11-19T10:26,2026-11-20T13:09,P4,Hardware,New laptop setup,user167@contoso-health.example,1,false,false,KB1046
+HD-20298,2026-11-19T12:16,2026-11-25T01:45,P4,Applications,Software install,user013@contoso-health.example,1,false,false,KB1043
+HD-21088,2026-11-19T14:20,2026-11-20T15:01,P4,Applications,Teams audio issues,user084@contoso-health.example,4,false,false,
+HD-20332,2026-11-19T16:04,2026-11-20T02:10,P3,Access,MFA enrollment,user236@contoso-health.example,2,false,false,
+HD-21469,2026-11-19T16:59,2026-11-19T20:58,P3,Access,Password reset,user203@contoso-health.example,1,false,false,KB1076
+HD-20325,2026-11-19T18:48,2026-11-19T22:05,P3,Access,Password reset,user029@contoso-health.example,1,false,false,KB1056
+HD-21218,2026-11-20T01:33,2026-11-20T03:00,P2,Network,VPN won't connect,user046@contoso-health.example,2,true,false,
+HD-21101,2026-11-20T02:44,2026-11-21T09:07,P4,Hardware,New laptop setup,user155@contoso-health.example,5,false,false,KB1052
+HD-20168,2026-11-20T02:48,2026-11-21T01:22,P3,Access,Password reset,user172@contoso-health.example,1,false,false,KB1077
+HD-20397,2026-11-20T04:26,2026-11-20T10:52,P2,Access,MFA enrollment,user182@contoso-health.example,5,false,false,
+HD-20071,2026-11-20T05:11,2026-11-20T10:32,P3,Access,Account lockout,user025@contoso-health.example,3,false,false,KB1015
+HD-20860,2026-11-20T05:23,2026-11-21T20:01,P4,Hardware,New laptop setup,user224@contoso-health.example,4,false,false,KB1061
+HD-21036,2026-11-20T06:55,2026-11-20T09:41,P2,Network,VPN won't connect,user117@contoso-health.example,6,false,false,KB1026
+HD-21435,2026-11-20T07:02,2026-11-21T01:16,P3,Access,MFA enrollment,user217@contoso-health.example,5,true,false,
+HD-20345,2026-11-20T07:10,2026-11-20T14:40,P3,Access,MFA enrollment,user046@contoso-health.example,4,true,true,
+HD-20187,2026-11-20T09:35,2026-11-20T19:24,P3,Access,Password reset,user131@contoso-health.example,1,false,false,KB1013
+HD-20103,2026-11-20T12:49,2026-11-20T15:23,P2,Applications,EHR login error,user099@contoso-health.example,1,false,false,KB1096
+HD-21395,2026-11-20T14:52,2026-11-21T01:11,P3,Access,Password reset,user013@contoso-health.example,1,false,false,KB1061
+HD-20435,2026-11-20T19:42,2026-11-21T11:16,P3,Access,MFA enrollment,user006@contoso-health.example,3,true,false,
+HD-21392,2026-11-20T23:19,2026-11-22T07:42,P4,Applications,Software install,user230@contoso-health.example,3,false,false,
+HD-20127,2026-11-21T01:43,2026-11-21T06:07,P2,Applications,EHR login error,user178@contoso-health.example,1,false,false,KB1053
+HD-20778,2026-11-21T03:08,2026-11-22T00:28,P3,Access,Password reset,user106@contoso-health.example,1,false,false,KB1024
+HD-20478,2026-11-21T03:24,2026-11-21T12:09,P2,Email,Email not syncing,user072@contoso-health.example,1,false,false,KB1068
+HD-20952,2026-11-21T04:11,2026-11-21T06:13,P2,Network,VPN won't connect,user216@contoso-health.example,5,true,false,KB1012
+HD-21480,2026-11-21T04:18,2026-11-21T08:33,P3,Access,MFA enrollment,user065@contoso-health.example,4,false,false,
+HD-21498,2026-11-21T05:50,2026-11-21T13:05,P3,Email,Shared mailbox access,user111@contoso-health.example,1,false,false,
+HD-20403,2026-11-21T07:35,2026-11-21T12:49,P3,Access,MFA enrollment,user044@contoso-health.example,3,false,false,
+HD-20399,2026-11-21T13:07,2026-11-22T06:16,P4,Applications,Software install,user239@contoso-health.example,1,false,false,KB1017
+HD-20392,2026-11-21T13:49,2026-11-21T23:56,P3,Access,MFA enrollment,user128@contoso-health.example,1,false,false,
+HD-21109,2026-11-21T14:49,2026-11-22T18:33,P4,Hardware,New laptop setup,user191@contoso-health.example,1,false,false,KB1087
+HD-21299,2026-11-21T15:08,2026-11-22T00:33,P3,Access,MFA enrollment,user096@contoso-health.example,3,true,false,KB1021
+HD-20648,2026-11-21T20:48,2026-11-21T22:54,P2,Access,Account lockout,user013@contoso-health.example,4,false,false,KB1011
+HD-20385,2026-11-21T20:55,2026-11-23T01:08,P4,Applications,Software install,user074@contoso-health.example,3,false,false,KB1065
+HD-21393,2026-11-21T23:52,2026-11-23T14:22,P4,Hardware,New laptop setup,user172@contoso-health.example,1,false,false,KB1066
+HD-21027,2026-11-22T01:20,2026-11-23T22:20,P4,Applications,Software install,user227@contoso-health.example,1,false,false,KB1084
+HD-20899,2026-11-22T02:26,2026-11-23T10:42,P3,Access,Account lockout,user040@contoso-health.example,5,false,false,KB1027
+HD-21482,2026-11-22T04:26,2026-11-23T03:28,P3,Email,Shared mailbox access,user069@contoso-health.example,1,false,false,
+HD-20352,2026-11-22T04:36,2026-11-23T02:15,P4,Hardware,New laptop setup,user008@contoso-health.example,1,false,false,KB1046
+HD-20469,2026-11-22T04:49,2026-11-22T21:11,P3,Access,Password reset,user059@contoso-health.example,1,false,false,
+HD-21356,2026-11-22T09:46,2026-11-23T04:50,P3,Access,Account lockout,user135@contoso-health.example,1,false,false,
+HD-20134,2026-11-22T10:19,2026-11-22T19:35,P2,Email,Email not syncing,user179@contoso-health.example,3,false,false,KB1083
+HD-20020,2026-11-22T11:56,2026-11-23T04:27,P3,Hardware,Printer offline,user046@contoso-health.example,1,false,false,
+HD-21235,2026-11-22T12:42,2026-11-22T18:39,P3,Access,Password reset,user207@contoso-health.example,3,true,false,KB1050
+HD-21193,2026-11-22T14:35,2026-11-22T20:53,P3,Hardware,Printer offline,user012@contoso-health.example,1,false,false,
+HD-21367,2026-11-22T15:15,2026-11-23T08:26,P3,Hardware,Printer offline,user233@contoso-health.example,5,true,false,KB1069
+HD-21125,2026-11-22T15:42,2026-11-24T06:42,P4,Applications,Software install,user040@contoso-health.example,1,false,false,
+HD-20458,2026-11-22T15:52,2026-11-23T04:21,P3,Access,Password reset,user103@contoso-health.example,1,false,false,KB1070
+HD-20704,2026-11-22T17:34,2026-11-23T10:23,P3,Email,Shared mailbox access,user171@contoso-health.example,6,false,true,
+HD-20586,2026-11-22T17:36,2026-11-23T23:45,P3,Access,Password reset,user175@contoso-health.example,1,false,false,
+HD-20594,2026-11-22T19:16,2026-11-23T03:39,P3,Hardware,Printer offline,user227@contoso-health.example,3,false,true,
+HD-20016,2026-11-22T21:08,2026-11-23T06:17,P3,Access,Account lockout,user024@contoso-health.example,1,false,false,
+HD-20654,2026-11-22T21:18,2026-11-23T18:53,P3,Hardware,Printer offline,user218@contoso-health.example,5,false,false,
+HD-20121,2026-11-22T22:37,2026-11-24T02:45,P3,Hardware,Printer offline,user028@contoso-health.example,3,false,false,KB1021
+HD-21171,2026-11-23T00:57,2026-11-24T00:07,P4,Hardware,New laptop setup,user137@contoso-health.example,1,false,false,KB1006
+HD-21257,2026-11-23T01:46,2026-11-23T04:27,P2,Network,VPN won't connect,user187@contoso-health.example,1,false,false,
+HD-21138,2026-11-23T02:03,2026-11-24T02:34,P4,Applications,Software install,user099@contoso-health.example,5,false,false,KB1000
+HD-20918,2026-11-23T03:34,2026-11-23T10:58,P3,Access,MFA enrollment,user188@contoso-health.example,4,true,false,
+HD-20436,2026-11-23T03:59,2026-11-23T09:19,P3,Email,Shared mailbox access,user039@contoso-health.example,6,true,false,
+HD-20546,2026-11-23T05:46,2026-11-23T10:36,P3,Email,Shared mailbox access,user085@contoso-health.example,1,false,false,
+HD-20255,2026-11-23T06:07,2026-11-23T20:19,P4,Applications,Teams audio issues,user009@contoso-health.example,1,false,false,KB1017
+HD-21174,2026-11-23T06:57,2026-11-23T18:25,P3,Access,Password reset,user165@contoso-health.example,4,true,false,KB1038
+HD-21111,2026-11-23T07:13,2026-11-24T04:09,P4,Applications,Software install,user093@contoso-health.example,1,false,false,KB1091
+HD-20788,2026-11-23T07:30,2026-11-23T19:09,P3,Access,MFA enrollment,user026@contoso-health.example,1,false,false,
+HD-20806,2026-11-23T07:41,2026-11-23T11:31,P3,Access,MFA enrollment,user032@contoso-health.example,4,false,false,
+HD-20591,2026-11-23T07:43,2026-11-23T09:05,P2,Access,Password reset,user062@contoso-health.example,1,false,false,KB1086
+HD-20428,2026-11-23T10:47,2026-11-24T10:12,P3,Hardware,Printer offline,user104@contoso-health.example,4,false,false,KB1075
+HD-20814,2026-11-23T11:27,2026-11-23T15:32,P2,Network,VPN won't connect,user240@contoso-health.example,1,false,false,
+HD-20944,2026-11-23T14:06,2026-11-23T19:36,P3,Access,Password reset,user140@contoso-health.example,1,false,false,KB1009
+HD-20061,2026-11-23T15:36,2026-11-24T02:21,P3,Access,Password reset,user108@contoso-health.example,1,false,false,KB1024
+HD-21481,2026-11-23T16:50,2026-11-23T22:44,P2,Applications,EHR login error,user120@contoso-health.example,2,true,false,KB1093
+HD-20695,2026-11-23T19:53,2026-11-24T10:27,P3,Email,Shared mailbox access,user068@contoso-health.example,1,false,false,
+HD-20882,2026-11-23T20:09,2026-11-24T10:17,P3,Access,Password reset,user144@contoso-health.example,1,false,false,KB1004
+HD-20737,2026-11-23T21:00,2026-11-24T07:04,P3,Email,Shared mailbox access,user182@contoso-health.example,6,false,false,
+HD-21241,2026-11-23T21:02,2026-11-25T06:47,P3,Access,Password reset,user014@contoso-health.example,1,false,false,KB1044
+HD-20937,2026-11-23T22:27,2026-11-25T13:02,P3,Access,MFA enrollment,user037@contoso-health.example,6,false,false,
+HD-20099,2026-11-23T22:48,2026-11-24T09:42,P3,Access,Account lockout,user080@contoso-health.example,3,false,false,KB1041
+HD-20959,2026-11-23T22:57,2026-11-27T16:41,P4,Applications,Teams audio issues,user187@contoso-health.example,1,false,false,
+HD-21454,2026-11-23T23:19,2026-11-25T12:15,P3,Hardware,Printer offline,user012@contoso-health.example,1,false,false,
+HD-21444,2026-11-24T00:03,2026-11-24T05:49,P3,Access,Password reset,user027@contoso-health.example,1,false,false,KB1029
+HD-21407,2026-11-24T03:36,2026-11-24T12:13,P3,Access,Account lockout,user064@contoso-health.example,1,false,false,
+HD-20782,2026-11-24T04:51,2026-11-25T05:17,P4,Applications,Teams audio issues,user137@contoso-health.example,5,false,false,
+HD-21055,2026-11-24T05:44,2026-11-24T07:00,P1,Network,Site-wide outage,user146@contoso-health.example,4,false,false,
+HD-20145,2026-11-24T05:51,2026-11-25T04:43,P2,Email,Email not syncing,user120@contoso-health.example,2,false,false,KB1045
+HD-21266,2026-11-24T07:19,2026-11-26T02:46,P4,Hardware,New laptop setup,user063@contoso-health.example,2,true,false,KB1043
+HD-20475,2026-11-24T08:38,2026-11-26T07:28,P4,Hardware,New laptop setup,user048@contoso-health.example,3,true,false,KB1035
+HD-21291,2026-11-24T08:43,2026-11-24T15:57,P3,Access,Account lockout,user141@contoso-health.example,1,false,false,KB1002
+HD-20801,2026-11-24T13:20,2026-11-24T21:30,P2,Email,Email not syncing,user051@contoso-health.example,3,false,false,
+HD-21134,2026-11-24T14:48,2026-11-26T05:26,P4,Applications,Software install,user179@contoso-health.example,6,true,false,KB1086
+HD-20615,2026-11-24T15:43,2026-11-25T03:22,P3,Access,Password reset,user100@contoso-health.example,1,false,false,KB1039
+HD-20351,2026-11-24T16:25,2026-11-25T00:31,P3,Email,Shared mailbox access,user095@contoso-health.example,1,false,false,KB1031
+HD-21211,2026-11-24T16:47,2026-11-25T01:26,P3,Access,MFA enrollment,user184@contoso-health.example,2,false,false,
+HD-20760,2026-11-24T18:36,2026-11-24T22:11,P2,Applications,EHR login error,user167@contoso-health.example,6,false,false,KB1029
+HD-20729,2026-11-24T22:18,2026-11-25T05:06,P3,Access,Password reset,user057@contoso-health.example,1,false,false,KB1010
+HD-20028,2026-11-25T02:45,2026-11-25T11:34,P3,Access,MFA enrollment,user065@contoso-health.example,3,true,false,
+HD-21365,2026-11-25T04:47,2026-11-29T09:44,P4,Applications,Software install,user129@contoso-health.example,3,false,false,KB1042
+HD-21062,2026-11-25T05:07,2026-11-25T07:06,P2,Network,VPN won't connect,user143@contoso-health.example,1,false,false,
+HD-20079,2026-11-25T06:02,2026-11-25T16:19,P3,Access,Password reset,user024@contoso-health.example,1,false,false,KB1070
+HD-20810,2026-11-25T07:14,2026-11-25T22:56,P3,Email,Shared mailbox access,user028@contoso-health.example,4,false,false,
+HD-21094,2026-11-25T07:32,2026-11-25T10:07,P2,Network,VPN won't connect,user034@contoso-health.example,2,false,true,
+HD-21306,2026-11-25T08:27,2026-11-25T22:06,P3,Access,Password reset,user158@contoso-health.example,6,false,false,KB1013
+HD-21357,2026-11-25T12:00,2026-11-25T19:35,P3,Access,MFA enrollment,user175@contoso-health.example,1,false,false,
+HD-20422,2026-11-25T14:02,2026-11-26T03:26,P3,Access,MFA enrollment,user207@contoso-health.example,1,false,false,
+HD-20532,2026-11-25T14:50,2026-11-26T22:18,P3,Access,MFA enrollment,user018@contoso-health.example,1,false,false,
+HD-20815,2026-11-25T17:27,2026-11-26T03:23,P3,Access,Account lockout,user212@contoso-health.example,1,false,false,
+HD-20412,2026-11-25T17:54,2026-11-26T22:21,P4,Applications,Teams audio issues,user078@contoso-health.example,1,false,false,
+HD-20445,2026-11-25T18:16,2026-11-26T20:12,P3,Access,Password reset,user105@contoso-health.example,1,false,false,KB1011
+HD-21204,2026-11-25T20:02,2026-11-25T23:35,P2,Access,Password reset,user031@contoso-health.example,1,false,false,KB1052
+HD-20964,2026-11-25T20:27,2026-11-26T18:54,P3,Access,Account lockout,user114@contoso-health.example,2,false,false,KB1042
+HD-21479,2026-11-25T20:45,2026-11-26T02:26,P3,Access,Password reset,user225@contoso-health.example,1,false,false,
+HD-21277,2026-11-26T00:13,2026-11-26T20:22,P4,Hardware,New laptop setup,user147@contoso-health.example,1,false,false,KB1085
+HD-21107,2026-11-26T00:18,2026-11-29T08:02,P4,Hardware,New laptop setup,user149@contoso-health.example,4,false,false,KB1062
+HD-20568,2026-11-26T02:08,2026-11-26T06:11,P2,Email,Email not syncing,user106@contoso-health.example,2,false,false,KB1039
+HD-20637,2026-11-26T04:25,2026-11-26T09:39,P3,Access,Password reset,user202@contoso-health.example,1,false,false,KB1032
+HD-21307,2026-11-26T06:38,2026-11-26T09:03,P2,Network,VPN won't connect,user005@contoso-health.example,3,true,false,
+HD-20393,2026-11-26T06:52,2026-11-26T09:49,P2,Email,Email not syncing,user121@contoso-health.example,1,false,false,
+HD-20034,2026-11-26T07:37,2026-11-26T18:38,P3,Access,MFA enrollment,user065@contoso-health.example,5,true,false,
+HD-21292,2026-11-26T08:46,2026-11-27T05:47,P4,Hardware,New laptop setup,user100@contoso-health.example,6,true,false,
+HD-21378,2026-11-26T08:59,2026-11-26T14:09,P2,Network,VPN won't connect,user225@contoso-health.example,4,true,true,
+HD-20019,2026-11-26T09:26,2026-11-26T16:20,P3,Access,Password reset,user051@contoso-health.example,1,false,false,KB1015
+HD-20258,2026-11-26T10:57,2026-11-27T07:20,P3,Hardware,Printer offline,user046@contoso-health.example,1,false,false,KB1005
+HD-20889,2026-11-26T12:09,2026-11-26T13:57,P1,Network,Site-wide outage,user126@contoso-health.example,2,false,false,
+HD-20707,2026-11-26T14:41,2026-11-26T22:10,P3,Access,Password reset,user176@contoso-health.example,1,false,false,KB1030
+HD-20197,2026-11-26T15:13,2026-11-28T01:37,P4,Applications,Software install,user059@contoso-health.example,6,true,false,KB1065
+HD-20867,2026-11-26T15:13,2026-11-27T00:05,P3,Access,Account lockout,user235@contoso-health.example,4,false,false,KB1021
+HD-20908,2026-11-26T15:55,2026-11-27T01:08,P2,Email,Email not syncing,user157@contoso-health.example,5,false,false,
+HD-20687,2026-11-26T16:12,2026-11-26T19:49,P3,Access,Password reset,user040@contoso-health.example,1,false,false,
+HD-21497,2026-11-26T17:01,2026-11-27T04:28,P3,Access,MFA enrollment,user017@contoso-health.example,1,false,false,
+HD-20363,2026-11-26T18:37,2026-11-27T00:36,P3,Access,Password reset,user149@contoso-health.example,1,false,false,KB1057
+HD-21201,2026-11-26T21:35,2026-11-26T22:58,P1,Network,Site-wide outage,user199@contoso-health.example,4,false,false,
+HD-20311,2026-11-26T23:03,2026-11-27T06:57,P3,Access,Account lockout,user051@contoso-health.example,4,true,false,
+HD-20173,2026-11-26T23:49,2026-11-27T20:34,P4,Applications,Teams audio issues,user078@contoso-health.example,1,false,false,
+HD-20734,2026-11-27T00:03,2026-11-29T19:53,P4,Applications,Software install,user225@contoso-health.example,1,false,false,
+HD-20418,2026-11-27T02:02,2026-11-27T15:23,P4,Applications,Software install,user081@contoso-health.example,6,false,false,KB1040
+HD-20543,2026-11-27T03:03,2026-11-29T15:52,P4,Hardware,New laptop setup,user165@contoso-health.example,6,true,false,
+HD-20344,2026-11-27T06:24,2026-11-28T09:34,P3,Email,Shared mailbox access,user138@contoso-health.example,2,false,false,
+HD-20089,2026-11-27T06:44,2026-11-27T14:03,P3,Email,Shared mailbox access,user061@contoso-health.example,1,false,false,
+HD-20055,2026-11-27T10:27,2026-11-27T13:01,P2,Network,VPN won't connect,user221@contoso-health.example,5,false,false,
+HD-21196,2026-11-27T11:47,2026-11-27T15:29,P2,Email,Email not syncing,user150@contoso-health.example,3,false,true,
+HD-20631,2026-11-27T14:50,2026-11-28T09:52,P3,Access,Password reset,user034@contoso-health.example,1,false,false,KB1004
+HD-20765,2026-11-27T14:59,2026-11-28T06:39,P3,Access,Password reset,user110@contoso-health.example,1,false,false,KB1028
+HD-20176,2026-11-27T17:18,2026-11-28T18:38,P4,Applications,Teams audio issues,user062@contoso-health.example,1,false,false,
+HD-20503,2026-11-27T17:45,2026-11-27T20:56,P2,Access,Password reset,user236@contoso-health.example,1,false,false,
+HD-20365,2026-11-27T17:46,2026-11-28T06:57,P3,Access,Password reset,user045@contoso-health.example,1,false,false,KB1083
+HD-21400,2026-11-27T18:25,2026-11-29T02:08,P4,Applications,Teams audio issues,user137@contoso-health.example,1,false,false,
+HD-21442,2026-11-27T19:03,2026-12-01T03:16,P4,Applications,Software install,user206@contoso-health.example,5,false,false,KB1041
+HD-21382,2026-11-27T19:42,2026-11-29T08:59,P3,Access,Password reset,user085@contoso-health.example,1,false,false,KB1097
+HD-20194,2026-11-27T20:26,2026-11-28T00:45,P3,Email,Shared mailbox access,user137@contoso-health.example,1,false,false,
+HD-21320,2026-11-28T00:46,2026-11-28T05:38,P3,Email,Shared mailbox access,user159@contoso-health.example,5,false,false,
+HD-20988,2026-11-28T03:06,2026-11-29T08:44,P3,Access,Password reset,user214@contoso-health.example,1,false,false,KB1070
+HD-20278,2026-11-28T03:07,2026-11-28T12:03,P3,Access,MFA enrollment,user053@contoso-health.example,1,false,false,KB1009
+HD-21264,2026-11-28T05:35,2026-11-29T07:31,P3,Access,MFA enrollment,user230@contoso-health.example,1,false,false,
+HD-21220,2026-11-28T06:54,2026-11-28T23:58,P3,Hardware,Printer offline,user124@contoso-health.example,1,false,false,KB1074
+HD-20368,2026-11-28T08:49,2026-11-30T16:13,P4,Applications,Software install,user103@contoso-health.example,4,true,false,KB1028
+HD-20415,2026-11-28T10:06,2026-11-29T00:30,P3,Hardware,Printer offline,user122@contoso-health.example,1,false,false,
+HD-21165,2026-11-28T11:12,2026-11-28T15:22,P3,Access,MFA enrollment,user053@contoso-health.example,1,false,false,
+HD-21282,2026-11-28T15:08,2026-11-28T20:51,P2,Access,Password reset,user047@contoso-health.example,1,false,false,
+HD-20740,2026-11-28T16:51,2026-11-29T00:03,P3,Access,Password reset,user016@contoso-health.example,1,false,false,KB1074
+HD-20762,2026-11-28T18:53,,P3,Access,Password reset,user114@contoso-health.example,1,false,false,KB1059
+HD-20575,2026-11-28T23:02,2026-11-29T12:50,P3,Access,Account lockout,user033@contoso-health.example,1,false,false,KB1012
+HD-21359,2026-11-29T00:03,2026-11-29T04:37,P2,Applications,EHR login error,user215@contoso-health.example,2,true,false,
+HD-20036,2026-11-29T00:14,,P3,Access,Password reset,user226@contoso-health.example,1,false,false,KB1037
+HD-21296,2026-11-29T00:38,,P2,Network,VPN won't connect,user088@contoso-health.example,1,false,false,
+HD-21105,2026-11-29T01:29,,P3,Access,Password reset,user189@contoso-health.example,1,false,false,KB1033
+HD-20896,2026-11-29T06:43,,P2,Network,VPN won't connect,user146@contoso-health.example,6,false,false,
+HD-20542,2026-11-29T08:49,,P3,Access,Password reset,user235@contoso-health.example,1,false,false,KB1018
+HD-20514,2026-11-29T09:39,,P3,Access,Password reset,user171@contoso-health.example,1,false,false,KB1080
+HD-21149,2026-11-29T11:17,2026-11-30T01:09,P3,Access,MFA enrollment,user065@contoso-health.example,1,false,false,KB1035
+HD-20910,2026-11-29T12:38,,P3,Access,MFA enrollment,user086@contoso-health.example,1,false,false,
+HD-21284,2026-11-29T16:38,2026-11-29T19:55,P2,Network,VPN won't connect,user082@contoso-health.example,6,false,false,
+HD-20144,2026-11-29T16:59,,P4,Applications,Software install,user141@contoso-health.example,6,false,false,KB1092
+HD-21015,2026-11-29T18:01,,P3,Email,Shared mailbox access,user113@contoso-health.example,1,false,false,
+HD-20664,2026-11-30T00:47,2026-11-30T18:28,P3,Email,Shared mailbox access,user082@contoso-health.example,6,true,false,
+HD-21200,2026-11-30T00:50,2026-11-30T02:42,P2,Access,Password reset,user055@contoso-health.example,1,false,false,KB1005
+HD-20727,2026-11-30T04:44,2026-12-01T02:21,P3,Email,Shared mailbox access,user024@contoso-health.example,4,false,false,KB1099
+HD-20954,2026-11-30T06:24,2026-12-01T01:21,P3,Access,MFA enrollment,user109@contoso-health.example,1,false,false,
+HD-20672,2026-11-30T07:00,2026-11-30T09:20,P2,Access,MFA enrollment,user065@contoso-health.example,5,false,false,KB1016
+HD-20795,2026-11-30T07:00,2026-12-01T02:46,P3,Access,Password reset,user176@contoso-health.example,1,false,false,KB1012
+HD-21010,2026-11-30T07:00,2026-11-30T11:19,P2,Network,VPN won't connect,user240@contoso-health.example,2,false,false,KB1054
+HD-21475,2026-11-30T07:00,,P2,Network,VPN won't connect,user240@contoso-health.example,6,false,false,
+HD-21249,2026-11-30T11:09,2026-11-30T14:18,P3,Access,Account lockout,user165@contoso-health.example,3,true,false,KB1089
+HD-20572,2026-11-30T12:02,2026-11-30T14:09,P2,Network,VPN won't connect,user036@contoso-health.example,1,false,false,KB1090
